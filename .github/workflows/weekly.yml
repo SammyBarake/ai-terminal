@@ -1,0 +1,39 @@
+name: Geo build (weekly)
+
+# Wikidata HQ coordinates, Epoch data-centre CSV, conference venues, Nominatim
+# geocoding for new addresses only (<=1 req/s, capped per run).
+on:
+  schedule:
+    - cron: "23 4 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run geo
+        env:
+          INGEST_CONTACT: ${{ secrets.INGEST_CONTACT }}
+          GEOCODE_MAX_PER_RUN: "40"
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "data: weekly geo build"
+          file_pattern: "data/** public/data/**"
+          commit_user_name: ai-terminal-bot
+          commit_user_email: ai-terminal-bot@users.noreply.github.com

@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"6b218d49-857f\"",
+  "lastModified": "Tue, 15 Dec 2026 18:56:09 GMT",
+  "hash": "47399fcd5f9890b0a0fcc142b68eab0659cb5de5f0e2ac3facd50e1db45b07f4",
+  "bytes": 34175,
+  "fetchedAt": "2026-12-16T22:37:53.711Z",
+  "lastChangedAt": "2026-12-16T22:37:53.711Z",
+  "lastStatus": 200,
+  "finalUrl": "https://nvidianews.nvidia.com/releases.xml",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "20 items"
+}

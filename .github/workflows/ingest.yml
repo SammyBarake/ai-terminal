@@ -1,0 +1,42 @@
+name: Ingest (daily)
+
+# Catalogues, benchmarks, pricing, SEC EDGAR, arXiv and the consumer-plan page watcher.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Ignore ETag / Last-Modified and refetch everything"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run ingest:daily -- ${{ inputs.force && '--force' || '' }}
+        env:
+          INGEST_CONTACT: ${{ secrets.INGEST_CONTACT }}
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "data: daily ingest"
+          file_pattern: "data/** public/data/**"
+          commit_user_name: ai-terminal-bot
+          commit_user_email: ai-terminal-bot@users.noreply.github.com

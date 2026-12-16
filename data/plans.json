@@ -1,0 +1,77 @@
+{
+  "_readme": "Hand-curated. No vendor exposes consumer plan data through an API. Fill priceUsdMonthly, limits and features from the sourceUrl and set verifiedAt (YYYY-MM-DD). data/plans_changes.json tells you when a watched page changed.",
+  "vendors": [
+    {
+      "id": "openai",
+      "name": "ChatGPT",
+      "sourceUrl": "https://chatgpt.com/pricing",
+      "limitsUrl": "https://help.openai.com/en/collections/3742473-chatgpt",
+      "tiers": [
+        { "id": "free", "name": "Free", "priceUsdMonthly": 0, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "plus", "name": "Plus", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "pro", "name": "Pro", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Claude",
+      "sourceUrl": "https://claude.com/pricing",
+      "limitsUrl": "https://support.claude.com/",
+      "tiers": [
+        { "id": "free", "name": "Free", "priceUsdMonthly": 0, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "pro", "name": "Pro", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "max", "name": "Max", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google AI plans (Gemini)",
+      "sourceUrl": "https://gemini.google/subscriptions/",
+      "limitsUrl": "https://support.google.com/gemini/",
+      "tiers": [
+        { "id": "free", "name": "Free", "priceUsdMonthly": 0, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "pro", "name": "Google AI Pro", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "ultra", "name": "Google AI Ultra", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub Copilot",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "limitsUrl": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
+      "tiers": [
+        { "id": "free", "name": "Free", "priceUsdMonthly": 0, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "pro", "name": "Pro", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null },
+        { "id": "pro-plus", "name": "Pro+", "priceUsdMonthly": null, "limits": null, "features": [], "verifiedAt": null }
+      ]
+    },
+    {
+      "id": "xai",
+      "name": "Grok",
+      "sourceUrl": "https://grok.com/pricing",
+      "limitsUrl": null,
+      "tiers": []
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "sourceUrl": "https://www.perplexity.ai/pro",
+      "limitsUrl": null,
+      "tiers": []
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral (Vibe, formerly Le Chat)",
+      "sourceUrl": "https://mistral.ai/pricing",
+      "limitsUrl": "https://help.mistral.ai/",
+      "tiers": []
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft 365 Premium / Copilot",
+      "sourceUrl": "https://www.microsoft.com/en-us/microsoft-365/premium",
+      "limitsUrl": null,
+      "tiers": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "\"d9ec5ab7978d70abf3996d58f721b5cd\"",
+  "lastModified": "Wed, 16 Dec 2026 17:00:00 GMT",
+  "hash": "46724a361b45abf78d2af5b701ca78cfed1c3bf70398a5f59628ae7924c374a1",
+  "bytes": 758094,
+  "fetchedAt": "2026-12-16T22:37:53.784Z",
+  "lastChangedAt": "2026-12-16T22:37:53.784Z",
+  "lastStatus": 200,
+  "finalUrl": "https://developer.nvidia.com/blog/feed",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "100 items"
+}

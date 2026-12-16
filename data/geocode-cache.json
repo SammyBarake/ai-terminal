@@ -1,0 +1,807 @@
+{
+  "5420 tulane rd, memphis, tn 38109, united states": {
+    "lat": 34.9979829,
+    "lon": -90.0348674,
+    "displayName": "Macrohard, 5420, Tulane Road, Scaife, Memphis, Shelby County, West Tennessee, Tennessee, 38109, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:30.205Z"
+  },
+  "5502 spinks rd, abilene, tx 79601, united states": {
+    "lat": 32.4942321,
+    "lon": -99.8009071,
+    "displayName": "Spinks Road, Abilene, Taylor County, Texas, 79603, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:31.277Z"
+  },
+  "1 community cir, new albany, oh 43054, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:32.867Z"
+  },
+  "55001 larrison blvd, new carlisle, in 46552, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:33.691Z"
+  },
+  "1435 hwy 54 w, fayetteville, ga 30214, united states": {
+    "lat": 33.4453541,
+    "lon": -84.5254819,
+    "displayName": "1435, Highway 54 West, Fayetteville, Fayette County, Georgia, 30214, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:34.801Z"
+  },
+  "4581 webb st, pryor, ok 74361, united states": {
+    "lat": 36.2411721,
+    "lon": -95.3300473,
+    "displayName": "4581, Webb Street, Mid-America Industrial Park, Pryor Creek, Mayes County, Oklahoma, 74361, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:35.723Z"
+  },
+  "malaysia": {
+    "lat": 4.5693754,
+    "lon": 102.2656823,
+    "displayName": "Malaysia",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:36.942Z"
+  },
+  "hp79+mp, 81300 johor bahru, johor, malaysia, malaysia": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:38.052Z"
+  },
+  "4800 90th st, mount pleasant, wi 53403, united states": {
+    "lat": 42.6748722,
+    "lon": -87.8948822,
+    "displayName": "4800, 90th Street, Mount Pleasant, Racine County, Wisconsin, 53403, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:39.254Z"
+  },
+  "6015 adams center road, fort wayne, in 46806, united states": {
+    "lat": 41.0309293,
+    "lon": -85.0536261,
+    "displayName": "6015, Adams Center Road, Fort Wayne, Allen County, Indiana, 46816, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:40.185Z"
+  },
+  "5076 s high st, columbus, oh 43207, united states": {
+    "lat": 39.8614521,
+    "lon": -83.0039995,
+    "displayName": "5076, South High Street, Columbus, Franklin County, Ohio, 43137, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:41.602Z"
+  },
+  "1101 beech rd sw, new albany, oh 43054, united states": {
+    "lat": 40.070051,
+    "lon": -82.754042,
+    "displayName": "1101, Beech Road Southwest, New Albany, Jersey Township, Licking County, Ohio, 43054, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:42.683Z"
+  },
+  "7725 lake rd, barker, ny 14012, united states": {
+    "lat": 43.3586546,
+    "lon": -78.604128,
+    "displayName": "7725, Lake Road, Town of Somerset, Niagara County, New York, 14012, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:43.699Z"
+  },
+  "east elliot road & s sossaman rd, arizona 85212, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:44.645Z"
+  },
+  "330 austin blvd, red oak, tx 75154, united states": {
+    "lat": 32.5376266,
+    "lon": -96.7966747,
+    "displayName": "330, North Austin Boulevard, Red Oak, Ellis County, Texas, 75154, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:46.067Z"
+  },
+  "3231 riverport rd, memphis, tn 38109, united states": {
+    "lat": 35.0735511,
+    "lon": -90.0873144,
+    "displayName": "Riverport Road, Memphis, Shelby County, West Tennessee, Tennessee, 38109, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:47.017Z"
+  },
+  "10410 bunge ave, council bluffs, ia 51503, united states": {
+    "lat": 41.1666499,
+    "lon": -95.7977408,
+    "displayName": "10410, Bunge Avenue, Council Bluffs, Lewis Township, Pottawattamie County, Iowa, 51503, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:47.899Z"
+  },
+  "8171 jim christal rd, denton, tx 76207, united states": {
+    "lat": 33.2192732,
+    "lon": -97.174715,
+    "displayName": "Jim Christal Road, Denton, Denton County, Texas, 76203, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:49.170Z"
+  },
+  "nexus l&t project office, al bihouth, al dhafrah, abu dhabi, united arab emirates, united arab emirates": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:50.137Z"
+  },
+  "6000 technology blvd, sandston, va 23150, united states": {
+    "lat": 37.4888273,
+    "lon": -77.24749,
+    "displayName": "6000, Technology Boulevard, Sandston, Henrico County, Virginia, 23150, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:51.432Z"
+  },
+  "bridge data centres, sedenak tech park, johor, malaysia, malaysia": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:52.554Z"
+  },
+  "1772-2396 145th st, rosemount, mn 55068, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:53.700Z"
+  },
+  "amazon data services inc, madison mega site nissan parkway and highway 22 canton, mississippi madison county, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:54.734Z"
+  },
+  "13001 rollins ford road, bristow, va 20136, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:55.732Z"
+  },
+  "14250 w broadway rd, goodyear, az 85338, united states": {
+    "lat": 33.4089905,
+    "lon": -112.3647996,
+    "displayName": "PHX-11, 14250, West Broadway Road, Goodyear, Maricopa County, Arizona, 85338, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:56.993Z"
+  },
+  "500 8th st, jeffersonville, in 47130, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:58.378Z"
+  },
+  "united states": {
+    "lat": 39.7837304,
+    "lon": -100.445882,
+    "displayName": "United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:58.978Z"
+  },
+  "2310 eberhardt rd, temple, tx 76504, united states": {
+    "lat": 31.1260165,
+    "lon": -97.3600001,
+    "displayName": "2310, Eberhardt Road, Temple, Bell County, Texas, 76504, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:33:59.944Z"
+  },
+  "13360 miller rd nw, united states": {
+    "lat": 40.1158074,
+    "lon": -82.7395358,
+    "displayName": "13360, Miller Road Northwest, Jersey Township, Licking County, Ohio, 43031, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:01.592Z"
+  },
+  "11110 state st, omaha, ne 68142, united states": {
+    "lat": 41.3356809,
+    "lon": -96.0523625,
+    "displayName": "State Street, Omaha, Union Precinct, Douglas County, Nebraska, 68007, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:03.031Z"
+  },
+  "5475 cloud ct, lincoln, ne 68514, united states": {
+    "lat": 40.907472,
+    "lon": -96.6457832,
+    "displayName": "Cloud Court, Lincoln, Lancaster County, Nebraska, 68514, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:03.745Z"
+  },
+  "6030–6070 technology blvd, sandston, va 23150, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:04.885Z"
+  },
+  "3500 river rd, the dalles, or, united states": {
+    "lat": 45.6253889,
+    "lon": -121.2023887,
+    "displayName": "River Road, The Dalles, Wasco County, Oregon, 97058, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:05.817Z"
+  },
+  "3525–3543 portugee rd, sandston, va 23150, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:06.776Z"
+  },
+  "co rd 42, montgomery, al 36105, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:08.374Z"
+  },
+  "601 kuna mora rd, kuna id 83634, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:09.406Z"
+  },
+  "cheyenne, wy 82007, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:10.132Z"
+  },
+  "1626 county line road ridgeland, mississippi, united states": {
+    "lat": 32.4000327,
+    "lon": -90.1971708,
+    "displayName": "1626, West County Line Road, Lakeover, Jackson, Hinds County, Mississippi, 39213, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:11.265Z"
+  },
+  "5400 prosperity dr nw, toney, al, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:12.539Z"
+  },
+  "984 county road 112, afton, tx 79220, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:34:13.768Z"
+  },
+  "san diego, usa": {
+    "lat": 32.7157062,
+    "lon": -117.1638284,
+    "displayName": "San Diego, San Diego County, California, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:47.419Z"
+  },
+  "sydney, australia": {
+    "lat": -33.8698439,
+    "lon": 151.2082848,
+    "displayName": "Sydney, New South Wales, Australia",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:48.710Z"
+  },
+  "vancouver, canada": {
+    "lat": 49.2608724,
+    "lon": -123.113952,
+    "displayName": "Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:49.587Z"
+  },
+  "seoul, south korea": {
+    "lat": 37.5666791,
+    "lon": 126.9782914,
+    "displayName": "서울특별시, 대한민국",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:50.580Z"
+  },
+  "singapore, singapore": {
+    "lat": 1.2899175,
+    "lon": 103.8519072,
+    "displayName": "Singapore",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:51.975Z"
+  },
+  "rio de janeiro, brazil": {
+    "lat": -22.9110137,
+    "lon": -43.2093727,
+    "displayName": "Rio de Janeiro, Região Sudeste, Brasil",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:53.331Z"
+  },
+  "san francisco, united states": {
+    "lat": 37.7879363,
+    "lon": -122.4075201,
+    "displayName": "San Francisco, California, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:54.228Z"
+  },
+  "nashville, tennessee": {
+    "lat": 36.1622767,
+    "lon": -86.7742984,
+    "displayName": "Nashville, Davidson County, Middle Tennessee, Tennessee, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:55.038Z"
+  },
+  "denver, usa": {
+    "lat": 39.7392364,
+    "lon": -104.984862,
+    "displayName": "Denver, Colorado, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:56.213Z"
+  },
+  "seattle, usa": {
+    "lat": 47.6038321,
+    "lon": -122.330062,
+    "displayName": "Seattle, King County, Washington, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:57.118Z"
+  },
+  "vienna, austria": {
+    "lat": 48.2083537,
+    "lon": 16.3725042,
+    "displayName": "Wien, Österreich",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:58.359Z"
+  },
+  "budapest, hungary": {
+    "lat": 47.481849,
+    "lon": 19.1449053,
+    "displayName": "Budapest, Magyarország",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:38:59.590Z"
+  },
+  "philadelphia, pennsylvania": {
+    "lat": 39.9527237,
+    "lon": -75.1635262,
+    "displayName": "Philadelphia, Philadelphia County, Pennsylvania, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:00.661Z"
+  },
+  "montréal, canada": {
+    "lat": 45.5031824,
+    "lon": -73.5698065,
+    "displayName": "Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:01.705Z"
+  },
+  "montreal, canada": {
+    "lat": 45.5031824,
+    "lon": -73.5698065,
+    "displayName": "Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:02.663Z"
+  },
+  "san francisco, usa": {
+    "lat": 37.7879363,
+    "lon": -122.4075201,
+    "displayName": "San Francisco, California, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:04.061Z"
+  },
+  "albuquerque, new mexico": {
+    "lat": 35.0841034,
+    "lon": -106.650985,
+    "displayName": "Albuquerque, Bernalillo County, New Mexico, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:05.070Z"
+  },
+  "honolulu, hawaii": {
+    "lat": 21.304547,
+    "lon": -157.855676,
+    "displayName": "Honolulu, Honolulu County, Hawaii, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:05.955Z"
+  },
+  "malmö, sweden": {
+    "lat": 55.6052931,
+    "lon": 13.0001566,
+    "displayName": "Malmö, Malmö kommun, Skåne län, Sverige",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:07.220Z"
+  },
+  "toronto, canada": {
+    "lat": 43.6534817,
+    "lon": -79.3839347,
+    "displayName": "Toronto, Ontario, Canada",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:08.094Z"
+  },
+  "jeju, korea": {
+    "lat": 33.4887737,
+    "lon": 126.4987083,
+    "displayName": "제주특별자치도, 대한민국",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:09.387Z"
+  },
+  "mai khao, thailand": {
+    "lat": 8.1255701,
+    "lon": 98.3080305,
+    "displayName": "ตำบลไม้ขาว, ศรีสุนทร, อำเภอถลาง, จังหวัดภูเก็ต, ประเทศไทย",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:10.524Z"
+  },
+  "tangier, morocco": {
+    "lat": 35.7694908,
+    "lon": -5.8044679,
+    "displayName": "Tanger طنجة, Pachalik de Tanger باشوية طنجة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:11.597Z"
+  },
+  "5855 sw kerry st, cumming, ia 50061, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:12.819Z"
+  },
+  "ytl green data centers, kulai, johor, malaysia, malaysia": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:13.817Z"
+  },
+  "1275 n community cir, eagle mountain, ut 84005, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:15.195Z"
+  },
+  "7601 state hwy 105, trenton, sc 29847, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:16.217Z"
+  },
+  "3250 railport parkway, midlothian, tx 76065, united states": {
+    "lat": 32.438927,
+    "lon": -97.0507991,
+    "displayName": "Railport Parkway, Midlothian, Ellis County, Texas, 76084, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:16.963Z"
+  },
+  "4250 messenger lp, los lunas, nm 87031, united states": {
+    "lat": 34.8301645,
+    "lon": -106.7838267,
+    "displayName": "Meta, 4250, Messenger Loop Northwest, Meta Los Lunas Data Center, Los Lunas, Valencia County, New Mexico, 87031, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:18.350Z"
+  },
+  "105 whiley rd, lancaster, oh 43130, united states": {
+    "lat": 39.7270407,
+    "lon": -82.6831433,
+    "displayName": "105, Whiley Road Southwest, Lancaster, Hocking Township, Fairfield County, Ohio, 43130, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:19.330Z"
+  },
+  "4755 ne huffman st, hillsboro, or 97124, united states": {
+    "lat": 45.5588758,
+    "lon": -122.9296051,
+    "displayName": "QTS Data Center - Hillsboro 2, 4755, Northeast Huffman Street, North Hillsboro, Hillsboro, Washington County, Oregon, 97124, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:20.371Z"
+  },
+  "land at maxwell's farm west, great cambridge road, cheshunt, en8 8xh, united kingdom": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:21.564Z"
+  },
+  "42575 arcola blvd, sterling, va 20166, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:22.767Z"
+  },
+  "bayin, ulanqab, china, china": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:23.541Z"
+  },
+  "14651-15249 gold coast rd 68138 papillion nebraska, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:24.900Z"
+  },
+  "1 meta lp, gallatin, tn 37066, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:26.059Z"
+  },
+  "9685 87th ave se, ellendale, nd 58436, united states": {
+    "lat": 46.0102574,
+    "lon": -98.5686907,
+    "displayName": "87th Avenue Southeast, Ellendale Township, Dickey County, North Dakota, 58436, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:26.818Z"
+  },
+  "14436-14998 fairview rd, springfield, ne 68059, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:28.113Z"
+  },
+  "1401 meadowville technology parkway, chester, va, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:29.134Z"
+  },
+  "indonesia": {
+    "lat": -2.4833826,
+    "lon": 117.8902853,
+    "displayName": "Indonesia",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:30.164Z"
+  },
+  "1125 electron ave, berwick, pa 18603, united states": {
+    "lat": 41.0838485,
+    "lon": -76.1435333,
+    "displayName": "Amazon AWS PHL, 1125, Electron Avenue, Berwick, Luzerne County, Pennsylvania, 18603, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:31.464Z"
+  },
+  "huawei, horinger, china, china": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:32.320Z"
+  },
+  "155 palmer ln, marble, nc 28905, united states": {
+    "lat": 35.1849883,
+    "lon": -83.9141225,
+    "displayName": "155, Palmer Lane, Marble, Cherokee County, North Carolina, 28905, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:33.402Z"
+  },
+  "china": {
+    "lat": 34.5412252,
+    "lon": 108.9237067,
+    "displayName": "中国",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:34.665Z"
+  },
+  "15000 lambda drive, san antonio, tx 78245, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:35.948Z"
+  },
+  "9590 hornbaker rd, manassas, va 20109, united states": {
+    "lat": 38.7463701,
+    "lon": -77.5368681,
+    "displayName": "STACK NVA02D, 9590, Hornbaker Road, Manassas, Prince William County, Virginia, 20109, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:36.959Z"
+  },
+  "3963 s lincoln ave, vineland, new jersey, united states": {
+    "lat": 39.4281986,
+    "lon": -75.0184088,
+    "displayName": "3963, South Lincoln Avenue, Clayville, Vineland, Cumberland County, New Jersey, 08361, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:38.036Z"
+  },
+  "wuhu, china, china": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:39.124Z"
+  },
+  "stølevegen 39, 4715 øvrebø, norway, norway": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:40.230Z"
+  },
+  "finland": {
+    "lat": 63.2467777,
+    "lon": 25.9209164,
+    "displayName": "Suomi / Finland",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:41.342Z"
+  },
+  "australia": {
+    "lat": -24.7761086,
+    "lon": 134.755,
+    "displayName": "Australia",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:42.317Z"
+  },
+  "2950 s. litchfield road, united states": {
+    "lat": 33.4194907,
+    "lon": -112.3599884,
+    "displayName": "Stream Data Centers PHX-1, 2950, South Litchfield Road, Goodyear, Maricopa County, Arizona, 85338, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:43.654Z"
+  },
+  "3545 wiseman boulevard, san antonio, tx 78251, united states": {
+    "lat": 29.4754814,
+    "lon": -98.6866483,
+    "displayName": "Wiseman Boulevard, Westover Hills, San Antonio, Bexar County, Texas, 78251, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:44.662Z"
+  },
+  "14720 omicron dr, san antonio, tx 78245, united states": {
+    "lat": 29.4168571,
+    "lon": -98.7901875,
+    "displayName": "Vantage TX11, 14720, Omicron Drive, San Antonio, Bexar County, Texas, 78245, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:45.789Z"
+  },
+  "yun zhan xi jie, he lin ge er xian, hu he hao te shi, nei meng gu zi zhi qu, china, 010111, china": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:47.144Z"
+  },
+  "2 rue de la libération, 91680, france": {
+    "lat": 48.5985479,
+    "lon": 2.1952217,
+    "displayName": "La Lisière - lieu de création artistique, 2, Rue de la Libération, Bruyères-le-Châtel, Palaiseau, Essonne, Île-de-France, France métropolitaine, 91680, France",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:49.666Z"
+  },
+  "2205 industrial south rd, dalton, ga, 30721, united states": {
+    "lat": 34.7134428,
+    "lon": -84.9521507,
+    "displayName": "2205, Industrial South Road, Dalton, Whitfield County, Georgia, 30721, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:50.088Z"
+  },
+  "alibaba zhangbei yun calculation data center, zhangbei county, zhangjiakou, hebei, china, 076471, china": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:51.183Z"
+  },
+  "start campus - sustainable data center services, sines, portugal, portugal": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:52.283Z"
+  },
+  "1025 jefferson street nw, atlanta, ga 30318, united states": {
+    "lat": 33.7771892,
+    "lon": -84.4195499,
+    "displayName": "QTS Atlanta Data Center 2, 1025, Jefferson Street Northwest, Bellwood, Bankhead, Atlanta, Fulton County, Georgia, 30318, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:53.412Z"
+  },
+  "valhallarbraut 868, 262 reykjanesbær, iceland, iceland": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:54.468Z"
+  },
+  "1414 farm to market rd 54, abernathy, tx 79311, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:55.802Z"
+  },
+  "pm7p+p3, st. francisville, la 70775, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:56.716Z"
+  },
+  "216 greenfield rd, lancaster, pa, united states": {
+    "lat": 40.0472199,
+    "lon": -76.2555314,
+    "displayName": "216, Greenfield Road, East Lampeter Township, Lancaster County, Pennsylvania, 17601, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:57.895Z"
+  },
+  "1525 w 43rd st s, muskogee, ok 74401, usa, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:39:59.048Z"
+  },
+  "kvarnsvedsvägen 420, 784 66 borlänge, sweden, sweden": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:00.274Z"
+  },
+  "10001 lima rd, claude, tx 79019, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:01.404Z"
+  },
+  "5800 edgewood rd sw cedar rapids, ia 52404, united states": {
+    "lat": 41.9222823,
+    "lon": -91.7156692,
+    "displayName": "5800, Edgewood Road Southwest, Cedar Rapids, Fairfax Township, Linn County, Iowa, 52404, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:02.215Z"
+  },
+  "12356 middleton pike, bowling green, oh 43402, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:03.579Z"
+  },
+  "holly ridge, la 71269, united states": {
+    "lat": 32.4676421,
+    "lon": -91.6267883,
+    "displayName": "Holly Ridge, Richland Parish, Louisiana, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:05.212Z"
+  },
+  "norway": {
+    "lat": 61.1529386,
+    "lon": 8.7876653,
+    "displayName": "Norge",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:05.651Z"
+  },
+  "2300 hallock young rd, warren, oh 44481, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:06.849Z"
+  },
+  "175 private road 1604, abilene, tx 79601, shackelford county, united states": {
+    "lat": null,
+    "lon": null,
+    "displayName": null,
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:08.018Z"
+  },
+  "6200 76th ave sw, fairfax, ia 52228, united states": {
+    "lat": 41.9056197,
+    "lon": -91.7510775,
+    "displayName": "6200, 76th Avenue Southwest, Cedar Rapids, Fairfax Township, Linn County, Iowa, 52228, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:08.824Z"
+  },
+  "652 e hyperscale way, eagle mountain, ut 84013, united states": {
+    "lat": 40.2688855,
+    "lon": -112.0342942,
+    "displayName": "Hyperscale Way, Eagle Mountain, Utah County, Utah, 84013, United States",
+    "source": "nominatim",
+    "fetchedAt": "2026-12-16T22:40:09.933Z"
+  }
+}

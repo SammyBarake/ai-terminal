@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"ff0cd6ef8ff2f0ee5a9cbb6a808f4a1d\"",
+  "lastModified": "Wed, 16 Dec 2026 22:07:53 GMT",
+  "hash": "d30ff128c93ee1ff89d8d086b6320d030c6c783d3934cb3624365126cfcf1f0e",
+  "bytes": 133230,
+  "fetchedAt": "2026-12-16T22:37:53.582Z",
+  "lastChangedAt": "2026-12-16T22:37:53.582Z",
+  "lastStatus": 200,
+  "finalUrl": "https://about.fb.com/news/feed/",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "10 items"
+}

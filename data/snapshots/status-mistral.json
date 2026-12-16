@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"4e1e26246d82465ed8c7dc30a56867af\"",
+  "hash": "4e1e26246d82465ed8c7dc30a56867af003fa78bc943b6240e901487330279f4",
+  "bytes": 4842,
+  "fetchedAt": "2026-12-16T22:37:51.186Z",
+  "lastChangedAt": "2026-12-16T22:37:51.186Z",
+  "lastStatus": 200,
+  "finalUrl": "https://status.mistral.ai/api/v2/summary.json",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "All Systems Operational; 16 components, 0 open incidents"
+}

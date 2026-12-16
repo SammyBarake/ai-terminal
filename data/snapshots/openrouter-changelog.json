@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "lastModified": "Wed, 16 Dec 2026 22:28:06 GMT",
+  "hash": "0f309b570bc4fbf28566f841dd82072dfe021282a2f4702f2ba60abc57adb7fc",
+  "bytes": 104064,
+  "fetchedAt": "2026-12-16T22:37:54.559Z",
+  "lastChangedAt": "2026-12-16T22:37:54.559Z",
+  "lastStatus": 200,
+  "finalUrl": "https://openrouter.ai/docs/changelog/rss.xml",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "15 items"
+}

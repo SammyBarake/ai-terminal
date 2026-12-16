@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"6d58a0046b346c248faf640e7aa0f64f\"",
+  "lastModified": "Wed, 16 Dec 2026 22:24:44 GMT",
+  "hash": "cd433dd25375dd7161c241023ef50506691b36a9b4df5ff4c8b1dc7d27ec2d27",
+  "bytes": 16836,
+  "fetchedAt": "2026-12-16T22:37:56.934Z",
+  "lastChangedAt": "2026-12-16T22:37:56.934Z",
+  "lastStatus": 200,
+  "finalUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "20 items"
+}

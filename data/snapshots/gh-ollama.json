@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"d7b26faa0cd003433ba7ae15bbd8a163\"",
+  "hash": "d7b26faa0cd003433ba7ae15bbd8a163e0022dedf0ebd5c45474e0468db053ca",
+  "bytes": 34738,
+  "fetchedAt": "2026-12-16T22:37:56.109Z",
+  "lastChangedAt": "2026-12-16T22:37:56.109Z",
+  "lastStatus": 200,
+  "finalUrl": "https://github.com/ollama/ollama/releases.atom",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "10 items"
+}

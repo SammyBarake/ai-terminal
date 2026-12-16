@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"689e9-iuHDAGXI078u7jgoiJ7up5Vq87g\"",
+  "hash": "16ce8ef32cdf0347fa8d52869d7d3e990eb02e28975eab0dc3a240940fd21f1f",
+  "bytes": 428521,
+  "fetchedAt": "2026-12-16T22:37:57.584Z",
+  "lastChangedAt": "2026-12-16T22:37:57.584Z",
+  "lastStatus": 200,
+  "finalUrl": "https://importai.substack.com/feed",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "20 items"
+}

@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"358e90-0y0FI9Owv685v1N3Dxm8oTvPGXw\"",
+  "hash": "4937ddd82e77da85b8fca9b45ed6559cfa375c8a57625c9b8553d6386bcc0b4e",
+  "bytes": 3509904,
+  "fetchedAt": "2026-12-16T22:37:58.398Z",
+  "lastChangedAt": "2026-12-16T22:37:58.398Z",
+  "lastStatus": 200,
+  "finalUrl": "https://newsletter.semianalysis.com/feed",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "20 items"
+}

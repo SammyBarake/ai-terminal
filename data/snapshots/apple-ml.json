@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"6b230442-26bb\"",
+  "lastModified": "Wed, 16 Dec 2026 21:36:02 GMT",
+  "hash": "fab725d12a010084f22ed5b52789f875de705cc57aa73ff4c3718f632e14d617",
+  "bytes": 9915,
+  "fetchedAt": "2026-12-16T22:37:53.817Z",
+  "lastChangedAt": "2026-12-16T22:37:53.817Z",
+  "lastStatus": 200,
+  "finalUrl": "https://machinelearning.apple.com/rss.xml",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "10 items"
+}

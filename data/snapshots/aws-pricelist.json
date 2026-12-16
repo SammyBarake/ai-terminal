@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "\"1ee55a4912321ea0d1c6ff3482d5d2e3\"",
+  "lastModified": "Wed, 16 Dec 2026 18:37:18 GMT",
+  "hash": "c2c17272f3821ac8766c2873f98b0ae1ee7254caef6476e7f7c589cec57ba5ad",
+  "bytes": 6878,
+  "fetchedAt": "2026-12-16T22:53:11.162Z",
+  "lastChangedAt": "2026-12-16T22:53:11.162Z",
+  "lastStatus": 200,
+  "finalUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "0 models, 323 prices; 1272 on-demand token rates in us-east-1,eu-west-1,us-west-2; published 2026-12-16"
+}

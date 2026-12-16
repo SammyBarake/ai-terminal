@@ -1,0 +1,26 @@
+{
+  "source": "lmarena",
+  "date": "2025-11-21",
+  "licence": "CC BY 4.0",
+  "attribution": "Arena scores: LMArena leaderboard dataset (CC BY 4.0)",
+  "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+  "generatedAt": "2026-12-16T22:47:53.063Z",
+  "rows": [
+    {"model":"gemini-3-pro","organization":"google","rating":1483.11,"rank":1,"votes":4209,"category":"webdev/overall"},
+    {"model":"gpt-5.1-medium","organization":"openai","rating":1407.45,"rank":2,"votes":1115,"category":"webdev/overall"},
+    {"model":"claude-sonnet-4-5-20250929-thinking-32k","organization":"anthropic","rating":1399.61,"rank":3,"votes":4312,"category":"webdev/overall"},
+    {"model":"claude-opus-4-1-20250805","organization":"anthropic","rating":1398.63,"rank":4,"votes":4214,"category":"webdev/overall"},
+    {"model":"gpt-5-medium","organization":"openai","rating":1395.59,"rank":5,"votes":3815,"category":"webdev/overall"},
+    {"model":"claude-sonnet-4-5-20250929","organization":"anthropic","rating":1387,"rank":6,"votes":5312,"category":"webdev/overall"},
+    {"model":"glm-4.6","organization":"zai","rating":1372.02,"rank":7,"votes":4072,"category":"webdev/overall"},
+    {"model":"gpt-5.1","organization":"openai","rating":1363.91,"rank":8,"votes":3534,"category":"webdev/overall"},
+    {"model":"kimi-k2-thinking-turbo","organization":"moonshot","rating":1353.07,"rank":9,"votes":3703,"category":"webdev/overall"},
+    {"model":"gpt-5.1-codex","organization":"openai","rating":1336.41,"rank":10,"votes":1862,"category":"webdev/overall"},
+    {"model":"minimax-m2","organization":"minimax","rating":1304.84,"rank":11,"votes":3937,"category":"webdev/overall"},
+    {"model":"qwen3-coder-480b-a35b-instruct","organization":"alibaba","rating":1289.18,"rank":12,"votes":4159,"category":"webdev/overall"},
+    {"model":"claude-haiku-4-5-20251001","organization":"anthropic","rating":1283.78,"rank":13,"votes":4191,"category":"webdev/overall"},
+    {"model":"gpt-5.1-codex-mini","organization":"openai","rating":1252.01,"rank":14,"votes":1560,"category":"webdev/overall"},
+    {"model":"gemini-2.5-pro","organization":"google","rating":1209.71,"rank":15,"votes":3503,"category":"webdev/overall"},
+    {"model":"grok-code-fast-1","organization":"xai","rating":1120.73,"rank":16,"votes":727,"category":"webdev/overall"}
+  ]
+}

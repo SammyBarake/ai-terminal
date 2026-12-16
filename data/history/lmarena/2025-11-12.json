@@ -1,0 +1,18 @@
+{
+  "source": "lmarena",
+  "date": "2025-11-12",
+  "licence": "CC BY 4.0",
+  "attribution": "Arena scores: LMArena leaderboard dataset (CC BY 4.0)",
+  "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+  "generatedAt": "2026-12-16T22:47:53.063Z",
+  "rows": [
+    {"model":"claude-sonnet-4-5-20250929-thinking-32k","organization":"anthropic","rating":1403.45,"rank":1,"votes":763,"category":"webdev/overall"},
+    {"model":"claude-opus-4-1-20250805","organization":"anthropic","rating":1399.29,"rank":2,"votes":765,"category":"webdev/overall"},
+    {"model":"claude-sonnet-4-5-20250929","organization":"anthropic","rating":1387,"rank":3,"votes":995,"category":"webdev/overall"},
+    {"model":"glm-4.6","organization":"zai","rating":1368.61,"rank":4,"votes":745,"category":"webdev/overall"},
+    {"model":"minimax-m2","organization":"minimax","rating":1258.84,"rank":5,"votes":750,"category":"webdev/overall"},
+    {"model":"claude-haiku-4-5-20251001","organization":"anthropic","rating":1250.07,"rank":6,"votes":788,"category":"webdev/overall"},
+    {"model":"gemini-2.5-pro","organization":"google","rating":1177.69,"rank":7,"votes":773,"category":"webdev/overall"},
+    {"model":"grok-code-fast-1","organization":"xai","rating":1123.9,"rank":8,"votes":373,"category":"webdev/overall"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"47416-sMZwzmQ5951KK8dz7G+SV8ieISs\"",
+  "hash": "7bd4bd4e1e1550b140f879ee8c93b5b667f8fc575b191e1efb42bd840cc0ee80",
+  "bytes": 291862,
+  "fetchedAt": "2026-12-16T22:37:56.509Z",
+  "lastChangedAt": "2026-12-16T22:37:56.509Z",
+  "lastStatus": 200,
+  "finalUrl": "https://huggingface.co/api/daily_papers",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "50 papers"
+}

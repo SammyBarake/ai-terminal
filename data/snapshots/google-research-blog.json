@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "lastModified": "Wed, 16 Dec 2026 21:50:44 GMT",
+  "hash": "a204dbcb24750595387476a1947445ba664a072997cb6fd591936a9a8ef437ea",
+  "bytes": 78496,
+  "fetchedAt": "2026-12-16T22:37:53.355Z",
+  "lastChangedAt": "2026-12-16T22:37:53.355Z",
+  "lastStatus": 200,
+  "finalUrl": "https://research.google/blog/rss/",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "100 items"
+}

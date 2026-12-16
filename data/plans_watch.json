@@ -1,0 +1,102 @@
+{
+  "source": "plans-watchlist",
+  "fetchedAt": "2026-12-16T22:37:50.406Z",
+  "entries": [
+    {
+      "id": "claude-pricing",
+      "vendor": "Anthropic",
+      "url": "https://claude.com/pricing",
+      "mode": "jsonld-faq",
+      "hash": "44769ddea561692f27958a5c184b86bc71d3b864a6cec7e66164ffc00bf38965",
+      "lastmod": null,
+      "lastCheckedAt": "2026-12-16T22:37:50.406Z",
+      "lastChangedAt": "2026-12-16T22:37:50.406Z",
+      "status": "ok",
+      "finalUrl": "https://claude.com/pricing"
+    },
+    {
+      "id": "chatgpt-pricing",
+      "vendor": "OpenAI",
+      "url": "https://chatgpt.com/pricing",
+      "mode": "text-hash",
+      "hash": "0e9e27d502a9d7753da720da7971506de16abb1f75d941a734de155f9255c17d",
+      "lastmod": null,
+      "lastCheckedAt": "2026-12-16T22:37:50.406Z",
+      "lastChangedAt": "2026-12-16T22:37:50.406Z",
+      "status": "ok",
+      "finalUrl": "https://chatgpt.com/pricing/"
+    },
+    {
+      "id": "google-ai-plans",
+      "vendor": "Google",
+      "url": "https://gemini.google/subscriptions/",
+      "mode": "jsonld-faq",
+      "hash": "24f1296b540eef96285657bb33b5a2f846c4353dda10a8aa060fc45adb4c23c0",
+      "lastmod": null,
+      "lastCheckedAt": "2026-12-16T22:37:50.406Z",
+      "lastChangedAt": "2026-12-16T22:37:50.406Z",
+      "status": "ok",
+      "finalUrl": "https://gemini.google/subscriptions/"
+    },
+    {
+      "id": "github-copilot-plans",
+      "vendor": "GitHub",
+      "url": "https://github.com/features/copilot/plans",
+      "mode": "jsonld-faq",
+      "hash": "9c49a18dd7f235dff2add50b9fbe25922a20a74a1038e2eb784970df08253aa9",
+      "lastmod": null,
+      "lastCheckedAt": "2026-12-16T22:37:50.406Z",
+      "lastChangedAt": "2026-12-16T22:37:50.406Z",
+      "status": "ok",
+      "finalUrl": "https://github.com/features/copilot/plans"
+    },
+    {
+      "id": "mistral-pricing",
+      "vendor": "Mistral",
+      "url": "https://mistral.ai/pricing",
+      "mode": "text-hash",
+      "hash": "bc9d7fc844ac911ebce5f39c95fbc651f9e0b048ab76529811c2eea395f7af25",
+      "lastmod": null,
+      "lastCheckedAt": "2026-12-16T22:37:50.406Z",
+      "lastChangedAt": "2026-12-16T22:37:50.406Z",
+      "status": "ok",
+      "finalUrl": "https://mistral.ai/pricing/"
+    },
+    {
+      "id": "perplexity-pricing",
+      "vendor": "Perplexity",
+      "url": "https://www.perplexity.ai/pro",
+      "mode": "manual",
+      "hash": null,
+      "lastmod": null,
+      "lastCheckedAt": null,
+      "lastChangedAt": null,
+      "status": "manual",
+      "finalUrl": null
+    },
+    {
+      "id": "grok-pricing",
+      "vendor": "xAI / SpaceX SI",
+      "url": "https://grok.com/pricing",
+      "mode": "manual",
+      "hash": null,
+      "lastmod": null,
+      "lastCheckedAt": null,
+      "lastChangedAt": null,
+      "status": "manual",
+      "finalUrl": null
+    },
+    {
+      "id": "microsoft-365-premium",
+      "vendor": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/premium",
+      "mode": "manual",
+      "hash": null,
+      "lastmod": null,
+      "lastCheckedAt": null,
+      "lastChangedAt": null,
+      "status": "manual",
+      "finalUrl": null
+    }
+  ]
+}

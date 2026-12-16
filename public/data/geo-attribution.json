@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-16T22:40:09.943Z",
+  "entries": [
+    {
+      "name": "Wikidata",
+      "licence": "CC0 1.0",
+      "url": "https://www.wikidata.org/"
+    },
+    {
+      "name": "Epoch AI, 'AI data centers'",
+      "licence": "CC BY 4.0",
+      "url": "https://epoch.ai/data/data-centers"
+    },
+    {
+      "name": "OpenStreetMap contributors (Nominatim geocoding)",
+      "licence": "ODbL",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "name": "huggingface/ai-deadlines",
+      "licence": "MIT",
+      "url": "https://github.com/huggingface/ai-deadlines"
+    },
+    {
+      "name": "Natural Earth / world-atlas",
+      "licence": "Public domain / ISC",
+      "url": "https://www.naturalearthdata.com/"
+    },
+    {
+      "name": "NASA Earth Observatory Black Marble",
+      "licence": "NASA imagery, not copyrighted; credit NASA",
+      "url": "https://earthobservatory.nasa.gov/features/NightLights"
+    }
+  ]
+}

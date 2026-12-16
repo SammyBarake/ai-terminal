@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "40422a6ca222c912459504a1d1617a7a420b5668e552c1c13756e62e7670801e",
+  "hash": "40422a6ca222c912459504a1d1617a7a420b5668e552c1c13756e62e7670801e",
+  "bytes": 1719242,
+  "fetchedAt": "2026-12-16T22:37:56.478Z",
+  "lastChangedAt": "2026-12-16T22:37:56.478Z",
+  "lastStatus": 200,
+  "finalUrl": "https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.LG",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "300 items (capped from 793)"
+}

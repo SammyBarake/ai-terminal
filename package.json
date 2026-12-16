@@ -1,0 +1,52 @@
+{
+  "name": "ai-terminal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "ingest": "tsx scripts/ingest/run.ts",
+    "ingest:frequent": "tsx scripts/ingest/run.ts --cadence frequent",
+    "ingest:daily": "tsx scripts/ingest/run.ts --cadence daily",
+    "ingest:weekly": "tsx scripts/ingest/run.ts --cadence weekly",
+    "geo": "tsx scripts/build-geo.ts",
+    "textures": "tsx scripts/fetch-textures.ts",
+    "backfill:lmarena": "tsx scripts/backfill/lmarena-full.ts",
+    "backfill:litellm": "tsx scripts/backfill/litellm-history.ts"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "feedparser": "^2.6.1",
+    "fflate": "^0.8.4",
+    "hyparquet": "^1.35.2",
+    "hyparquet-compressors": "^1.1.5",
+    "next": "16.5.2",
+    "p-queue": "^10.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-globe.gl": "^2.38.0",
+    "robots-parser": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/feedparser": "^2.2.8",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/topojson-client": "^3.1.5",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5"
+  },
+  "type": "module"
+}

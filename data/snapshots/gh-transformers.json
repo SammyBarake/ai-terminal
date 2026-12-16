@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"0b28bf1ee97d6fd37666a1ea1fc4eb22\"",
+  "hash": "0b28bf1ee97d6fd37666a1ea1fc4eb2279e1a4c7024a9314e6450b26810ec4c3",
+  "bytes": 1041511,
+  "fetchedAt": "2026-12-16T22:37:54.707Z",
+  "lastChangedAt": "2026-12-16T22:37:54.707Z",
+  "lastStatus": 200,
+  "finalUrl": "https://github.com/huggingface/transformers/releases.atom",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "10 items"
+}

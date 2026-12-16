@@ -1,0 +1,12 @@
+{
+  "consecutiveFailures": 0,
+  "hash": "0ae54eb4639b4c17ff823a5e600163542d05795922490ffc2550b813ecfdaa41",
+  "bytes": 302613,
+  "fetchedAt": "2026-12-16T22:37:54.192Z",
+  "lastChangedAt": "2026-12-16T22:37:54.192Z",
+  "lastStatus": 200,
+  "finalUrl": "https://platform.claude.com/docs/en/release-notes/feed.xml",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "100 items (capped from 221)"
+}

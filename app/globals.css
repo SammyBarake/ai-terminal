@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #07090d;
+  --color-panel: #0d1117;
+  --color-panel-2: #121923;
+  --color-line: #1e2733;
+  --color-ink: #e6edf3;
+  --color-muted: #8b98a8;
+  --color-accent: #4cc9f0;
+  --color-accent-2: #f7b32b;
+  --color-ok: #3fb950;
+  --color-warn: #d29922;
+  --color-bad: #f85149;
+  --font-mono: ui-monospace, "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace;
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  background-image:
+    radial-gradient(1200px 600px at 20% -10%, rgba(76, 201, 240, 0.08), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(247, 179, 43, 0.05), transparent 60%);
+}
+
+a {
+  color: inherit;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+table.data th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.6875rem;
+  padding: 0.5rem 0.625rem;
+  border-bottom: 1px solid var(--color-line);
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  background: var(--color-panel);
+}
+table.data td {
+  padding: 0.4375rem 0.625rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+  vertical-align: top;
+}
+table.data tr:hover td {
+  background: color-mix(in srgb, var(--color-panel-2) 70%, transparent);
+}
+table.data td.num,
+table.data th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-line);
+  border-radius: 6px;
+}

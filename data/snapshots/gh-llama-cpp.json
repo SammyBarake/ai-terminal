@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"16f479e70cf422164d71b53274839256\"",
+  "hash": "16f479e70cf422164d71b53274839256c06379279c964473b901c18e402def8d",
+  "bytes": 405792,
+  "fetchedAt": "2026-12-16T22:37:54.868Z",
+  "lastChangedAt": "2026-12-16T22:37:54.868Z",
+  "lastStatus": 200,
+  "finalUrl": "https://github.com/ggml-org/llama.cpp/releases.atom",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "10 items"
+}

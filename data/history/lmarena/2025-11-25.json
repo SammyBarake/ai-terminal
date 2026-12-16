@@ -1,0 +1,29 @@
+{
+  "source": "lmarena",
+  "date": "2025-11-25",
+  "licence": "CC BY 4.0",
+  "attribution": "Arena scores: LMArena leaderboard dataset (CC BY 4.0)",
+  "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+  "generatedAt": "2026-12-16T22:47:53.063Z",
+  "rows": [
+    {"model":"gemini-3-pro","organization":"google","rating":1482.12,"rank":1,"votes":5751,"category":"webdev/overall"},
+    {"model":"claude-sonnet-4-5-20250929-thinking-32k","organization":"anthropic","rating":1403.58,"rank":2,"votes":5055,"category":"webdev/overall"},
+    {"model":"gpt-5.1-medium","organization":"openai","rating":1401.45,"rank":3,"votes":2115,"category":"webdev/overall"},
+    {"model":"gpt-5-medium","organization":"openai","rating":1398.52,"rank":4,"votes":3934,"category":"webdev/overall"},
+    {"model":"claude-opus-4-1-20250805","organization":"anthropic","rating":1396.7,"rank":5,"votes":4907,"category":"webdev/overall"},
+    {"model":"claude-sonnet-4-5-20250929","organization":"anthropic","rating":1387,"rank":6,"votes":6118,"category":"webdev/overall"},
+    {"model":"glm-4.6","organization":"zai","rating":1371.95,"rank":7,"votes":4734,"category":"webdev/overall"},
+    {"model":"gpt-5.1","organization":"openai","rating":1360.91,"rank":8,"votes":4185,"category":"webdev/overall"},
+    {"model":"kimi-k2-thinking-turbo","organization":"moonshot","rating":1357.25,"rank":9,"votes":3929,"category":"webdev/overall"},
+    {"model":"gpt-5.1-codex","organization":"openai","rating":1339.84,"rank":10,"votes":2493,"category":"webdev/overall"},
+    {"model":"minimax-m2","organization":"minimax","rating":1305.51,"rank":11,"votes":4635,"category":"webdev/overall"},
+    {"model":"deepseek-v3.2-exp","organization":"deepseek","rating":1293.07,"rank":12,"votes":4356,"category":"webdev/overall"},
+    {"model":"qwen3-coder-480b-a35b-instruct","organization":"alibaba","rating":1286.88,"rank":13,"votes":4857,"category":"webdev/overall"},
+    {"model":"claude-haiku-4-5-20251001","organization":"anthropic","rating":1282.26,"rank":14,"votes":4862,"category":"webdev/overall"},
+    {"model":"gpt-5.1-codex-mini","organization":"openai","rating":1252.5,"rank":15,"votes":1562,"category":"webdev/overall"},
+    {"model":"grok-4-1-fast-reasoning","organization":"xai","rating":1221.97,"rank":16,"votes":1231,"category":"webdev/overall"},
+    {"model":"gemini-2.5-pro","organization":"google","rating":1210.22,"rank":17,"votes":3503,"category":"webdev/overall"},
+    {"model":"grok-4.1-thinking","organization":"xai","rating":1208.15,"rank":18,"votes":1227,"category":"webdev/overall"},
+    {"model":"grok-code-fast-1","organization":"xai","rating":1121.36,"rank":19,"votes":727,"category":"webdev/overall"}
+  ]
+}

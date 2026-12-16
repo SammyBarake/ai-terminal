@@ -1,0 +1,6 @@
+{
+  "consecutiveFailures": 1,
+  "fetchedAt": "2026-12-16T22:37:57.921Z",
+  "staleSince": "2026-12-16T22:37:57.921Z",
+  "lastError": "HTTP 404 for https://bensbites.beehiiv.com/feed"
+}

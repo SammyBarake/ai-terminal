@@ -1,0 +1,28 @@
+{
+  "source": "lmarena",
+  "date": "2023-07-17",
+  "licence": "CC BY 4.0",
+  "attribution": "Arena scores: LMArena leaderboard dataset (CC BY 4.0)",
+  "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+  "generatedAt": "2026-12-16T22:47:53.063Z",
+  "rows": [
+    {"model":"vicuna-33b","organization":"LMSYS","rating":1096,"rank":1,"votes":null,"category":"text/overall"},
+    {"model":"vicuna-13b","organization":"LMSYS","rating":1055,"rank":2,"votes":null,"category":"text/overall"},
+    {"model":"mpt-30b-chat","organization":"MosaicML","rating":1049,"rank":3,"votes":null,"category":"text/overall"},
+    {"model":"guanaco-33b","organization":"UW","rating":1044,"rank":4,"votes":null,"category":"text/overall"},
+    {"model":"wizardlm-13b","organization":"microsoft","rating":1043,"rank":5,"votes":null,"category":"text/overall"},
+    {"model":"palm-2","organization":"google","rating":1019,"rank":6,"votes":null,"category":"text/overall"},
+    {"model":"vicuna-7b","organization":"LMSYS","rating":1006,"rank":7,"votes":null,"category":"text/overall"},
+    {"model":"koala-13b","organization":"UC Berkeley","rating":987,"rank":8,"votes":null,"category":"text/overall"},
+    {"model":"gpt4all-13b-snoozy","organization":"Nomic AI","rating":971,"rank":9,"votes":null,"category":"text/overall"},
+    {"model":"mpt-7b-chat","organization":"MosaicML","rating":951,"rank":10,"votes":null,"category":"text/overall"},
+    {"model":"RWKV-4-Raven-14B","organization":"RWKV","rating":946,"rank":11,"votes":null,"category":"text/overall"},
+    {"model":"alpaca-13b","organization":"Stanford","rating":926,"rank":12,"votes":null,"category":"text/overall"},
+    {"model":"oasst-pythia-12b","organization":"OpenAssistant","rating":919,"rank":13,"votes":null,"category":"text/overall"},
+    {"model":"chatglm-6b","organization":"Tsinghua","rating":904,"rank":14,"votes":null,"category":"text/overall"},
+    {"model":"fastchat-t5-3b","organization":"LMSYS","rating":897,"rank":15,"votes":null,"category":"text/overall"},
+    {"model":"stablelm-tuned-alpha-7b","organization":"Stability AI","rating":867,"rank":16,"votes":null,"category":"text/overall"},
+    {"model":"dolly-v2-12b","organization":"Databricks","rating":846,"rank":17,"votes":null,"category":"text/overall"},
+    {"model":"llama-13b","organization":"meta","rating":821,"rank":18,"votes":null,"category":"text/overall"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "consecutiveFailures": 0,
+  "hash": "79ca103a92c7e97c20612b9b85c9c1cf9ce084d53ef9f26c58e1fed9e21524ca",
+  "bytes": 16278,
+  "fetchedAt": "2026-12-16T22:37:53.132Z",
+  "lastChangedAt": "2026-12-16T22:37:53.132Z",
+  "lastStatus": 200,
+  "finalUrl": "https://claude.com/resources/articles/rss.xml",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "46 items"
+}

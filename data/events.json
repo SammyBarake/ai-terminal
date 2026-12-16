@@ -1,0 +1,103 @@
+{
+  "_readme": "Hand-maintained industry events (no structured public source exists). Academic conferences come from huggingface/ai-deadlines automatically. Fill start/end from the official site each year.",
+  "events": [
+    {
+      "id": "event-nvidia-gtc",
+      "name": "NVIDIA GTC",
+      "kind": "event",
+      "operator": "NVIDIA",
+      "city": "San Jose",
+      "country": "United States",
+      "lat": 37.3297,
+      "lon": -121.8889,
+      "approx": true,
+      "start": null,
+      "end": null,
+      "url": "https://www.nvidia.com/gtc/"
+    },
+    {
+      "id": "event-google-io",
+      "name": "Google I/O",
+      "kind": "event",
+      "operator": "Google",
+      "city": "Mountain View",
+      "country": "United States",
+      "lat": 37.4267,
+      "lon": -122.0806,
+      "approx": true,
+      "start": null,
+      "end": null,
+      "url": "https://io.google/"
+    },
+    {
+      "id": "event-wwdc",
+      "name": "Apple WWDC",
+      "kind": "event",
+      "operator": "Apple",
+      "city": "Cupertino",
+      "country": "United States",
+      "lat": 37.3349,
+      "lon": -122.009,
+      "approx": true,
+      "start": null,
+      "end": null,
+      "url": "https://developer.apple.com/wwdc/"
+    },
+    {
+      "id": "event-openai-devday",
+      "name": "OpenAI DevDay",
+      "kind": "event",
+      "operator": "OpenAI",
+      "city": "San Francisco",
+      "country": "United States",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "approx": true,
+      "start": null,
+      "end": null,
+      "url": "https://openai.com/devday/"
+    },
+    {
+      "id": "event-ai-engineer-worlds-fair",
+      "name": "AI Engineer World's Fair",
+      "kind": "event",
+      "operator": "AI Engineer",
+      "city": "San Francisco",
+      "country": "United States",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "approx": true,
+      "start": null,
+      "end": null,
+      "url": "https://www.ai.engineer/"
+    },
+    {
+      "id": "event-web-summit",
+      "name": "Web Summit",
+      "kind": "event",
+      "operator": "Web Summit",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7682,
+      "lon": -9.0944,
+      "approx": true,
+      "start": null,
+      "end": null,
+      "url": "https://websummit.com/"
+    },
+    {
+      "id": "event-ces",
+      "name": "CES",
+      "kind": "event",
+      "operator": "CTA",
+      "city": "Las Vegas",
+      "country": "United States",
+      "lat": 36.1312,
+      "lon": -115.1517,
+      "approx": true,
+      "start": null,
+      "end": null,
+      "url": "https://www.ces.tech/"
+    }
+  ]
+}

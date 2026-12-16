@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "\"a36c445ece3a25054ef1b20bcd02eaae\"",
+  "lastModified": "Wed, 16 Dec 2026 19:39:42 GMT",
+  "hash": "6d9ed4e16188343d7af845dad2fcba1d14df0ed45eaa2a8dc9cbce7e3436fc4f",
+  "bytes": 337936,
+  "fetchedAt": "2026-12-16T22:37:57.023Z",
+  "lastChangedAt": "2026-12-16T22:37:57.023Z",
+  "lastStatus": 200,
+  "finalUrl": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "30 items"
+}

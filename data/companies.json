@@ -1,0 +1,200 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "kind": "lab",
+    "qid": "Q21708200",
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "openai.com",
+    "notes": "Wikidata has a duplicate item Q124605186; use Q21708200. HQ qualifier coordinate exists."
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "kind": "lab",
+    "qid": "Q116758847",
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "anthropic.com",
+    "notes": "Wikidata HQ resolves to San Francisco centroid only; add a precise point in overrides.json if desired."
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral AI",
+    "kind": "lab",
+    "qid": "Q119718658",
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "mistral.ai",
+    "notes": null
+  },
+  {
+    "id": "google-deepmind",
+    "name": "Google DeepMind",
+    "kind": "lab",
+    "qid": "Q15733006",
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "deepmind.google",
+    "notes": "Two HQs on Wikidata (London, Mountain View)."
+  },
+  {
+    "id": "xai",
+    "name": "xAI (SpaceX Super Intelligence)",
+    "kind": "lab",
+    "qid": null,
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "x.ai",
+    "notes": "Acquired by SpaceX in 2026; legal entity now SpaceX Super Intelligence LLC. Look up the current QID on wikidata.org before enabling."
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "kind": "lab",
+    "qid": null,
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "cohere.com",
+    "notes": "QID not yet verified."
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "kind": "startup",
+    "qid": null,
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "huggingface.co",
+    "notes": "QID not yet verified."
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "kind": "lab",
+    "qid": null,
+    "cik": null,
+    "ticker": null,
+    "lei": null,
+    "domain": "deepseek.com",
+    "notes": "QID not yet verified."
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "kind": "public-company",
+    "qid": "Q182477",
+    "cik": 1045810,
+    "ticker": "NVDA",
+    "lei": null,
+    "domain": "nvidia.com",
+    "notes": null
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "kind": "public-company",
+    "qid": "Q2283",
+    "cik": 789019,
+    "ticker": "MSFT",
+    "lei": null,
+    "domain": "microsoft.com",
+    "notes": null
+  },
+  {
+    "id": "alphabet",
+    "name": "Alphabet",
+    "kind": "public-company",
+    "qid": "Q20800404",
+    "cik": 1652044,
+    "ticker": "GOOGL",
+    "lei": null,
+    "domain": "abc.xyz",
+    "notes": null
+  },
+  {
+    "id": "meta",
+    "name": "Meta Platforms",
+    "kind": "public-company",
+    "qid": "Q380",
+    "cik": 1326801,
+    "ticker": "META",
+    "lei": null,
+    "domain": "meta.com",
+    "notes": null
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "kind": "public-company",
+    "qid": "Q3884",
+    "cik": 1018724,
+    "ticker": "AMZN",
+    "lei": null,
+    "domain": "amazon.com",
+    "notes": null
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "kind": "public-company",
+    "qid": "Q312",
+    "cik": 320193,
+    "ticker": "AAPL",
+    "lei": null,
+    "domain": "apple.com",
+    "notes": null
+  },
+  {
+    "id": "oracle",
+    "name": "Oracle",
+    "kind": "public-company",
+    "qid": null,
+    "cik": 1341439,
+    "ticker": "ORCL",
+    "lei": null,
+    "domain": "oracle.com",
+    "notes": "QID not yet verified."
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "kind": "public-company",
+    "qid": "Q128896",
+    "cik": 2488,
+    "ticker": "AMD",
+    "lei": null,
+    "domain": "amd.com",
+    "notes": null
+  },
+  {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "kind": "public-company",
+    "qid": null,
+    "cik": 1730168,
+    "ticker": "AVGO",
+    "lei": null,
+    "domain": "broadcom.com",
+    "notes": "QID not yet verified."
+  },
+  {
+    "id": "tsmc",
+    "name": "TSMC",
+    "kind": "public-company",
+    "qid": "Q713418",
+    "cik": null,
+    "ticker": "TSM",
+    "lei": null,
+    "domain": "tsmc.com",
+    "notes": "Files 20-F; CIK not yet verified so SEC fetch is skipped."
+  }
+]

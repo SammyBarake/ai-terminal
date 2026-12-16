@@ -1,0 +1,9 @@
+{
+  "consecutiveFailures": 0,
+  "fetchedAt": "2026-12-16T22:53:11.163Z",
+  "lastChangedAt": "2026-12-16T22:53:11.163Z",
+  "lastStatus": 200,
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "0 models, 863 prices; 2577 token meters grouped, 2960 non-standard meters skipped, 8 pages, eastus2,westeurope,westus"
+}

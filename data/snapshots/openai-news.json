@@ -1,0 +1,12 @@
+{
+  "consecutiveFailures": 0,
+  "hash": "8917018d784994c885df0e4690dbeb1ae4fcf193490ad90fa27ef9f0ea33a2b3",
+  "bytes": 906156,
+  "fetchedAt": "2026-12-16T22:37:52.856Z",
+  "lastChangedAt": "2026-12-16T22:29:14.274Z",
+  "lastStatus": 200,
+  "finalUrl": "https://openai.com/news/rss.xml",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "100 items (capped from 1472)"
+}

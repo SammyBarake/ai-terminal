@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-16T22:38:16.199Z",
+  "pages": [
+    {
+      "id": "status-claude",
+      "name": "Claude",
+      "url": "https://status.claude.com",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "components": [
+        {
+          "name": "claude.ai",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Platform on AWS",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Console (platform.claude.com)",
+          "status": "operational"
+        },
+        {
+          "name": "Claude in Microsoft Foundry",
+          "status": "operational"
+        },
+        {
+          "name": "Claude API (api.anthropic.com)",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Models on Google Cloud (Anthropic managed)",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Code",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Cowork",
+          "status": "operational"
+        },
+        {
+          "name": "Claude for Government",
+          "status": "operational"
+        }
+      ],
+      "incidents": [],
+      "updatedAt": "2026-12-16T21:05:44.159Z",
+      "fetchedAt": "2026-12-16T22:29:14.087Z"
+    },
+    {
+      "id": "status-cohere",
+      "name": "Cohere",
+      "url": "https://status.cohere.com/",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "components": [
+        {
+          "name": "All Endpoints",
+          "status": "operational"
+        },
+        {
+          "name": "embeddings",
+          "status": "operational"
+        },
+        {
+          "name": "All Models",
+          "status": "operational"
+        },
+        {
+          "name": "command-a-plus-05-2026",
+          "status": "operational"
+        },
+        {
+          "name": "command-a-reasoning-08-2025",
+          "status": "operational"
+        },
+        {
+          "name": "command-a-vision-07-2025",
+          "status": "operational"
+        },
+        {
+          "name": "command-a-translate-08-2025",
+          "status": "operational"
+        },
+        {
+          "name": "command-a-03-2025",
+          "status": "operational"
+        },
+        {
+          "name": "command-r-plus-08-2024",
+          "status": "operational"
+        },
+        {
+          "name": "command-r-08-2024",
+          "status": "operational"
+        },
+        {
+          "name": "command-r7b-12-2024",
+          "status": "operational"
+        },
+        {
+          "name": "embed-v4.0",
+          "status": "operational"
+        },
+        {
+          "name": "embed-english-v3.0",
+          "status": "operational"
+        },
+        {
+          "name": "embed-english-light-v3.0",
+          "status": "operational"
+        },
+        {
+          "name": "embed-multilingual-v3.0",
+          "status": "operational"
+        },
+        {
+          "name": "embed-multilingual-light-v3.0",
+          "status": "operational"
+        },
+        {
+          "name": "rerank-v4.0-fast",
+          "status": "operational"
+        },
+        {
+          "name": "rerank-v4.0-pro",
+          "status": "operational"
+        },
+        {
+          "name": "rerank-v3.5",
+          "status": "operational"
+        },
+        {
+          "name": "rerank-english-v3.0",
+          "status": "operational"
+        },
+        {
+          "name": "rerank-multilingual-v3.0",
+          "status": "operational"
+        },
+        {
+          "name": "c4ai-aya-vision-32b",
+          "status": "operational"
+        },
+        {
+          "name": "c4ai-aya-expanse-32b",
+          "status": "operational"
+        },
+        {
+          "name": "tiny-aya-base",
+          "status": "operational"
+        },
+        {
+          "name": "tiny-aya-global",
+          "status": "operational"
+        }
+      ],
+      "incidents": [],
+      "updatedAt": "2026-09-01T15:46:17Z",
+      "fetchedAt": "2026-12-16T22:37:51.534Z"
+    },
+    {
+      "id": "status-mistral",
+      "name": "Mistral",
+      "url": "https://status.mistral.ai",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "components": [
+        {
+          "name": "Completion API",
+          "status": "operational"
+        },
+        {
+          "name": "Embedding API",
+          "status": "operational"
+        },
+        {
+          "name": "OCR API",
+          "status": "operational"
+        },
+        {
+          "name": "Agents API",
+          "status": "operational"
+        },
+        {
+          "name": "Conversations API",
+          "status": "operational"
+        },
+        {
+          "name": "Fine-Tuning API",
+          "status": "operational"
+        },
+        {
+          "name": "Audio API",
+          "status": "operational"
+        },
+        {
+          "name": "Integrations API",
+          "status": "operational"
+        },
+        {
+          "name": "Files API",
+          "status": "operational"
+        },
+        {
+          "name": "Batch API",
+          "status": "operational"
+        },
+        {
+          "name": "Workflows API",
+          "status": "operational"
+        },
+        {
+          "name": "Console",
+          "status": "operational"
+        },
+        {
+          "name": "Prompts API",
+          "status": "operational"
+        },
+        {
+          "name": "Responses API",
+          "status": "operational"
+        },
+        {
+          "name": "Skills API",
+          "status": "operational"
+        },
+        {
+          "name": "Vibe",
+          "status": "operational"
+        }
+      ],
+      "incidents": [],
+      "updatedAt": "2026-10-15T11:30:27-07:00",
+      "fetchedAt": "2026-12-16T22:37:51.186Z"
+    },
+    {
+      "id": "status-openai",
+      "name": "OpenAI",
+      "url": "https://status.openai.com/",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "components": [
+        {
+          "name": "Chat Completions",
+          "status": "operational"
+        },
+        {
+          "name": "Responses",
+          "status": "operational"
+        },
+        {
+          "name": "Agents",
+          "status": "operational"
+        },
+        {
+          "name": "Decisions",
+          "status": "operational"
+        },
+        {
+          "name": "Fine-tuning",
+          "status": "operational"
+        },
+        {
+          "name": "Embeddings",
+          "status": "operational"
+        },
+        {
+          "name": "Images",
+          "status": "operational"
+        },
+        {
+          "name": "Batch",
+          "status": "operational"
+        },
+        {
+          "name": "Audio",
+          "status": "operational"
+        },
+        {
+          "name": "Moderations",
+          "status": "operational"
+        },
+        {
+          "name": "Realtime",
+          "status": "operational"
+        },
+        {
+          "name": "Files",
+          "status": "operational"
+        },
+        {
+          "name": "Login",
+          "status": "operational"
+        },
+        {
+          "name": "Live",
+          "status": "operational"
+        },
+        {
+          "name": "Conversations",
+          "status": "operational"
+        },
+        {
+          "name": "Login",
+          "status": "operational"
+        },
+        {
+          "name": "ChatGPT Work",
+          "status": "operational"
+        },
+        {
+          "name": "Codex in ChatGPT Desktop",
+          "status": "operational"
+        },
+        {
+          "name": "Compliance API",
+          "status": "operational"
+        },
+        {
+          "name": "Search",
+          "status": "operational"
+        },
+        {
+          "name": "File uploads",
+          "status": "operational"
+        },
+        {
+          "name": "Voice mode",
+          "status": "operational"
+        },
+        {
+          "name": "Image Generation",
+          "status": "operational"
+        },
+        {
+          "name": "Deep Research",
+          "status": "operational"
+        }
+      ],
+      "incidents": [],
+      "updatedAt": "2026-12-10T17:49:04Z",
+      "fetchedAt": "2026-12-16T22:29:14.121Z"
+    },
+    {
+      "id": "status-perplexity",
+      "name": "Perplexity",
+      "url": "https://status.perplexity.com/",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "components": [
+        {
+          "name": "Website",
+          "status": "operational"
+        },
+        {
+          "name": "App",
+          "status": "operational"
+        },
+        {
+          "name": "Computer",
+          "status": "operational"
+        },
+        {
+          "name": "API",
+          "status": "operational"
+        }
+      ],
+      "incidents": [],
+      "updatedAt": "2026-09-18T09:37:22Z",
+      "fetchedAt": "2026-12-16T22:37:52.767Z"
+    }
+  ]
+}

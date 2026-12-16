@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"3f87df5b68fe7f013ebfd86b2773c8a0\"",
+  "hash": "1ee11179a8781e12552487ef17276e01c261c3a708dc2f15060cb1e74c59fae1",
+  "bytes": 225236,
+  "fetchedAt": "2026-12-16T22:37:53.910Z",
+  "lastChangedAt": "2026-12-16T22:37:53.910Z",
+  "lastStatus": 200,
+  "finalUrl": "https://stability.ai/news-updates?format=rss",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "20 items"
+}

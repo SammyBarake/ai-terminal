@@ -1,0 +1,14 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "\"7a064cd6308705ca1dcd3e96a21b1fee\"",
+  "lastModified": "Fri, 11 Dec 2026 23:34:04 GMT",
+  "hash": "4deea96682f431a67db42214506d9f35897112fa07f0c099b20cf4d8c58ae837",
+  "bytes": 156751,
+  "fetchedAt": "2026-12-16T22:37:53.624Z",
+  "lastChangedAt": "2026-12-16T22:37:53.624Z",
+  "lastStatus": 200,
+  "finalUrl": "https://blogs.microsoft.com/feed/",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "10 items"
+}

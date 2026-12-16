@@ -1,0 +1,48 @@
+{
+  "_readme": "Hand-maintained geo points. An entry with the same id as a generated point wins field-by-field. Coordinates marked approx:true are city/venue-level, not surveyed.",
+  "points": [
+    {
+      "id": "dc-colossus-memphis",
+      "name": "xAI Colossus (Memphis)",
+      "kind": "datacenter",
+      "operator": "xAI / SpaceX SI",
+      "city": "Memphis",
+      "country": "United States",
+      "lat": 35.07,
+      "lon": -90.14,
+      "approx": true,
+      "url": "https://x.ai/colossus",
+      "source": "manual",
+      "licence": "Hand-maintained from public announcements",
+      "note": "Epoch lists the address as 5420 Tulane Rd, Memphis; refine once geocoded."
+    },
+    {
+      "id": "dc-stargate-abilene",
+      "name": "Stargate Abilene (OpenAI / Oracle / Crusoe)",
+      "kind": "datacenter",
+      "operator": "OpenAI / Oracle / Crusoe",
+      "city": "Abilene",
+      "country": "United States",
+      "lat": 32.45,
+      "lon": -99.73,
+      "approx": true,
+      "url": "https://openai.com/index/announcing-the-stargate-project/",
+      "source": "manual",
+      "licence": "Hand-maintained from public announcements"
+    },
+    {
+      "id": "dc-fairwater-mount-pleasant",
+      "name": "Microsoft Fairwater (Mount Pleasant, WI)",
+      "kind": "datacenter",
+      "operator": "Microsoft",
+      "city": "Mount Pleasant",
+      "country": "United States",
+      "lat": 42.72,
+      "lon": -87.86,
+      "approx": true,
+      "url": "https://blogs.microsoft.com/",
+      "source": "manual",
+      "licence": "Hand-maintained from public announcements"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "at": "2026-12-16T22:29:14.661Z",
+    "cadence": "all",
+    "ok": 10,
+    "unchanged": 0,
+    "failed": [],
+    "news": {
+      "total": 107,
+      "added": 199
+    },
+    "statusPages": 2,
+    "merge": {
+      "models": 5798,
+      "prices": 15924,
+      "priceChanges": 0
+    }
+  },
+  {
+    "at": "2026-12-16T22:38:16.436Z",
+    "cadence": "all",
+    "ok": 53,
+    "unchanged": 9,
+    "failed": [
+      "status-deepseek",
+      "bens-bites"
+    ],
+    "news": {
+      "total": 1207,
+      "added": 1820
+    },
+    "statusPages": 5,
+    "merge": {
+      "models": 5914,
+      "prices": 15924,
+      "priceChanges": 3036
+    }
+  },
+  {
+    "at": "2026-12-16T22:39:46.566Z",
+    "cadence": "all",
+    "ok": 4,
+    "unchanged": 0,
+    "failed": [],
+    "news": null,
+    "statusPages": null,
+    "merge": {
+      "models": 5964,
+      "prices": 15924,
+      "priceChanges": 0
+    }
+  },
+  {
+    "at": "2026-12-16T22:47:30.489Z",
+    "cadence": "all",
+    "ok": 2,
+    "unchanged": 0,
+    "failed": [],
+    "news": null,
+    "statusPages": null,
+    "merge": {
+      "models": 5964,
+      "prices": 16367,
+      "priceChanges": 0
+    }
+  },
+  {
+    "at": "2026-12-16T22:49:15.273Z",
+    "cadence": "all",
+    "ok": 2,
+    "unchanged": 0,
+    "failed": [],
+    "news": null,
+    "statusPages": null,
+    "merge": {
+      "models": 5964,
+      "prices": 16332,
+      "priceChanges": 32
+    }
+  },
+  {
+    "at": "2026-12-16T22:50:09.273Z",
+    "cadence": "all",
+    "ok": 2,
+    "unchanged": 0,
+    "failed": [],
+    "news": null,
+    "statusPages": null,
+    "merge": {
+      "models": 5964,
+      "prices": 16354,
+      "priceChanges": 0
+    }
+  },
+  {
+    "at": "2026-12-16T22:50:58.338Z",
+    "cadence": "all",
+    "ok": 1,
+    "unchanged": 1,
+    "failed": [],
+    "news": null,
+    "statusPages": null,
+    "merge": {
+      "models": 5964,
+      "prices": 16354,
+      "priceChanges": 0
+    }
+  },
+  {
+    "at": "2026-12-16T22:52:28.344Z",
+    "cadence": "all",
+    "ok": 2,
+    "unchanged": 0,
+    "failed": [],
+    "news": null,
+    "statusPages": null,
+    "merge": {
+      "models": 5964,
+      "prices": 17110,
+      "priceChanges": 0
+    }
+  },
+  {
+    "at": "2026-12-16T22:53:28.362Z",
+    "cadence": "all",
+    "ok": 2,
+    "unchanged": 0,
+    "failed": [],
+    "news": null,
+    "statusPages": null,
+    "merge": {
+      "models": 5964,
+      "prices": 17110,
+      "priceChanges": 0
+    }
+  }
+]

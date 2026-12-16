@@ -1,0 +1,1386 @@
+{
+  "source": "aider-polyglot",
+  "fetchedAt": "2026-12-16T22:29:14.043Z",
+  "rows": [
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Gemini 2.0 Pro exp-02-05",
+      "organization": null,
+      "score": 35.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-02-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 20.4,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 34.8,
+        "wellFormedPercent": 100,
+        "command": "aider --model gemini/gemini-2.0-pro-exp-02-05"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-4o-mini-2024-07-18",
+      "organization": null,
+      "score": 3.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-21",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 0.9,
+        "editFormat": "whole",
+        "totalCostUsd": 0.3236,
+        "secondsPerCase": 17.3,
+        "wellFormedPercent": 100,
+        "command": "aider --model gpt-4o-mini-2024-07-18"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-3-5-sonnet-20241022",
+      "organization": null,
+      "score": 51.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-17",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 22.2,
+        "editFormat": "diff",
+        "totalCostUsd": 14.4063,
+        "secondsPerCase": 21.4,
+        "wellFormedPercent": 99.6,
+        "command": "aider --model claude-3-5-sonnet-20241022"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-4o-2024-11-20",
+      "organization": null,
+      "score": 18.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-30",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 4.9,
+        "editFormat": "diff",
+        "totalCostUsd": 6.7351,
+        "secondsPerCase": 12.1,
+        "wellFormedPercent": 95.1,
+        "command": "aider --model gpt-4o-2024-11-20"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-4o-2024-08-06",
+      "organization": null,
+      "score": 23.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-30",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 4.9,
+        "editFormat": "diff",
+        "totalCostUsd": 7.0286,
+        "secondsPerCase": 16,
+        "wellFormedPercent": 94.2,
+        "command": "aider --model gpt-4o-2024-08-06"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o1-2024-12-17 (high)",
+      "organization": null,
+      "score": 61.7,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-21",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 23.7,
+        "editFormat": "diff",
+        "totalCostUsd": 186.4958,
+        "secondsPerCase": 133.2,
+        "wellFormedPercent": 91.5,
+        "command": "aider --model openrouter/openai/o1"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek Chat V2.5",
+      "organization": null,
+      "score": 17.8,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-21",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 5.3,
+        "editFormat": "diff",
+        "totalCostUsd": 0.5101,
+        "secondsPerCase": 184,
+        "wellFormedPercent": 92.9,
+        "command": "aider --model deepseek/deepseek-chat"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-3-5-haiku-20241022",
+      "organization": null,
+      "score": 28,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-21",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 7.1,
+        "editFormat": "diff",
+        "totalCostUsd": 6.0583,
+        "secondsPerCase": 31.8,
+        "wellFormedPercent": 91.1,
+        "command": "aider --model claude-3-5-haiku-20241022"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Qwen2.5-Coder-32B-Instruct",
+      "organization": null,
+      "score": 8,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-22",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 4.4,
+        "editFormat": "diff",
+        "totalCostUsd": 0,
+        "secondsPerCase": 84.4,
+        "wellFormedPercent": 71.6,
+        "command": "aider --model openai/Qwen/Qwen2.5-Coder-32B-Instruct # via hyperbolic"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o1-mini-2024-09-12",
+      "organization": null,
+      "score": 32.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-22",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 5.8,
+        "editFormat": "whole",
+        "totalCostUsd": 18.577,
+        "secondsPerCase": 34.7,
+        "wellFormedPercent": 96.9,
+        "command": "aider --model o1-mini"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-exp-1206",
+      "organization": null,
+      "score": 38.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-22",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 19.6,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 45.5,
+        "wellFormedPercent": 98.2,
+        "command": "aider --model gemini/gemini-exp-1206"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-2.0-flash-exp",
+      "organization": null,
+      "score": 22.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-22",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 11.6,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 12.2,
+        "wellFormedPercent": 100,
+        "command": "aider --model gemini/gemini-2.0-flash-exp"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "yi-lightning",
+      "organization": null,
+      "score": 12.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-23",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 5.8,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 146.7,
+        "wellFormedPercent": 92.9,
+        "command": "aider --model openai/yi-lightning"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek Chat V3 (prev)",
+      "organization": null,
+      "score": 48.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 22.7,
+        "editFormat": "diff",
+        "totalCostUsd": 0.3369,
+        "secondsPerCase": 34.8,
+        "wellFormedPercent": 98.7,
+        "command": "aider --model deepseek/deepseek-chat"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Qwen2.5-Coder-32B-Instruct",
+      "organization": null,
+      "score": 16.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2024-12-26",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 4.9,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 42,
+        "wellFormedPercent": 99.6,
+        "command": "aider --model openai/Qwen2.5-Coder-32B-Instruct"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Codestral 25.01",
+      "organization": null,
+      "score": 11.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-13",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 4,
+        "editFormat": "whole",
+        "totalCostUsd": 1.9834,
+        "secondsPerCase": 9.3,
+        "wellFormedPercent": 100,
+        "command": "aider --model mistral/codestral-latest"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek R1",
+      "organization": null,
+      "score": 56.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-20",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 26.7,
+        "editFormat": "diff",
+        "totalCostUsd": 5.4193,
+        "secondsPerCase": 113.7,
+        "wellFormedPercent": 96.9,
+        "command": "aider --model deepseek/deepseek-reasoner"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek R1 + claude-3-5-sonnet-20241022",
+      "organization": null,
+      "score": 64,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-23",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 27.1,
+        "editFormat": "architect",
+        "totalCostUsd": 13.2933,
+        "secondsPerCase": 251.6,
+        "wellFormedPercent": 100,
+        "command": "aider --architect --model r1 --editor-model sonnet"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "qwen-max-2025-01-25",
+      "organization": null,
+      "score": 21.8,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-28",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 9.3,
+        "editFormat": "diff",
+        "totalCostUsd": null,
+        "secondsPerCase": 39.5,
+        "wellFormedPercent": 90.2,
+        "command": "OPENAI_API_BASE=https://dashscope-intl.aliyuncs.com/compatible-mode/v1 aider --model openai/qwen-max-2025-01-25"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o3-mini (medium)",
+      "organization": null,
+      "score": 53.8,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-31",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 19.1,
+        "editFormat": "diff",
+        "totalCostUsd": 8.8599,
+        "secondsPerCase": 47.2,
+        "wellFormedPercent": 95.1,
+        "command": "aider --model o3-mini"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o3-mini (high)",
+      "organization": null,
+      "score": 60.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-31",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 21,
+        "editFormat": "diff",
+        "totalCostUsd": 18.1584,
+        "secondsPerCase": 124.6,
+        "wellFormedPercent": 93.3,
+        "command": "aider --model o3-mini --reasoning-effort high"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-2.0-flash-thinking-exp-01-21",
+      "organization": null,
+      "score": 18.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-01-21",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 5.8,
+        "editFormat": "diff",
+        "totalCostUsd": 0,
+        "secondsPerCase": 24.2,
+        "wellFormedPercent": 77.8,
+        "command": "aider --model gemini/gemini-2.0-flash-thinking-exp-01-21"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "chatgpt-4o-latest (2025-02-15)",
+      "organization": null,
+      "score": 27.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-02-15",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 9,
+        "editFormat": "diff",
+        "totalCostUsd": 14.3703,
+        "secondsPerCase": 12.4,
+        "wellFormedPercent": 93.3,
+        "command": "aider --model chatgpt-4o-latest"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-3-7-sonnet-20250219 (no thinking)",
+      "organization": null,
+      "score": 60.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-02-24",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 24.4,
+        "editFormat": "diff",
+        "totalCostUsd": 17.7191,
+        "secondsPerCase": 28.3,
+        "wellFormedPercent": 93.3,
+        "command": "aider --model sonnet"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-3-7-sonnet-20250219 (32k thinking tokens)",
+      "organization": null,
+      "score": 64.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-02-24",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 29.3,
+        "editFormat": "diff",
+        "totalCostUsd": 36.8343,
+        "secondsPerCase": 105.2,
+        "wellFormedPercent": 97.8,
+        "command": "aider --model anthropic/claude-3-7-sonnet-20250219 --thinking-tokens 32k"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-4.5-preview",
+      "organization": null,
+      "score": 44.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-02-27",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 22.3,
+        "editFormat": "diff",
+        "totalCostUsd": 183.1802,
+        "secondsPerCase": 113.5,
+        "wellFormedPercent": 97.3,
+        "command": "aider --model openai/gpt-4.5-preview"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "QwQ-32B",
+      "organization": null,
+      "score": 20.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-03-06",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 8,
+        "editFormat": "diff",
+        "totalCostUsd": 0,
+        "secondsPerCase": 228.6,
+        "wellFormedPercent": 67.6,
+        "command": "aider --model fireworks_ai/accounts/fireworks/models/qwq-32b"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "QwQ-32B + Qwen 2.5 Coder Instruct",
+      "organization": null,
+      "score": 26.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-03-07",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 9.8,
+        "editFormat": "architect",
+        "totalCostUsd": 0,
+        "secondsPerCase": 137.4,
+        "wellFormedPercent": 100,
+        "command": "aider --model fireworks_ai/accounts/fireworks/models/qwq-32b --architect"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "command-a-03-2025-quality",
+      "organization": null,
+      "score": 12,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-03-14",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 2.2,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 85.1,
+        "wellFormedPercent": 99.6,
+        "command": "OPENAI_API_BASE=https://api.cohere.ai/compatibility/v1 aider --model openai/command-a-03-2025-quality"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemma-3-27b-it",
+      "organization": null,
+      "score": 4.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-03-15",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 1.8,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 79.7,
+        "wellFormedPercent": 100,
+        "command": "aider --model openrouter/google/gemma-3-27b-it"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek V3 (0324)",
+      "organization": null,
+      "score": 55.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-03-24",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 28,
+        "editFormat": "diff",
+        "totalCostUsd": 1.1164,
+        "secondsPerCase": 290,
+        "wellFormedPercent": 99.6,
+        "command": "aider --model deepseek/deepseek-chat"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Gemini 2.5 Pro Preview 03-25",
+      "organization": null,
+      "score": 72.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-12",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 40.9,
+        "editFormat": "diff-fenced",
+        "totalCostUsd": 0,
+        "secondsPerCase": 45.3,
+        "wellFormedPercent": 92.4,
+        "command": "aider --model gemini/gemini-2.5-pro-preview-03-25"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "chatgpt-4o-latest (2025-03-29)",
+      "organization": null,
+      "score": 45.3,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-03-29",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 16.4,
+        "editFormat": "diff",
+        "totalCostUsd": 19.7416,
+        "secondsPerCase": 10.3,
+        "wellFormedPercent": 64.4,
+        "command": "aider --model chatgpt-4o-latest"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Quasar Alpha",
+      "organization": null,
+      "score": 54.7,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-04",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 21.8,
+        "editFormat": "diff",
+        "totalCostUsd": 0,
+        "secondsPerCase": 14.8,
+        "wellFormedPercent": 98.2,
+        "command": "aider --model openrouter/openrouter/quasar-alpha"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Llama 4 Maverick",
+      "organization": null,
+      "score": 15.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-06",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 4.4,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 20.5,
+        "wellFormedPercent": 99.1,
+        "command": "aider --model nvidia_nim/meta/llama-4-maverick-17b-128e-instruct"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Grok 3 Beta",
+      "organization": null,
+      "score": 53.3,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-10",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 22.2,
+        "editFormat": "diff",
+        "totalCostUsd": 11.0338,
+        "secondsPerCase": 15.3,
+        "wellFormedPercent": 99.6,
+        "command": "aider --model openrouter/x-ai/grok-3-beta"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Grok 3 Mini Beta (low)",
+      "organization": null,
+      "score": 34.7,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-10",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 11.1,
+        "editFormat": "whole",
+        "totalCostUsd": 0.7856,
+        "secondsPerCase": 35.1,
+        "wellFormedPercent": 100,
+        "command": "aider --model openrouter/x-ai/grok-3-mini-beta"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Grok 3 Mini Beta (high)",
+      "organization": null,
+      "score": 49.3,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-10",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 17.3,
+        "editFormat": "whole",
+        "totalCostUsd": 0.7346,
+        "secondsPerCase": 79.1,
+        "wellFormedPercent": 99.6,
+        "command": "aider --model xai/grok-3-mini-beta --reasoning-effort high"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Optimus Alpha",
+      "organization": null,
+      "score": 52.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-10",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 21.3,
+        "editFormat": "diff",
+        "totalCostUsd": 0,
+        "secondsPerCase": 18.4,
+        "wellFormedPercent": 97.3,
+        "command": "aider --model openrouter/openrouter/optimus-alpha"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-4.1",
+      "organization": null,
+      "score": 52.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-14",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 20,
+        "editFormat": "diff",
+        "totalCostUsd": 9.8556,
+        "secondsPerCase": 20.5,
+        "wellFormedPercent": 98.2,
+        "command": "aider --model gpt-4.1"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-4.1-mini",
+      "organization": null,
+      "score": 32.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-14",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 11.1,
+        "editFormat": "diff",
+        "totalCostUsd": 1.9918,
+        "secondsPerCase": 19.5,
+        "wellFormedPercent": 92.4,
+        "command": "aider --model gpt-4.1-mini"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-4.1-nano",
+      "organization": null,
+      "score": 8.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-14",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 3.1,
+        "editFormat": "whole",
+        "totalCostUsd": 0.4281,
+        "secondsPerCase": 12,
+        "wellFormedPercent": 94.2,
+        "command": "aider --model gpt-4.1-nano"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o4-mini (high)",
+      "organization": null,
+      "score": 72,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-16",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 19.6,
+        "editFormat": "diff",
+        "totalCostUsd": 19.6399,
+        "secondsPerCase": 176.5,
+        "wellFormedPercent": 90.7,
+        "command": "aider --model o4-mini"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "openhands-lm-32b-v0.1",
+      "organization": null,
+      "score": 10.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-19",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 4,
+        "editFormat": "whole",
+        "totalCostUsd": 0,
+        "secondsPerCase": 195.6,
+        "wellFormedPercent": 95.1,
+        "command": "aider --model openrouter/all-hands/openhands-lm-32b-v0.1"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-2.5-flash-preview-04-17 (default)",
+      "organization": null,
+      "score": 47.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-04-20",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 21.8,
+        "editFormat": "diff",
+        "totalCostUsd": 1.8451,
+        "secondsPerCase": 50.1,
+        "wellFormedPercent": 85.3,
+        "command": "aider --model gemini/gemini-2.5-flash-preview-04-17"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Gemini 2.5 Pro Preview 05-06",
+      "organization": null,
+      "score": 76.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-07",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 36.4,
+        "editFormat": "diff-fenced",
+        "totalCostUsd": 37.4104,
+        "secondsPerCase": 165.3,
+        "wellFormedPercent": 97.3,
+        "command": "aider --model gemini/gemini-2.5-pro-preview-05-06"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Qwen3 32B",
+      "organization": null,
+      "score": 40,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-08",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 14.2,
+        "editFormat": "diff",
+        "totalCostUsd": 0.7603,
+        "secondsPerCase": 372.2,
+        "wellFormedPercent": 83.6,
+        "command": "aider --model openrouter/qwen/qwen3-32b"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Qwen3 235B A22B diff, no think, Alibaba API",
+      "organization": null,
+      "score": 59.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-09",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 28.9,
+        "editFormat": "diff",
+        "totalCostUsd": 0,
+        "secondsPerCase": 45.4,
+        "wellFormedPercent": 92.9,
+        "command": "aider --model openai/qwen3-235b-a22b"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-sonnet-4-20250514 (no thinking)",
+      "organization": null,
+      "score": 56.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-24",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 20.4,
+        "editFormat": "diff",
+        "totalCostUsd": 15.8155,
+        "secondsPerCase": 29.8,
+        "wellFormedPercent": 98.2,
+        "command": "aider --model claude-sonnet-4-20250514"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-sonnet-4-20250514 (32k thinking)",
+      "organization": null,
+      "score": 61.3,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-24",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 25.8,
+        "editFormat": "diff",
+        "totalCostUsd": 26.5755,
+        "secondsPerCase": 79.9,
+        "wellFormedPercent": 97.3,
+        "command": "aider --model claude-sonnet-4-20250514"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-opus-4-20250514 (no think)",
+      "organization": null,
+      "score": 70.7,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 32.9,
+        "editFormat": "diff",
+        "totalCostUsd": 68.6253,
+        "secondsPerCase": 42.5,
+        "wellFormedPercent": 98.7,
+        "command": "aider --model claude-opus-4-20250514"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "claude-opus-4-20250514 (32k thinking)",
+      "organization": null,
+      "score": 72,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 37.3,
+        "editFormat": "diff",
+        "totalCostUsd": 65.7484,
+        "secondsPerCase": 44.1,
+        "wellFormedPercent": 97.3,
+        "command": "aider --model claude-opus-4-20250514"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-2.5-flash-preview-05-20 (no think)",
+      "organization": null,
+      "score": 44,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-26",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 20.9,
+        "editFormat": "diff",
+        "totalCostUsd": 1.1354,
+        "secondsPerCase": 12.2,
+        "wellFormedPercent": 93.8,
+        "command": "aider --model gemini/gemini-2.5-flash-preview-05-20"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-2.5-flash-preview-05-20 (24k think)",
+      "organization": null,
+      "score": 55.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-05-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 26.2,
+        "editFormat": "diff",
+        "totalCostUsd": 8.5625,
+        "secondsPerCase": 53.9,
+        "wellFormedPercent": 95.6,
+        "command": "aider --model gemini/gemini-2.5-flash-preview-05-20"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-2.5-pro-preview-06-05 (default think)",
+      "organization": null,
+      "score": 79.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-06-06",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 44.9,
+        "editFormat": "diff-fenced",
+        "totalCostUsd": 45.5961,
+        "secondsPerCase": 175.2,
+        "wellFormedPercent": 100,
+        "command": "aider --model gemini/gemini-2.5-pro-preview-06-05"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gemini-2.5-pro-preview-06-05 (32k think)",
+      "organization": null,
+      "score": 83.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-06-06",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 46.2,
+        "editFormat": "diff-fenced",
+        "totalCostUsd": 49.8822,
+        "secondsPerCase": 200.3,
+        "wellFormedPercent": 99.6,
+        "command": "aider --model gemini/gemini-2.5-pro-preview-06-05 --thinking-tokens 32k"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek R1 (0528)",
+      "organization": null,
+      "score": 71.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-06-06",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 34.4,
+        "editFormat": "diff",
+        "totalCostUsd": 4.8016,
+        "secondsPerCase": 716.6,
+        "wellFormedPercent": 94.6,
+        "command": "aider --model deepseek/deepseek-reasoner"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o3 (high)",
+      "organization": null,
+      "score": 81.3,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-06-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 40,
+        "editFormat": "diff",
+        "totalCostUsd": 21.2259,
+        "secondsPerCase": 197.3,
+        "wellFormedPercent": 94.7,
+        "command": "aider --model o3 --reasoning-effort high"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o3",
+      "organization": null,
+      "score": 76.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-06-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 40.9,
+        "editFormat": "diff",
+        "totalCostUsd": 13.7517,
+        "secondsPerCase": 101.7,
+        "wellFormedPercent": 93.8,
+        "command": "aider --model o3"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o3 (high) + gpt-4.1",
+      "organization": null,
+      "score": 78.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-06-27",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 34.8,
+        "editFormat": "architect",
+        "totalCostUsd": 17.5518,
+        "secondsPerCase": 121.8,
+        "wellFormedPercent": 100,
+        "command": "aider --model o3"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "o3-pro (high)",
+      "organization": null,
+      "score": 84.9,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-06-28",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 43.6,
+        "editFormat": "diff",
+        "totalCostUsd": 146.3249,
+        "secondsPerCase": 449,
+        "wellFormedPercent": 97.8,
+        "command": "aider --model o3-pro"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "grok-4 (high)",
+      "organization": null,
+      "score": 79.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-07-11",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 40.9,
+        "editFormat": "diff",
+        "totalCostUsd": 59.6182,
+        "secondsPerCase": 403.2,
+        "wellFormedPercent": 97.3,
+        "command": "aider --model openrouter/x-ai/grok-4"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "Kimi K2",
+      "organization": null,
+      "score": 59.1,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-07-17",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 20.4,
+        "editFormat": "diff",
+        "totalCostUsd": 1.2357,
+        "secondsPerCase": 67.6,
+        "wellFormedPercent": 92.9,
+        "command": "aider --model openrouter/moonshotai/kimi-k2"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-oss-120b (high)",
+      "organization": null,
+      "score": 41.8,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-08-06",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 13.8,
+        "editFormat": "diff",
+        "totalCostUsd": 0.7406,
+        "secondsPerCase": 35.5,
+        "wellFormedPercent": 79.1,
+        "command": "aider --model openrouter/openai/gpt-oss-120b --reasoning-effort high"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-5 (high)",
+      "organization": null,
+      "score": 88,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-08-23",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 52,
+        "editFormat": "diff",
+        "totalCostUsd": 29.0829,
+        "secondsPerCase": 194,
+        "wellFormedPercent": 91.6,
+        "command": "aider --model openai/gpt-5"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-5 (medium)",
+      "organization": null,
+      "score": 86.7,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-08-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 49.8,
+        "editFormat": "diff",
+        "totalCostUsd": 17.693,
+        "secondsPerCase": 118.7,
+        "wellFormedPercent": 88.4,
+        "command": "aider --model openai/gpt-5"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "gpt-5 (low)",
+      "organization": null,
+      "score": 81.3,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-08-25",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 43.1,
+        "editFormat": "diff",
+        "totalCostUsd": 10.3713,
+        "secondsPerCase": 62.4,
+        "wellFormedPercent": 86.7,
+        "command": "aider --model openai/gpt-5"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek-V3.2-Exp (Reasoner)",
+      "organization": null,
+      "score": 74.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-10-03",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 39.6,
+        "editFormat": "diff",
+        "totalCostUsd": 1.3045,
+        "secondsPerCase": 291.2,
+        "wellFormedPercent": 97.3,
+        "command": "aider --model deepseek/deepseek-reasoner"
+      }
+    },
+    {
+      "benchmark": "aider:polyglot",
+      "source": "aider-polyglot",
+      "model": "DeepSeek-V3.2-Exp (Chat)",
+      "organization": null,
+      "score": 70.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-10-03",
+      "modelReleaseDate": null,
+      "licence": "Apache-2.0",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "extra": {
+        "passRate1": 38.7,
+        "editFormat": "diff",
+        "totalCostUsd": 0.8756,
+        "secondsPerCase": 104,
+        "wellFormedPercent": 98.2,
+        "command": "aider --model deepseek/deepseek-chat"
+      }
+    }
+  ]
+}

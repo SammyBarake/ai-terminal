@@ -1,0 +1,6 @@
+{
+  "consecutiveFailures": 1,
+  "fetchedAt": "2026-12-16T22:37:51.835Z",
+  "staleSince": "2026-12-16T22:37:51.835Z",
+  "lastError": "HTTP 404 for https://status.deepseek.com/api/v2/summary.json"
+}

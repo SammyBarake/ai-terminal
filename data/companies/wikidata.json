@@ -1,0 +1,141 @@
+{
+  "generatedAt": "2026-12-16T22:38:46.859Z",
+  "licence": "CC0",
+  "companies": [
+    {
+      "id": "apple",
+      "qid": "Q312",
+      "label": "Apple Inc.",
+      "inception": "1976-04-01",
+      "employees": 167000,
+      "website": "https://apple.com.cn/",
+      "headquarters": [
+        "Cupertino"
+      ]
+    },
+    {
+      "id": "meta",
+      "qid": "Q380",
+      "label": "Meta Platforms",
+      "inception": "2004-07-29",
+      "employees": 58604,
+      "website": "https://www.meta.com/",
+      "headquarters": [
+        "Menlo Park"
+      ]
+    },
+    {
+      "id": "microsoft",
+      "qid": "Q2283",
+      "label": "Microsoft",
+      "inception": "1975-04-04",
+      "employees": 228000,
+      "website": "https://www.microsoft.com/",
+      "headquarters": [
+        "Redmond"
+      ]
+    },
+    {
+      "id": "amazon",
+      "qid": "Q3884",
+      "label": "Amazon",
+      "inception": "1994-07-05",
+      "employees": 1500000,
+      "website": "https://www.amazon.com/",
+      "headquarters": [
+        "Seattle"
+      ]
+    },
+    {
+      "id": "amd",
+      "qid": "Q128896",
+      "label": "AMD",
+      "inception": "1969-05-01",
+      "employees": 15500,
+      "website": "https://www.amd.com/",
+      "headquarters": [
+        "Santa Clara",
+        "Sunnyvale"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "qid": "Q182477",
+      "label": "Nvidia",
+      "inception": "1993-04-05",
+      "employees": 42000,
+      "website": "https://www.nvidia.com/",
+      "headquarters": [
+        "Santa Clara"
+      ]
+    },
+    {
+      "id": "tsmc",
+      "qid": "Q713418",
+      "label": "TSMC",
+      "inception": "1987-02-21",
+      "employees": 65152,
+      "website": "https://www.tsmc.com/",
+      "headquarters": [
+        "Hsinchu City",
+        "Hsinchu Science Park"
+      ]
+    },
+    {
+      "id": "google-deepmind",
+      "qid": "Q15733006",
+      "label": "Google DeepMind",
+      "inception": "2010-01-01",
+      "employees": 10000,
+      "website": "https://deepmind.google/",
+      "headquarters": [
+        "London",
+        "Googleplex"
+      ]
+    },
+    {
+      "id": "alphabet",
+      "qid": "Q20800404",
+      "label": "Alphabet Inc.",
+      "inception": "2015-07-23",
+      "employees": 190234,
+      "website": "https://abc.xyz/",
+      "headquarters": [
+        "Mountain View"
+      ]
+    },
+    {
+      "id": "openai",
+      "qid": "Q21708200",
+      "label": "OpenAI",
+      "inception": "2015-12-08",
+      "employees": 4500,
+      "website": "https://openai.com/",
+      "headquarters": [
+        "San Francisco"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "qid": "Q116758847",
+      "label": "Anthropic",
+      "inception": "2021-01-26",
+      "employees": 5300,
+      "website": "https://www.anthropic.com/",
+      "headquarters": [
+        "San Francisco"
+      ]
+    },
+    {
+      "id": "mistral",
+      "qid": "Q119718658",
+      "label": "Mistral AI",
+      "inception": "2023-04-28",
+      "employees": 350,
+      "website": "https://mistral.ai/fr",
+      "headquarters": [
+        "Paris"
+      ]
+    }
+  ]
+}

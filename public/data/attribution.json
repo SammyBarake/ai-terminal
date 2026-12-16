@@ -1,0 +1,517 @@
+{
+  "generatedAt": "2026-12-16T22:53:28.361Z",
+  "entries": [
+    {
+      "id": "models-dev",
+      "name": "models.dev catalogue",
+      "homepage": "https://models.dev",
+      "licence": "MIT",
+      "attribution": "Model data from models.dev (MIT)",
+      "required": false
+    },
+    {
+      "id": "litellm",
+      "name": "LiteLLM model_prices_and_context_window.json",
+      "homepage": "https://github.com/BerriAI/litellm",
+      "licence": "MIT (file outside litellm/enterprise/)",
+      "attribution": "Pricing data from BerriAI/litellm (MIT)",
+      "required": false
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter models API",
+      "homepage": "https://openrouter.ai/models",
+      "licence": "Documented public API; no explicit data licence (ToS s.7 forbids scraping the Site, API use is documented)",
+      "attribution": "Model metadata via OpenRouter",
+      "required": true
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway models",
+      "homepage": "https://vercel.com/ai-gateway/models",
+      "licence": "Documented public API, no auth; data-reuse licence UNVERIFIED",
+      "attribution": "Model metadata via Vercel AI Gateway",
+      "required": true
+    },
+    {
+      "id": "aws-pricelist",
+      "name": "AWS Price List: Amazon Bedrock foundation models",
+      "homepage": "https://aws.amazon.com/bedrock/pricing/",
+      "licence": "AWS public price catalogue; no auth. Informational only: the service pricing page prevails on conflict",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "azure-retail",
+      "name": "Azure Retail Prices: Foundry Models",
+      "homepage": "https://azure.microsoft.com/pricing/details/azure-openai/",
+      "licence": "Azure public price catalogue; no auth. Offered for internal analysis and price comparison tools",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "lmarena",
+      "name": "LMArena leaderboard dataset",
+      "homepage": "https://lmarena.ai/leaderboard",
+      "licence": "CC BY 4.0",
+      "attribution": "Arena scores: LMArena leaderboard dataset (CC BY 4.0)",
+      "required": true
+    },
+    {
+      "id": "epoch-benchmarks",
+      "name": "Epoch AI Benchmarking Hub",
+      "homepage": "https://epoch.ai/benchmarks",
+      "licence": "CC BY 4.0",
+      "attribution": "Benchmark results: Epoch AI, 'AI Benchmarking Hub' (CC BY 4.0), epoch.ai/benchmarks",
+      "required": true
+    },
+    {
+      "id": "swebench",
+      "name": "SWE-bench leaderboards",
+      "homepage": "https://www.swebench.com/",
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "attribution": "SWE-bench leaderboard data (CC BY-NC 4.0), swebench.com",
+      "required": true
+    },
+    {
+      "id": "aider-polyglot",
+      "name": "Aider polyglot leaderboard",
+      "homepage": "https://aider.chat/docs/leaderboards/",
+      "licence": "Apache-2.0",
+      "attribution": "Aider polyglot benchmark (Apache-2.0)",
+      "required": false
+    },
+    {
+      "id": "sec-edgar",
+      "name": "SEC EDGAR submissions + XBRL company facts",
+      "homepage": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "licence": "Public domain (US Government)",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "plans-watchlist",
+      "name": "Consumer plan page change detection",
+      "homepage": "data/watchlist.json",
+      "licence": "Vendor pages; hash-only change detection gated by robots.txt. Plan values are hand-curated in data/plans.json",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "status-claude",
+      "name": "Claude",
+      "homepage": "https://status.claude.com",
+      "licence": "Statuspage/incident.io public JSON; operational data, display with link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "status-openai",
+      "name": "OpenAI",
+      "homepage": "https://status.openai.com",
+      "licence": "Statuspage/incident.io public JSON; operational data, display with link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "status-mistral",
+      "name": "Mistral",
+      "homepage": "https://status.mistral.ai",
+      "licence": "Statuspage/incident.io public JSON; operational data, display with link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "status-cohere",
+      "name": "Cohere",
+      "homepage": "https://status.cohere.com",
+      "licence": "Statuspage/incident.io public JSON; operational data, display with link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "status-perplexity",
+      "name": "Perplexity",
+      "homepage": "https://status.perplexity.com",
+      "licence": "Statuspage/incident.io public JSON; operational data, display with link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "status-xai",
+      "name": "xAI status",
+      "homepage": "https://status.x.ai/feed.xml",
+      "licence": "Operational feed; display with link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "homepage": "https://openai.com/news",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "anthropic-news",
+      "name": "Anthropic News (community mirror)",
+      "homepage": "https://www.anthropic.com/news",
+      "licence": "Feed generator MIT (Olshansk/rss-feeds); content (c) Anthropic, headline + link only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "anthropic-engineering",
+      "name": "Anthropic Engineering (community mirror)",
+      "homepage": "https://www.anthropic.com/engineering",
+      "licence": "Feed generator MIT (Olshansk/rss-feeds); content (c) Anthropic, headline + link only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "anthropic-research",
+      "name": "Anthropic Research (community mirror)",
+      "homepage": "https://www.anthropic.com/research",
+      "licence": "Feed generator MIT (Olshansk/rss-feeds); content (c) Anthropic, headline + link only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "claude-blog",
+      "name": "Claude Blog",
+      "homepage": "https://claude.com/blog",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "Google DeepMind Blog",
+      "homepage": "https://deepmind.google/blog",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google Keyword: AI",
+      "homepage": "https://blog.google/technology/ai/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "google-gemini-blog",
+      "name": "Google Keyword: Gemini",
+      "homepage": "https://blog.google/products/gemini/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "google-research-blog",
+      "name": "Google Research Blog",
+      "homepage": "https://research.google/blog/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI News",
+      "homepage": "https://mistral.ai/news",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "homepage": "https://huggingface.co/blog",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "meta-newsroom",
+      "name": "Meta Newsroom",
+      "homepage": "https://about.fb.com/news/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "microsoft-blog",
+      "name": "Official Microsoft Blog",
+      "homepage": "https://blogs.microsoft.com/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "homepage": "https://blogs.nvidia.com/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "nvidia-newsroom",
+      "name": "NVIDIA Newsroom",
+      "homepage": "https://nvidianews.nvidia.com/",
+      "licence": "NVIDIA newsroom terms: non-commercial use",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "nvidia-technical-blog",
+      "name": "NVIDIA Technical Blog",
+      "homepage": "https://developer.nvidia.com/blog",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "aws-ml-blog",
+      "name": "AWS Machine Learning Blog",
+      "homepage": "https://aws.amazon.com/blogs/machine-learning/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "apple-ml",
+      "name": "Apple Machine Learning Research",
+      "homepage": "https://machinelearning.apple.com/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "stability-news",
+      "name": "Stability AI News",
+      "homepage": "https://stability.ai/news",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "bair-blog",
+      "name": "Berkeley AI Research Blog",
+      "homepage": "https://bair.berkeley.edu/blog/",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "claude-platform-release-notes",
+      "name": "Claude Platform release notes",
+      "homepage": "https://platform.claude.com/docs/en/release-notes/overview",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "claude-code-changelog",
+      "name": "Claude Code changelog",
+      "homepage": "https://code.claude.com/docs/en/changelog",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "gemini-cloud-release-notes",
+      "name": "Gemini (Google Cloud) release notes",
+      "homepage": "https://cloud.google.com/feeds/gemini-release-notes.xml",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "vertex-release-notes",
+      "name": "Vertex AI release notes",
+      "homepage": "https://cloud.google.com/feeds/vertex-ai-release-notes.xml",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "openrouter-changelog",
+      "name": "OpenRouter changelog",
+      "homepage": "https://openrouter.ai/docs/changelog/rss.xml",
+      "licence": "Publisher copyright; headline + link display only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "gh-transformers",
+      "name": "transformers releases",
+      "homepage": "https://github.com/huggingface/transformers/releases.atom",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "gh-vllm",
+      "name": "vLLM releases",
+      "homepage": "https://github.com/vllm-project/vllm/releases.atom",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "gh-llama-cpp",
+      "name": "llama.cpp releases",
+      "homepage": "https://github.com/ggml-org/llama.cpp/releases.atom",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "gh-ollama",
+      "name": "Ollama releases",
+      "homepage": "https://github.com/ollama/ollama/releases.atom",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "gh-claude-code",
+      "name": "Claude Code releases",
+      "homepage": "https://github.com/anthropics/claude-code/releases.atom",
+      "licence": "GitHub Atom feed",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "gh-codex",
+      "name": "OpenAI Codex releases",
+      "homepage": "https://github.com/openai/codex/releases.atom",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "arxiv-ai",
+      "name": "arXiv cs.AI + cs.CL + cs.LG",
+      "homepage": "https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.LG",
+      "licence": "arXiv metadata CC0; abstracts per arXiv ToU; 1 request / 3 s",
+      "attribution": "Thank you to arXiv for use of its open access interoperability",
+      "required": true
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Daily Papers",
+      "homepage": "https://huggingface.co/papers",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "hn-ai",
+      "name": "Hacker News (AI keywords, 50+ points)",
+      "homepage": "https://news.ycombinator.com",
+      "licence": "HN API MIT; hnrss MIT",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters: ai tag",
+      "homepage": "https://lobste.rs/t/ai",
+      "licence": "Community site; headline + link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "homepage": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "arstechnica-ai",
+      "name": "Ars Technica AI",
+      "homepage": "https://arstechnica.com/ai/feed/",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies; Conde Nast terms exclude LLM/RAG use",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "ieee-spectrum-ai",
+      "name": "IEEE Spectrum AI",
+      "homepage": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "homepage": "https://the-decoder.com/feed/",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "venturebeat-ai",
+      "name": "VentureBeat (feedburner mirror)",
+      "homepage": "https://feeds.feedburner.com/venturebeat/SZYF",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison's Weblog",
+      "homepage": "https://simonwillison.net/atom/everything/",
+      "licence": "Author blog; headline + link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI (Jack Clark)",
+      "homepage": "https://importai.substack.com/feed",
+      "licence": "Substack newsletter; headline + link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "homepage": "https://latent.space/feed",
+      "licence": "Substack newsletter; headline + link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "smol-ai-news",
+      "name": "AI News (smol.ai)",
+      "homepage": "https://news.smol.ai/rss.xml",
+      "licence": "Newsletter; headline + link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "last-week-in-ai",
+      "name": "Last Week in AI",
+      "homepage": "https://lastweekin.ai/feed",
+      "licence": "Newsletter; headline + link",
+      "attribution": null,
+      "required": false
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis newsletter",
+      "homepage": "https://newsletter.semianalysis.com/feed",
+      "licence": "Newsletter; headline + link",
+      "attribution": null,
+      "required": false
+    }
+  ]
+}

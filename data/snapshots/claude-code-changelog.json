@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "lastModified": "Wed, 16 Dec 2026 22:37:54 GMT",
+  "hash": "5ef0d9b268b69cdcf581dca167aa51602dde67272e4872a7360068d94ddb8c9e",
+  "bytes": 97139,
+  "fetchedAt": "2026-12-16T22:37:54.225Z",
+  "lastChangedAt": "2026-12-16T22:37:54.225Z",
+  "lastStatus": 200,
+  "finalUrl": "https://code.claude.com/docs/en/changelog/rss.xml",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "15 items"
+}

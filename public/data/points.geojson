@@ -1,0 +1,2840 @@
+{
+  "type": "FeatureCollection",
+  "generatedAt": "2026-12-16T22:40:09.941Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1635262,
+          39.9527237
+        ]
+      },
+      "properties": {
+        "id": "conf-aaai25",
+        "name": "AAAI 2025",
+        "kind": "conference",
+        "operator": "AAAI Conference on Artificial Intelligence",
+        "city": "Philadelphia",
+        "country": "Pennsylvania",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-02-25",
+        "end": "2025-03-04",
+        "url": "https://aaai.org/conference/aaai/aaai-25/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8519072,
+          1.2899175
+        ]
+      },
+      "properties": {
+        "id": "conf-aaai26",
+        "name": "AAAI 2026",
+        "kind": "conference",
+        "operator": "AAAI Conference on Artificial Intelligence",
+        "city": "Singapore",
+        "country": "Singapore",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-01-20",
+        "end": "2026-01-27",
+        "url": "https://aaai.org/conference/aaai/aaai-26/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5698065,
+          45.5031824
+        ]
+      },
+      "properties": {
+        "id": "conf-aaai27",
+        "name": "AAAI 2027",
+        "kind": "conference",
+        "operator": "AAAI Conference on Artificial Intelligence",
+        "city": "Montréal",
+        "country": "Canada",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2027-02-16",
+        "end": "2027-02-23",
+        "url": "https://aaai.org/conference/aaai/aaai-27/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3725042,
+          48.2083537
+        ]
+      },
+      "properties": {
+        "id": "conf-acl25",
+        "name": "ACL 2025",
+        "kind": "conference",
+        "operator": "Annual Meeting of the Association for Computational Linguistics",
+        "city": "Vienna",
+        "country": "Austria",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-07-27",
+        "end": "2025-08-01",
+        "url": "https://2025.aclweb.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1638284,
+          32.7157062
+        ]
+      },
+      "properties": {
+        "id": "conf-acl26",
+        "name": "ACL 2026",
+        "kind": "conference",
+        "operator": "Annual Meeting of the Association for Computational Linguistics",
+        "city": "San Diego",
+        "country": "USA",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-07-02",
+        "end": "2026-07-07",
+        "url": "https://2026.aclweb.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.3080305,
+          8.1255701
+        ]
+      },
+      "properties": {
+        "id": "conf-aistats25",
+        "name": "AISTATS 2025",
+        "kind": "conference",
+        "operator": "International Conference on Artificial Intelligence and Statistics",
+        "city": "Mai Khao",
+        "country": "Thailand",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-05-03",
+        "end": "2025-05-05",
+        "url": "https://aistats.org/aistats2025",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8044679,
+          35.7694908
+        ]
+      },
+      "properties": {
+        "id": "conf-aistats26",
+        "name": "AISTATS 2026",
+        "kind": "conference",
+        "operator": "International Conference on Artificial Intelligence and Statistics",
+        "city": "Tangier",
+        "country": "Morocco",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-05-02",
+        "end": "2026-05-05",
+        "url": "https://virtual.aistats.org/Conferences/2026",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5698065,
+          45.5031824
+        ]
+      },
+      "properties": {
+        "id": "conf-colm25",
+        "name": "COLM 2025",
+        "kind": "conference",
+        "operator": "Conference on Language Modeling",
+        "city": "Montreal",
+        "country": "Canada",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-10-07",
+        "end": "2025-10-10",
+        "url": "https://colmweb.org/cfp.html",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4075201,
+          37.7879363
+        ]
+      },
+      "properties": {
+        "id": "conf-colm26",
+        "name": "COLM 2026",
+        "kind": "conference",
+        "operator": "Conference on Language Modeling",
+        "city": "San Francisco",
+        "country": "USA",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-10-06",
+        "end": "2026-10-09",
+        "url": "https://colmweb.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7742984,
+          36.1622767
+        ]
+      },
+      "properties": {
+        "id": "conf-cvpr25",
+        "name": "CVPR 2025",
+        "kind": "conference",
+        "operator": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+        "city": "Nashville",
+        "country": "Tennessee",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.984862,
+          39.7392364
+        ]
+      },
+      "properties": {
+        "id": "conf-cvpr26",
+        "name": "CVPR 2026",
+        "kind": "conference",
+        "operator": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+        "city": "Denver",
+        "country": "USA",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-06-03",
+        "end": "2026-06-07",
+        "url": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.330062,
+          47.6038321
+        ]
+      },
+      "properties": {
+        "id": "conf-cvpr27",
+        "name": "CVPR 2027",
+        "kind": "conference",
+        "operator": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+        "city": "Seattle",
+        "country": "USA",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2027-06-19",
+        "end": "2027-06-26",
+        "url": "https://cvpr.thecvf.com/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0001566,
+          55.6052931
+        ]
+      },
+      "properties": {
+        "id": "conf-eccv26",
+        "name": "ECCV 2026",
+        "kind": "conference",
+        "operator": "European Conference on Computer Vision",
+        "city": "Malmö",
+        "country": "Sweden",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-09-08",
+        "end": "2026-09-12",
+        "url": "https://eccv.ecva.net/Conferences/2026",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1449053,
+          47.481849
+        ]
+      },
+      "properties": {
+        "id": "conf-emnlp26",
+        "name": "EMNLP 2026",
+        "kind": "conference",
+        "operator": "The annual Conference on Empirical Methods in Natural Language Processing",
+        "city": "Budapest",
+        "country": "Hungary",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-10-24",
+        "end": "2026-10-29",
+        "url": "https://2026.emnlp.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.855676,
+          21.304547
+        ]
+      },
+      "properties": {
+        "id": "conf-iccv25",
+        "name": "ICCV 2025",
+        "kind": "conference",
+        "operator": "IEEE International Conference on Computer Vision",
+        "city": "Honolulu",
+        "country": "Hawaii",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-10-19",
+        "end": "2025-10-25",
+        "url": "https://iccv.thecvf.com/Conferences/2025",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8519072,
+          1.2899175
+        ]
+      },
+      "properties": {
+        "id": "conf-iclr25",
+        "name": "ICLR 2025",
+        "kind": "conference",
+        "operator": "International Conference on Learning Representations",
+        "city": "Singapore",
+        "country": "Singapore",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-04-24",
+        "end": "2025-04-28",
+        "url": "https://iclr.cc/Conferences/2025",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2093727,
+          -22.9110137
+        ]
+      },
+      "properties": {
+        "id": "conf-iclr26",
+        "name": "ICLR 2026",
+        "kind": "conference",
+        "operator": "The Fourteenth International Conference on Learning Representations",
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-04-23",
+        "end": "2026-04-27",
+        "url": "https://iclr.cc/Conferences/2026",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4075201,
+          37.7879363
+        ]
+      },
+      "properties": {
+        "id": "conf-iclr27",
+        "name": "ICLR 2027",
+        "kind": "conference",
+        "operator": "The Fifteenth International Conference on Learning Representations",
+        "city": "San Francisco",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "url": "https://iclr.cc/Conferences/2027",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.113952,
+          49.2608724
+        ]
+      },
+      "properties": {
+        "id": "conf-icml25",
+        "name": "ICML 2025",
+        "kind": "conference",
+        "operator": "International Conference on Machine Learning",
+        "city": "Vancouver",
+        "country": "Canada",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-07-13",
+        "end": "2025-07-19",
+        "url": "https://icml.cc/Conferences/2025",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9782914,
+          37.5666791
+        ]
+      },
+      "properties": {
+        "id": "conf-icml26",
+        "name": "ICML 2026",
+        "kind": "conference",
+        "operator": "International Conference on Machine Learning",
+        "city": "Seoul",
+        "country": "South Korea",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-07-06",
+        "end": "2026-07-11",
+        "url": "https://icml.cc/Conferences/2026/CallForPapers",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2082848,
+          -33.8698439
+        ]
+      },
+      "properties": {
+        "id": "conf-interspeech2026",
+        "name": "Interspeech 2026",
+        "kind": "conference",
+        "operator": "Interspeech",
+        "city": "Sydney",
+        "country": "Australia",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-09-28",
+        "end": "2026-10-01",
+        "url": "https://interspeech2026.org",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3839347,
+          43.6534817
+        ]
+      },
+      "properties": {
+        "id": "conf-kdd25",
+        "name": "KDD 2025",
+        "kind": "conference",
+        "operator": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+        "city": "Toronto",
+        "country": "Canada",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-08-03",
+        "end": "2025-08-07",
+        "url": "https://kdd2025.kdd.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.4987083,
+          33.4887737
+        ]
+      },
+      "properties": {
+        "id": "conf-kdd26",
+        "name": "KDD 2026",
+        "kind": "conference",
+        "operator": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+        "city": "Jeju",
+        "country": "Korea",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-08-09",
+        "end": "2026-08-13",
+        "url": "https://kdd2026.kdd.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.650985,
+          35.0841034
+        ]
+      },
+      "properties": {
+        "id": "conf-naacl25",
+        "name": "NAACL 2025",
+        "kind": "conference",
+        "operator": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+        "city": "Albuquerque",
+        "country": "New Mexico",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://2025.naacl.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4075201,
+          37.7879363
+        ]
+      },
+      "properties": {
+        "id": "conf-naacl27",
+        "name": "NAACL 2027",
+        "kind": "conference",
+        "operator": "The Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics",
+        "city": "San Francisco",
+        "country": "USA",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2027-06-01",
+        "end": "2027-06-05",
+        "url": "https://2027.naacl.org/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1638284,
+          32.7157062
+        ]
+      },
+      "properties": {
+        "id": "conf-neurips25",
+        "name": "NeurIPS 2025",
+        "kind": "conference",
+        "operator": "Conference on Neural Information Processing Systems",
+        "city": "San Diego",
+        "country": "USA",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2025-11-30",
+        "end": "2025-12-07",
+        "url": "https://neurips.cc/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2082848,
+          -33.8698439
+        ]
+      },
+      "properties": {
+        "id": "conf-neurips26",
+        "name": "NeurIPS 2026",
+        "kind": "conference",
+        "operator": "Conference on Neural Information Processing Systems",
+        "city": "Sydney",
+        "country": "Australia",
+        "powerMw": null,
+        "h100e": null,
+        "start": "2026-12-06",
+        "end": "2026-12-12",
+        "url": "https://neurips.cc/",
+        "source": "ai-deadlines",
+        "licence": "MIT (huggingface/ai-deadlines); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.14,
+          35.07
+        ]
+      },
+      "properties": {
+        "id": "dc-colossus-memphis",
+        "name": "xAI Colossus (Memphis)",
+        "kind": "datacenter",
+        "operator": "xAI / SpaceX SI",
+        "city": "Memphis",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://x.ai/colossus",
+        "source": "manual",
+        "licence": "Hand-maintained from public announcements",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1971708,
+          32.4000327
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-amazon-ridgeland",
+        "name": "Amazon Ridgeland",
+        "kind": "datacenter",
+        "operator": "Amazon",
+        "city": null,
+        "country": "United States",
+        "powerMw": 228,
+        "h100e": 171298.6356745831,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-anthropic-barber-lake",
+        "name": "Anthropic Barber Lake",
+        "kind": "datacenter",
+        "operator": "Cipher Mining",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.604128,
+          43.3586546
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-anthropic-lake-mariner",
+        "name": "Anthropic Lake Mariner",
+        "kind": "datacenter",
+        "operator": "AI XPV Platform",
+        "city": null,
+        "country": "United States",
+        "powerMw": 210,
+        "h100e": 292829.71197574533,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.1435333,
+          41.0838485
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-aws-berwick",
+        "name": "AWS Berwick",
+        "kind": "datacenter",
+        "operator": "Amazon",
+        "city": null,
+        "country": "United States",
+        "powerMw": 108,
+        "h100e": 81354.21930267812,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.7395358,
+          40.1158074
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-aws-new-albany",
+        "name": "AWS New Albany",
+        "kind": "datacenter",
+        "operator": "Amazon",
+        "city": null,
+        "country": "United States",
+        "powerMw": 213,
+        "h100e": 201111.67256189996,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9237067,
+          34.5412252
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-china-unicom-hohhot",
+        "name": "China Unicom Hohhot",
+        "kind": "datacenter",
+        "operator": "China Unicom",
+        "city": null,
+        "country": "China",
+        "powerMw": 105,
+        "h100e": 70976.84133400707,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0873144,
+          35.0735511
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-colossus-1",
+        "name": "Colossus 1",
+        "kind": "datacenter",
+        "operator": "SpaceXAI",
+        "city": null,
+        "country": "United States",
+        "powerMw": 340,
+        "h100e": 275795.85649317835,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0348674,
+          34.9979829
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-colossus-2",
+        "name": "Colossus 2",
+        "kind": "datacenter",
+        "operator": "SpaceXAI",
+        "city": null,
+        "country": "United States",
+        "powerMw": 1246,
+        "h100e": 1475492.6730672056,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.604128,
+          43.3586546
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-core42-lake-mariner",
+        "name": "Core42 Lake Mariner",
+        "kind": "datacenter",
+        "operator": "Core42",
+        "city": null,
+        "country": "United States",
+        "powerMw": 58,
+        "h100e": 71753.4108135422,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.9521507,
+          34.7134428
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-coreweave-dalton-1-2",
+        "name": "CoreWeave Dalton 1 & 2",
+        "kind": "datacenter",
+        "operator": "CoreWeave",
+        "city": null,
+        "country": "United States",
+        "powerMw": 28,
+        "h100e": 32238.504295098533,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.174715,
+          33.2192732
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-coreweave-denton-tx",
+        "name": "CoreWeave Denton TX",
+        "kind": "datacenter",
+        "operator": "CoreWeave",
+        "city": null,
+        "country": "United States",
+        "powerMw": 262,
+        "h100e": 252652.85497726125,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.5686907,
+          46.0102574
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-coreweave-ellendale-nd",
+        "name": "CoreWeave Ellendale ND",
+        "kind": "datacenter",
+        "operator": "CoreWeave",
+        "city": null,
+        "country": "United States",
+        "powerMw": 68,
+        "h100e": 93481.55634158666,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2555314,
+          40.0472199
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-coreweave-lancaster-greenfield-site",
+        "name": "CoreWeave Lancaster Greenfield site",
+        "kind": "datacenter",
+        "operator": "CoreWeave",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.9141225,
+          35.1849883
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-coreweave-marble-nc",
+        "name": "CoreWeave Marble NC",
+        "kind": "datacenter",
+        "operator": "CoreWeave",
+        "city": null,
+        "country": "United States",
+        "powerMw": 65,
+        "h100e": 78827.6907529055,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.8009071,
+          32.4942321
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-crusoe-abilene-expansion",
+        "name": "Crusoe Abilene Expansion",
+        "kind": "datacenter",
+        "operator": "Microsoft",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.2656823,
+          4.5693754
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-dayone-nusajaya",
+        "name": "DayOne Nusajaya",
+        "kind": "datacenter",
+        "operator": null,
+        "city": null,
+        "country": "Malaysia",
+        "powerMw": 473,
+        "h100e": 583836.7862556847,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9237067,
+          34.5412252
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-envision-galaxy-ulanqab",
+        "name": "Envision Galaxy Ulanqab",
+        "kind": "datacenter",
+        "operator": null,
+        "city": null,
+        "country": "China",
+        "powerMw": 118,
+        "h100e": 47931.27842344619,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.7156692,
+          41.9222823
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-cedar-rapids",
+        "name": "Google Cedar Rapids",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0039995,
+          39.8614521
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-columbus",
+        "name": "Google Columbus",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 303,
+        "h100e": 331985.85144012125,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.7977408,
+          41.1666499
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-council-bluffs-east-",
+        "name": "Google Council Bluffs (East)",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 237,
+        "h100e": 255684.68923698837,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.0536261,
+          41.0309293
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-fort-wayne",
+        "name": "Google Fort Wayne",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 173,
+        "h100e": 383021.72814552806,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-kansas-city-east",
+        "name": "Google Kansas City East",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 105,
+        "h100e": 202627.5896917635,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.6831433,
+          39.7270407
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-lancaster",
+        "name": "Google Lancaster",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 137,
+        "h100e": 130368.8731682668,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.6457832,
+          40.907472
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-lincoln",
+        "name": "Google Lincoln",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 141,
+        "h100e": 197574.53259221828,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0507991,
+          32.438927
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-midlothian",
+        "name": "Google Midlothian",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 103,
+        "h100e": 143581.1015664477,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.754042,
+          40.070051
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-new-albany",
+        "name": "Google New Albany",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 333,
+        "h100e": 323900.9600808489,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.0523625,
+          41.3356809
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-omaha",
+        "name": "Google Omaha",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 237,
+        "h100e": 198585.14401212733,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3300473,
+          36.2411721
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-pryor-north-",
+        "name": "Google Pryor (North)",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 368,
+        "h100e": 636685.1945426983,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.7966747,
+          32.5376266
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-red-oak",
+        "name": "Google Red Oak",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 154,
+        "h100e": 279434.0576048509,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-storey-county",
+        "name": "Google Storey County",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 161,
+        "h100e": 133906.01313794847,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.2023887,
+          45.6253889
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-google-the-dalles",
+        "name": "Google The Dalles",
+        "kind": "datacenter",
+        "operator": "Google",
+        "city": null,
+        "country": "United States",
+        "powerMw": 154,
+        "h100e": 175341.0813542193,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.6267883,
+          32.4676421
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-meta-hyperion",
+        "name": "Meta Hyperion",
+        "kind": "datacenter",
+        "operator": "Meta",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.7838267,
+          34.8301645
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-meta-los-lunas",
+        "name": "Meta Los Lunas",
+        "kind": "datacenter",
+        "operator": "Meta",
+        "city": null,
+        "country": "United States",
+        "powerMw": 118,
+        "h100e": 133906.01313794847,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9296051,
+          45.5588758
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-meta-qts-hillsboro-2",
+        "name": "Meta-QTS Hillsboro 2",
+        "kind": "datacenter",
+        "operator": "Meta",
+        "city": null,
+        "country": "United States",
+        "powerMw": 180,
+        "h100e": 123839,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.3600001,
+          31.1260165
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-meta-temple",
+        "name": "Meta Temple",
+        "kind": "datacenter",
+        "operator": "Meta",
+        "city": null,
+        "country": "United States",
+        "powerMw": 178,
+        "h100e": 202472.98777125112,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5254819,
+          33.4453541
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-microsoft-fairwater-atlanta",
+        "name": "Microsoft Fairwater Atlanta",
+        "kind": "datacenter",
+        "operator": "Microsoft",
+        "city": null,
+        "country": "United States",
+        "powerMw": 636,
+        "h100e": 768768.7220818596,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.8948822,
+          42.6748722
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-microsoft-fairwater-wisconsin",
+        "name": "Microsoft Fairwater Wisconsin",
+        "kind": "datacenter",
+        "operator": "Microsoft",
+        "city": null,
+        "country": "United States",
+        "powerMw": 369,
+        "h100e": 445679.63617988885,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.3647996,
+          33.4089905
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-microsoft-goodyear",
+        "name": "Microsoft Goodyear",
+        "kind": "datacenter",
+        "operator": "Microsoft",
+        "city": null,
+        "country": "United States",
+        "powerMw": 202,
+        "h100e": 205154.11824153614,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7876653,
+          61.1529386
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-microsoft-narvik-norway",
+        "name": "Microsoft Narvik Norway",
+        "kind": "datacenter",
+        "operator": "Nscale",
+        "city": null,
+        "country": "Norway",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0184088,
+          39.4281986
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-microsoft-nebius-new-jersey",
+        "name": "Microsoft-Nebius New Jersey",
+        "kind": "datacenter",
+        "operator": "Nebius",
+        "city": null,
+        "country": "United States",
+        "powerMw": 50,
+        "h100e": 56846.89236988378,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.6866483,
+          29.4754814
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-microsoft-sat14",
+        "name": "Microsoft SAT14",
+        "kind": "datacenter",
+        "operator": "Microsoft",
+        "city": null,
+        "country": "United States",
+        "powerMw": 47,
+        "h100e": 45174.33046993431,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1952217,
+          48.5985479
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-mistral-bruy-res-le-ch-tel",
+        "name": "Mistral Bruyères-le-Châtel",
+        "kind": "datacenter",
+        "operator": "Mistral AI",
+        "city": null,
+        "country": "France",
+        "powerMw": 31,
+        "h100e": 34866.09398686205,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9209164,
+          63.2467777
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-nebius-mantsala",
+        "name": "Nebius Mantsala",
+        "kind": "datacenter",
+        "operator": "Nebius",
+        "city": null,
+        "country": "Finland",
+        "powerMw": 75,
+        "h100e": 48527.92066700354,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.8009071,
+          32.4942321
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-openai-stargate-abilene",
+        "name": "OpenAI Stargate Abilene",
+        "kind": "datacenter",
+        "operator": "Oracle",
+        "city": null,
+        "country": "United States",
+        "powerMw": 824,
+        "h100e": 1018696.3112683173,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-openai-stargate-michigan",
+        "name": "OpenAI Stargate Michigan",
+        "kind": "datacenter",
+        "operator": "Oracle",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-openai-stargate-milam",
+        "name": "OpenAI Stargate Milam",
+        "kind": "datacenter",
+        "operator": "Softbank",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-openai-stargate-new-mexico",
+        "name": "OpenAI Stargate New Mexico",
+        "kind": "datacenter",
+        "operator": "Oracle",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-openai-stargate-wisconsin",
+        "name": "OpenAI Stargate Wisconsin",
+        "kind": "datacenter",
+        "operator": "Oracle",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8902853,
+          -2.4833826
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-oracle-batam",
+        "name": "Oracle Batam",
+        "kind": "datacenter",
+        "operator": "Oracle",
+        "city": null,
+        "country": "Indonesia",
+        "powerMw": 72,
+        "h100e": 84386.05356240526,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.7510775,
+          41.9056197
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-qts-cedar-rapids",
+        "name": "QTS Cedar Rapids",
+        "kind": "datacenter",
+        "operator": "Meta",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0342942,
+          40.2688855
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-qts-eagle-mountain",
+        "name": "QTS Eagle Mountain",
+        "kind": "datacenter",
+        "operator": "Meta",
+        "city": null,
+        "country": "United States",
+        "powerMw": 0,
+        "h100e": 0,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.24749,
+          37.4888273
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-qts-richmond-1",
+        "name": "QTS Richmond 1",
+        "kind": "datacenter",
+        "operator": null,
+        "city": null,
+        "country": "United States",
+        "powerMw": 238,
+        "h100e": 242546.7407781708,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.755,
+          -24.7761086
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-southgate-melbourne",
+        "name": "Southgate Melbourne",
+        "kind": "datacenter",
+        "operator": "Firmus",
+        "city": null,
+        "country": "Australia",
+        "powerMw": 41,
+        "h100e": 46488.12531581607,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5368681,
+          38.7463701
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-stack-infrastructure-nva02",
+        "name": "STACK Infrastructure NVA02",
+        "kind": "datacenter",
+        "operator": null,
+        "city": null,
+        "country": "United States",
+        "powerMw": 85,
+        "h100e": 61141.99090449722,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.3599884,
+          33.4194907
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-stream-phoenix",
+        "name": "Stream Phoenix",
+        "kind": "datacenter",
+        "operator": null,
+        "city": null,
+        "country": "United States",
+        "powerMw": 64,
+        "h100e": 46134.4113188479,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.7901875,
+          29.4168571
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-vantage-tx1",
+        "name": "Vantage TX1",
+        "kind": "datacenter",
+        "operator": null,
+        "city": null,
+        "country": "United States",
+        "powerMw": 32,
+        "h100e": 38706.417382516425,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4195499,
+          33.7771892
+        ]
+      },
+      "properties": {
+        "id": "dc-epoch-xai-qts-atlanta",
+        "name": "xAI QTS Atlanta",
+        "kind": "datacenter",
+        "operator": "SpaceXAI",
+        "city": null,
+        "country": "United States",
+        "powerMw": 17.32971,
+        "h100e": 11470.43961596766,
+        "start": null,
+        "end": null,
+        "url": "https://epoch.ai/data/data-centers",
+        "source": "epoch-ai",
+        "licence": "CC BY 4.0 (Epoch AI); coordinates via Nominatim (c) OpenStreetMap contributors",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.86,
+          42.72
+        ]
+      },
+      "properties": {
+        "id": "dc-fairwater-mount-pleasant",
+        "name": "Microsoft Fairwater (Mount Pleasant, WI)",
+        "kind": "datacenter",
+        "operator": "Microsoft",
+        "city": "Mount Pleasant",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://blogs.microsoft.com/",
+        "source": "manual",
+        "licence": "Hand-maintained from public announcements",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.73,
+          32.45
+        ]
+      },
+      "properties": {
+        "id": "dc-stargate-abilene",
+        "name": "Stargate Abilene (OpenAI / Oracle / Crusoe)",
+        "kind": "datacenter",
+        "operator": "OpenAI / Oracle / Crusoe",
+        "city": "Abilene",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://openai.com/index/announcing-the-stargate-project/",
+        "source": "manual",
+        "licence": "Hand-maintained from public announcements",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      },
+      "properties": {
+        "id": "event-ai-engineer-worlds-fair",
+        "name": "AI Engineer World's Fair",
+        "kind": "event",
+        "operator": "AI Engineer",
+        "city": "San Francisco",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.ai.engineer/",
+        "source": "manual",
+        "licence": "Hand-maintained",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1517,
+          36.1312
+        ]
+      },
+      "properties": {
+        "id": "event-ces",
+        "name": "CES",
+        "kind": "event",
+        "operator": "CTA",
+        "city": "Las Vegas",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.ces.tech/",
+        "source": "manual",
+        "licence": "Hand-maintained",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0806,
+          37.4267
+        ]
+      },
+      "properties": {
+        "id": "event-google-io",
+        "name": "Google I/O",
+        "kind": "event",
+        "operator": "Google",
+        "city": "Mountain View",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://io.google/",
+        "source": "manual",
+        "licence": "Hand-maintained",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.8889,
+          37.3297
+        ]
+      },
+      "properties": {
+        "id": "event-nvidia-gtc",
+        "name": "NVIDIA GTC",
+        "kind": "event",
+        "operator": "NVIDIA",
+        "city": "San Jose",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.nvidia.com/gtc/",
+        "source": "manual",
+        "licence": "Hand-maintained",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      },
+      "properties": {
+        "id": "event-openai-devday",
+        "name": "OpenAI DevDay",
+        "kind": "event",
+        "operator": "OpenAI",
+        "city": "San Francisco",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://openai.com/devday/",
+        "source": "manual",
+        "licence": "Hand-maintained",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0944,
+          38.7682
+        ]
+      },
+      "properties": {
+        "id": "event-web-summit",
+        "name": "Web Summit",
+        "kind": "event",
+        "operator": "Web Summit",
+        "city": "Lisbon",
+        "country": "Portugal",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://websummit.com/",
+        "source": "manual",
+        "licence": "Hand-maintained",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.009,
+          37.3349
+        ]
+      },
+      "properties": {
+        "id": "event-wwdc",
+        "name": "Apple WWDC",
+        "kind": "event",
+        "operator": "Apple",
+        "city": "Cupertino",
+        "country": "United States",
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://developer.apple.com/wwdc/",
+        "source": "manual",
+        "licence": "Hand-maintained",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.084444444,
+          37.422055555
+        ]
+      },
+      "properties": {
+        "id": "hq-alphabet-mountain-view",
+        "name": "Alphabet Inc. HQ (Mountain View)",
+        "kind": "hq",
+        "operator": "Alphabet Inc.",
+        "city": "Mountain View",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://abc.xyz/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3362,
+          47.6227
+        ]
+      },
+      "properties": {
+        "id": "hq-amazon-seattle",
+        "name": "Amazon HQ (Seattle)",
+        "kind": "hq",
+        "operator": "Amazon",
+        "city": "Seattle",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.amazon.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.97,
+          37.383055555
+        ]
+      },
+      "properties": {
+        "id": "hq-amd-santa-clara",
+        "name": "AMD HQ (Santa Clara)",
+        "kind": "hq",
+        "operator": "AMD",
+        "city": "Santa Clara",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.amd.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.998611111,
+          37.386388888
+        ]
+      },
+      "properties": {
+        "id": "hq-amd-sunnyvale",
+        "name": "AMD HQ (Sunnyvale)",
+        "kind": "hq",
+        "operator": "AMD",
+        "city": "Sunnyvale",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.amd.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.419444444,
+          37.775
+        ]
+      },
+      "properties": {
+        "id": "hq-anthropic-san-francisco",
+        "name": "Anthropic HQ (San Francisco)",
+        "kind": "lab",
+        "operator": "Anthropic",
+        "city": "San Francisco",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.anthropic.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.008967784,
+          37.334641747
+        ]
+      },
+      "properties": {
+        "id": "hq-apple-cupertino",
+        "name": "Apple Inc. HQ (Cupertino)",
+        "kind": "hq",
+        "operator": "Apple Inc.",
+        "city": "Cupertino",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://apple.com.cn/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.084442,
+          37.422053
+        ]
+      },
+      "properties": {
+        "id": "hq-google-deepmind-googleplex",
+        "name": "Google DeepMind HQ (Googleplex)",
+        "kind": "lab",
+        "operator": "Google DeepMind",
+        "city": "Googleplex",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://deepmind.google/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1275,
+          51.507222222
+        ]
+      },
+      "properties": {
+        "id": "hq-google-deepmind-london",
+        "name": "Google DeepMind HQ (London)",
+        "kind": "lab",
+        "operator": "Google DeepMind",
+        "city": "London",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://deepmind.google/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1475,
+          37.485
+        ]
+      },
+      "properties": {
+        "id": "hq-meta-menlo-park",
+        "name": "Meta Platforms HQ (Menlo Park)",
+        "kind": "hq",
+        "operator": "Meta Platforms",
+        "city": "Menlo Park",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.meta.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.128055555,
+          47.64
+        ]
+      },
+      "properties": {
+        "id": "hq-microsoft-redmond",
+        "name": "Microsoft HQ (Redmond)",
+        "kind": "hq",
+        "operator": "Microsoft",
+        "city": "Redmond",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.microsoft.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.346164155,
+          48.860086142
+        ]
+      },
+      "properties": {
+        "id": "hq-mistral-paris",
+        "name": "Mistral AI HQ (Paris)",
+        "kind": "lab",
+        "operator": "Mistral AI",
+        "city": "Paris",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://mistral.ai/fr",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.966,
+          37.3733
+        ]
+      },
+      "properties": {
+        "id": "hq-nvidia-santa-clara",
+        "name": "Nvidia HQ (Santa Clara)",
+        "kind": "hq",
+        "operator": "Nvidia",
+        "city": "Santa Clara",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.nvidia.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.414722222,
+          37.762222222
+        ]
+      },
+      "properties": {
+        "id": "hq-openai-san-francisco",
+        "name": "OpenAI HQ (San Francisco)",
+        "kind": "lab",
+        "operator": "OpenAI",
+        "city": "San Francisco",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://openai.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.012917602,
+          24.773664064
+        ]
+      },
+      "properties": {
+        "id": "hq-tsmc-hsinchu-city",
+        "name": "TSMC HQ (Hsinchu City)",
+        "kind": "hq",
+        "operator": "TSMC",
+        "city": "Hsinchu City",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.tsmc.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.01206,
+          24.769558
+        ]
+      },
+      "properties": {
+        "id": "hq-tsmc-hsinchu-science-park",
+        "name": "TSMC HQ (Hsinchu Science Park)",
+        "kind": "hq",
+        "operator": "TSMC",
+        "city": "Hsinchu Science Park",
+        "country": null,
+        "powerMw": null,
+        "h100e": null,
+        "start": null,
+        "end": null,
+        "url": "https://www.tsmc.com/",
+        "source": "wikidata",
+        "licence": "CC0 (Wikidata)",
+        "approx": false
+      }
+    }
+  ]
+}

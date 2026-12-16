@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "\"1a9af6ffc893a84fddd5b07d6ed4b652\"",
+  "hash": "b66fcb87018d663081dc3a2841a3841974b8a0ae9d4509fda7ce2531aed390fb",
+  "bytes": 2432608,
+  "fetchedAt": "2026-12-16T22:37:50.302Z",
+  "lastChangedAt": "2026-12-16T22:37:50.302Z",
+  "lastStatus": 200,
+  "finalUrl": "https://epoch.ai/data/benchmark_data.zip",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "3723 rows from 92 CSVs"
+}

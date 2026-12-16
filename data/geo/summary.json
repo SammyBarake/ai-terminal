@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-16T22:40:09.943Z",
+  "features": 109,
+  "rejected": 0,
+  "counts": {
+    "conference": 27,
+    "datacenter": 60,
+    "event": 7,
+    "hq": 10,
+    "lab": 5
+  },
+  "geocodeCallsThisRun": 75,
+  "cachedGeocodes": 115
+}

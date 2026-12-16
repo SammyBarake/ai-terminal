@@ -1,0 +1,58 @@
+[
+  {
+    "id": "claude-pricing",
+    "vendor": "Anthropic",
+    "url": "https://claude.com/pricing",
+    "mode": "jsonld-faq",
+    "notes": "schema.org FAQPage JSON-LD present; Anthropic ToS forbids scraping, so only a hash is stored."
+  },
+  {
+    "id": "chatgpt-pricing",
+    "vendor": "OpenAI",
+    "url": "https://chatgpt.com/pricing",
+    "mode": "text-hash",
+    "notes": "openai.com/chatgpt/pricing redirects here; robots.txt allows /pricing. OpenAI ToU forbids programmatic extraction, so only a hash is stored."
+  },
+  {
+    "id": "google-ai-plans",
+    "vendor": "Google",
+    "url": "https://gemini.google/subscriptions/",
+    "mode": "jsonld-faq",
+    "notes": "FAQPage JSON-LD present."
+  },
+  {
+    "id": "github-copilot-plans",
+    "vendor": "GitHub",
+    "url": "https://github.com/features/copilot/plans",
+    "mode": "jsonld-faq",
+    "notes": "Also available as CC-BY-4.0 Markdown in the github/docs repo."
+  },
+  {
+    "id": "mistral-pricing",
+    "vendor": "Mistral",
+    "url": "https://mistral.ai/pricing",
+    "mode": "text-hash",
+    "notes": null
+  },
+  {
+    "id": "perplexity-pricing",
+    "vendor": "Perplexity",
+    "url": "https://www.perplexity.ai/pro",
+    "mode": "manual",
+    "notes": "Cloudflare challenge blocks server fetches; check by hand."
+  },
+  {
+    "id": "grok-pricing",
+    "vendor": "xAI / SpaceX SI",
+    "url": "https://grok.com/pricing",
+    "mode": "manual",
+    "notes": "help.x.com and x.ai are Cloudflare-gated; check by hand."
+  },
+  {
+    "id": "microsoft-365-premium",
+    "vendor": "Microsoft",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/premium",
+    "mode": "manual",
+    "notes": "Store page is client-rendered; no prices in HTML."
+  }
+]

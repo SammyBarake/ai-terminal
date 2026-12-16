@@ -1,0 +1,13 @@
+{
+  "consecutiveFailures": 0,
+  "etag": "W/\"6e6c878524bcc9704fe718d076d95ef0\"",
+  "hash": "6e6c878524bcc9704fe718d076d95ef02d4cc44be759f570af91896c521a5da6",
+  "bytes": 179825,
+  "fetchedAt": "2026-12-16T22:37:56.127Z",
+  "lastChangedAt": "2026-12-16T22:37:56.127Z",
+  "lastStatus": 200,
+  "finalUrl": "https://github.com/anthropics/claude-code/releases.atom",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "10 items"
+}

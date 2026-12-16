@@ -1,0 +1,38 @@
+name: Ingest (frequent)
+
+# Feeds, status pages and other cheap sources. Runs every 30 minutes.
+# GitHub may delay or drop scheduled runs under load; that is acceptable here.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  frequent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run ingest:frequent
+        env:
+          INGEST_CONTACT: ${{ secrets.INGEST_CONTACT }}
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "data: frequent ingest"
+          file_pattern: "data/** public/data/**"
+          commit_user_name: ai-terminal-bot
+          commit_user_email: ai-terminal-bot@users.noreply.github.com

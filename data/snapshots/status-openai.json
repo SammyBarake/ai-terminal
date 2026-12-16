@@ -1,0 +1,12 @@
+{
+  "consecutiveFailures": 0,
+  "hash": "d6f4147f592997acc115e15fa686bbfd08feec6d666dc57da72c5edc210f9174",
+  "bytes": 5098,
+  "fetchedAt": "2026-12-16T22:37:50.917Z",
+  "lastChangedAt": "2026-12-16T22:29:14.121Z",
+  "lastStatus": 200,
+  "finalUrl": "https://status.openai.com/api/v2/summary.json",
+  "staleSince": null,
+  "lastError": null,
+  "lastSummary": "All Systems Operational; 24 components, 0 open incidents"
+}

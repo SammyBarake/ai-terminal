@@ -1,0 +1,33 @@
+{
+  "source": "lmarena",
+  "date": "2023-09-05",
+  "licence": "CC BY 4.0",
+  "attribution": "Arena scores: LMArena leaderboard dataset (CC BY 4.0)",
+  "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+  "generatedAt": "2026-12-16T22:47:53.063Z",
+  "rows": [
+    {"model":"vicuna-33b","organization":"LMSYS","rating":1097,"rank":1,"votes":null,"category":"text/overall"},
+    {"model":"llama-2-70b-chat","organization":"meta","rating":1060,"rank":2,"votes":null,"category":"text/overall"},
+    {"model":"vicuna-13b","organization":"LMSYS","rating":1046,"rank":3,"votes":null,"category":"text/overall"},
+    {"model":"wizardlm-13b","organization":"microsoft","rating":1046,"rank":3,"votes":null,"category":"text/overall"},
+    {"model":"mpt-30b-chat","organization":"MosaicML","rating":1043,"rank":5,"votes":null,"category":"text/overall"},
+    {"model":"guanaco-33b","organization":"UW","rating":1036,"rank":6,"votes":null,"category":"text/overall"},
+    {"model":"codellama-34b-instruct","organization":"meta","rating":1032,"rank":7,"votes":null,"category":"text/overall"},
+    {"model":"palm-2","organization":"google","rating":1008,"rank":8,"votes":null,"category":"text/overall"},
+    {"model":"vicuna-7b","organization":"LMSYS","rating":1003,"rank":9,"votes":null,"category":"text/overall"},
+    {"model":"llama-2-13b-chat","organization":"meta","rating":999,"rank":10,"votes":null,"category":"text/overall"},
+    {"model":"llama-2-7b-chat","organization":"meta","rating":979,"rank":11,"votes":null,"category":"text/overall"},
+    {"model":"koala-13b","organization":"UC Berkeley","rating":979,"rank":11,"votes":null,"category":"text/overall"},
+    {"model":"chatglm2-6b","organization":"Tsinghua","rating":965,"rank":13,"votes":null,"category":"text/overall"},
+    {"model":"gpt4all-13b-snoozy","organization":"Nomic AI","rating":964,"rank":14,"votes":null,"category":"text/overall"},
+    {"model":"mpt-7b-chat","organization":"MosaicML","rating":943,"rank":15,"votes":null,"category":"text/overall"},
+    {"model":"RWKV-4-Raven-14B","organization":"RWKV","rating":939,"rank":16,"votes":null,"category":"text/overall"},
+    {"model":"alpaca-13b","organization":"Stanford","rating":919,"rank":17,"votes":null,"category":"text/overall"},
+    {"model":"oasst-pythia-12b","organization":"OpenAssistant","rating":911,"rank":18,"votes":null,"category":"text/overall"},
+    {"model":"chatglm-6b","organization":"Tsinghua","rating":896,"rank":19,"votes":null,"category":"text/overall"},
+    {"model":"fastchat-t5-3b","organization":"LMSYS","rating":888,"rank":20,"votes":null,"category":"text/overall"},
+    {"model":"stablelm-tuned-alpha-7b","organization":"Stability AI","rating":859,"rank":21,"votes":null,"category":"text/overall"},
+    {"model":"dolly-v2-12b","organization":"Databricks","rating":838,"rank":22,"votes":null,"category":"text/overall"},
+    {"model":"llama-13b","organization":"meta","rating":814,"rank":23,"votes":null,"category":"text/overall"}
+  ]
+}
