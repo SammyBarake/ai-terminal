@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "hash": "1cbd7723a14f5b1654bbf2e477c33a5c1655b29d1e6b514e04952d05974e5d6d",
-  "bytes": 30680,
-  "fetchedAt": "2026-12-17T11:28:58.993Z",
-  "lastChangedAt": "2026-12-16T22:37:53.189Z",
+  "hash": "0edfa6b0e860f47a72595a812f1c6cbb7645744b55379827a4d899536cc13ede",
+  "bytes": 31458,
+  "fetchedAt": "2026-12-17T17:19:44.002Z",
+  "lastChangedAt": "2026-12-17T17:19:44.002Z",
   "lastStatus": 200,
   "finalUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
   "staleSince": null,

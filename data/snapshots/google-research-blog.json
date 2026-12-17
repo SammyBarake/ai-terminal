@@ -1,10 +1,10 @@
 {
   "consecutiveFailures": 0,
   "lastModified": "Wed, 16 Dec 2026 21:50:44 GMT",
-  "hash": "c16076452a31dcb6c85ec892a9a46c14f697db52f1b8a36da8d204786312c109",
+  "hash": "a204dbcb24750595387476a1947445ba664a072997cb6fd591936a9a8ef437ea",
   "bytes": 78496,
-  "fetchedAt": "2026-12-17T11:28:59.229Z",
-  "lastChangedAt": "2026-12-17T11:28:59.229Z",
+  "fetchedAt": "2026-12-17T17:19:44.091Z",
+  "lastChangedAt": "2026-12-17T17:19:44.091Z",
   "lastStatus": 200,
   "finalUrl": "https://research.google/blog/rss/",
   "staleSince": null,

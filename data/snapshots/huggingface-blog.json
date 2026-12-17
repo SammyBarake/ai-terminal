@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"440cd-CHxesj1SMcbmWBbw6ljt1fL4MRE\"",
-  "hash": "caaf9e2037396c236f4b9e739df716693d8445f0cce83dddf279b1b6e7442211",
-  "bytes": 278733,
-  "fetchedAt": "2026-12-17T11:28:59.266Z",
-  "lastChangedAt": "2026-12-16T22:37:53.432Z",
+  "etag": "W/\"44324-ktdWTSBMyyTNclo6Dy/aDLpMBEc\"",
+  "hash": "7afefbad4d027084c7c16a78ed8b32b0324864fddb8066e71b8434f245ff6175",
+  "bytes": 279332,
+  "fetchedAt": "2026-12-17T17:19:44.304Z",
+  "lastChangedAt": "2026-12-17T17:19:44.304Z",
   "lastStatus": 200,
   "finalUrl": "https://huggingface.co/blog/feed.xml",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "100 items (capped from 941)"
+  "lastSummary": "100 items (capped from 943)"
 }
