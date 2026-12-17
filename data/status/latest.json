@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:19:59.406Z",
+  "generatedAt": "2026-12-17T21:26:43.147Z",
   "pages": [
     {
       "id": "status-claude",
@@ -46,8 +46,8 @@
         }
       ],
       "incidents": [],
-      "updatedAt": "2026-12-17T17:01:41.124Z",
-      "fetchedAt": "2026-12-17T17:19:43.093Z"
+      "updatedAt": "2026-12-17T19:39:41.039Z",
+      "fetchedAt": "2026-12-17T21:26:30.885Z"
     },
     {
       "id": "status-cohere",
@@ -241,8 +241,8 @@
       "id": "status-openai",
       "name": "OpenAI",
       "url": "https://status.openai.com/",
-      "indicator": "minor",
-      "description": "Partial System Degradation",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "components": [
         {
           "name": "Chat Completions",
@@ -302,7 +302,7 @@
         },
         {
           "name": "Conversations",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Login",
@@ -341,18 +341,9 @@
           "status": "operational"
         }
       ],
-      "incidents": [
-        {
-          "name": "Elevated errors with ChatGPT conversations",
-          "status": "monitoring",
-          "impact": "minor",
-          "createdAt": "2026-12-17T17:08:10Z",
-          "updatedAt": "2026-12-17T17:08:10Z",
-          "url": null
-        }
-      ],
-      "updatedAt": "2026-12-17T17:08:10Z",
-      "fetchedAt": "2026-12-17T17:19:43.094Z"
+      "incidents": [],
+      "updatedAt": "2026-12-10T17:49:04Z",
+      "fetchedAt": "2026-12-17T21:26:30.886Z"
     },
     {
       "id": "status-perplexity",

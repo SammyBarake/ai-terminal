@@ -1,12 +1,12 @@
 {
   "consecutiveFailures": 0,
-  "hash": "fed564deb71973997f7ca0945448734163244d2d99a9f35a200ee79b5fe65a7b",
-  "bytes": 5730,
-  "fetchedAt": "2026-12-17T17:19:43.094Z",
-  "lastChangedAt": "2026-12-17T17:19:43.094Z",
+  "hash": "d6f4147f592997acc115e15fa686bbfd08feec6d666dc57da72c5edc210f9174",
+  "bytes": 5098,
+  "fetchedAt": "2026-12-17T21:26:30.886Z",
+  "lastChangedAt": "2026-12-17T21:26:30.886Z",
   "lastStatus": 200,
   "finalUrl": "https://status.openai.com/api/v2/summary.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "Partial System Degradation; 24 components, 1 open incidents"
+  "lastSummary": "All Systems Operational; 24 components, 0 open incidents"
 }

@@ -2,7 +2,7 @@
   "consecutiveFailures": 0,
   "hash": "322caa0d9b9e82c6f68ad083da9797a14006faa6b6aa101287da50576a9a1f8c",
   "bytes": 1018,
-  "fetchedAt": "2026-12-17T17:19:43.393Z",
+  "fetchedAt": "2026-12-17T21:26:31.079Z",
   "lastChangedAt": "2026-12-16T22:37:52.767Z",
   "lastStatus": 200,
   "finalUrl": "https://status.perplexity.com/api/v2/summary.json",

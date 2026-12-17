@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "hash": "3bc398fbfed2eeb8f5ce81feacd7fbf923c865e03414457a8071fd17bf642e15",
-  "bytes": 196868,
-  "fetchedAt": "2026-12-17T17:19:43.475Z",
-  "lastChangedAt": "2026-12-17T17:19:43.475Z",
+  "hash": "368dacefacc7bc7872f66efa06ab607099130ea5635158aee0838f95b6e51cf5",
+  "bytes": 196860,
+  "fetchedAt": "2026-12-17T21:26:31.102Z",
+  "lastChangedAt": "2026-12-17T21:26:31.102Z",
   "lastStatus": 200,
   "finalUrl": "https://status.x.ai/feed.xml",
   "staleSince": null,
