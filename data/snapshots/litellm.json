@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"55e2f42dead25f6177bf6706c8c09e945ecc0475641d1e125f52fe148860faee\"",
-  "hash": "a37c53227013f457bd490b40a3b625963d1014e3c1c129b4dc0da5223b87ea34",
-  "bytes": 5733106,
-  "fetchedAt": "2026-12-16T22:39:46.012Z",
-  "lastChangedAt": "2026-12-16T22:39:46.012Z",
+  "etag": "W/\"a8cef9402fb3db3ec67862725db15fb4dcbfde11daaf3842c913fa81457c4e2d\"",
+  "hash": "fb7f9893ee2017dc348ea95b316f0b148481d374e141aedb407bdeb0ebecba87",
+  "bytes": 5741218,
+  "fetchedAt": "2026-12-17T09:57:04.478Z",
+  "lastChangedAt": "2026-12-17T09:57:04.478Z",
   "lastStatus": 200,
   "finalUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "7576 models, 5260 prices"
+  "lastSummary": "7586 models, 5264 prices"
 }

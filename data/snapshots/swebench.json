@@ -3,7 +3,7 @@
   "etag": "W/\"f4c60e56c7cf5523953caed3bd92d8eaec7b424ee71097f61bd5ef7af0c40189\"",
   "hash": "83cd949a9582f4dd68b0a07148cd86ff0eae6a05b0f2d2298a8f3717baf89d2d",
   "bytes": 4091442,
-  "fetchedAt": "2026-12-16T22:37:50.331Z",
+  "fetchedAt": "2026-12-17T09:57:05.037Z",
   "lastChangedAt": "2026-12-16T22:29:13.968Z",
   "lastStatus": 304,
   "finalUrl": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",

@@ -1,6 +1,6 @@
 {
   "source": "epoch-benchmarks",
-  "fetchedAt": "2026-12-16T22:37:50.302Z",
+  "fetchedAt": "2026-12-17T09:57:04.824Z",
   "benchmarks": {
     "gpqa_diamond": 357,
     "math_level_5": 108,
@@ -6798,7 +6798,7 @@
       "extra": {
         "stderr": 0.02107317439394748,
         "trainingComputeFlop": 401915904000000000000,
-        "country": "China,United States of America",
+        "country": "United States of America,China",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -51106,7 +51106,7 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 3.65664e+23,
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "externalSource": "Stanford HELM",
         "externalSourceLink": "https://crfm.stanford.edu/helm/classic/latest/#/groups/boolq"
       }

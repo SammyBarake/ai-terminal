@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-16T22:39:46.012Z",
+  "fetchedAt": "2026-12-17T09:57:04.478Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -845,8 +845,8 @@
       "sourceUrl": "https://docs.aimlapi.com/api-references/image-models/openai/gpt-image-2"
     },
     {
-      "id": "google/palmyra-x4-v1:0",
-      "creator": "google",
+      "id": "writer/palmyra-x4-v1:0",
+      "creator": "writer",
       "slug": "palmyra-x4-v1:0",
       "name": "palmyra-x4-v1:0",
       "kind": "chat",
@@ -872,8 +872,8 @@
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-writer-palmyra-x4.md"
     },
     {
-      "id": "google/palmyra-x5-v1:0",
-      "creator": "google",
+      "id": "writer/palmyra-x5-v1:0",
+      "creator": "writer",
       "slug": "palmyra-x5-v1:0",
       "name": "palmyra-x5-v1:0",
       "kind": "chat",
@@ -899,8 +899,8 @@
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-writer-palmyra-x5.md"
     },
     {
-      "id": "google/palmyra-x4-v1:0",
-      "creator": "google",
+      "id": "writer/palmyra-x4-v1:0",
+      "creator": "writer",
       "slug": "palmyra-x4-v1:0",
       "name": "palmyra-x4-v1:0",
       "kind": "chat",
@@ -926,8 +926,8 @@
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-writer-palmyra-x4.md"
     },
     {
-      "id": "google/palmyra-x5-v1:0",
-      "creator": "google",
+      "id": "writer/palmyra-x5-v1:0",
+      "creator": "writer",
       "slug": "palmyra-x5-v1:0",
       "name": "palmyra-x5-v1:0",
       "kind": "chat",
@@ -953,8 +953,8 @@
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-writer-palmyra-x5.md"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -41336,6 +41336,84 @@
       "sourceUrl": "https://fal.ai/models/tripo3d/h3.1/multiview-to-3d"
     },
     {
+      "id": "h3.5/text-to-3d",
+      "creator": "h3.5",
+      "slug": "text-to-3d",
+      "name": "text-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/tripo3d/h3.5/text-to-3d"
+    },
+    {
+      "id": "h3.5/image-to-3d",
+      "creator": "h3.5",
+      "slug": "image-to-3d",
+      "name": "image-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/tripo3d/h3.5/image-to-3d"
+    },
+    {
+      "id": "h3.5/multiview-to-3d",
+      "creator": "h3.5",
+      "slug": "multiview-to-3d",
+      "name": "multiview-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/tripo3d/h3.5/multiview-to-3d"
+    },
+    {
       "id": "pro/image-to-3d",
       "creator": "pro",
       "slug": "image-to-3d",
@@ -74113,8 +74191,8 @@
       "sourceUrl": "https://build.nvidia.com/thinkingmachines/inkling-2-small.md"
     },
     {
-      "id": "google/palmyra-creative-122b",
-      "creator": "google",
+      "id": "writer/palmyra-creative-122b",
+      "creator": "writer",
       "slug": "palmyra-creative-122b",
       "name": "palmyra-creative-122b",
       "kind": "chat",
@@ -74139,8 +74217,8 @@
       "sourceUrl": "https://build.nvidia.com/writer/palmyra-creative-122b.md"
     },
     {
-      "id": "google/palmyra-fin-70b-32k",
-      "creator": "google",
+      "id": "writer/palmyra-fin-70b-32k",
+      "creator": "writer",
       "slug": "palmyra-fin-70b-32k",
       "name": "palmyra-fin-70b-32k",
       "kind": "chat",
@@ -74165,8 +74243,8 @@
       "sourceUrl": "https://build.nvidia.com/writer/palmyra-fin-70b-32k.md"
     },
     {
-      "id": "google/palmyra-med-70b",
-      "creator": "google",
+      "id": "writer/palmyra-med-70b",
+      "creator": "writer",
       "slug": "palmyra-med-70b",
       "name": "palmyra-med-70b",
       "kind": "chat",
@@ -74191,8 +74269,8 @@
       "sourceUrl": "https://build.nvidia.com/writer/palmyra-med-70b.md"
     },
     {
-      "id": "google/palmyra-med-70b-32k",
-      "creator": "google",
+      "id": "writer/palmyra-med-70b-32k",
+      "creator": "writer",
       "slug": "palmyra-med-70b-32k",
       "name": "palmyra-med-70b-32k",
       "kind": "chat",
@@ -83518,6 +83596,33 @@
       "creator": "typesafe-ai",
       "slug": "jev-1.14.0",
       "name": "jev-1.14.0",
+      "kind": "other",
+      "hostedBy": [
+        "vercel_ai_gateway"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 32000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "id": "typesafe-ai/jev-1.16.0",
+      "creator": "typesafe-ai",
+      "slug": "jev-1.16.0",
+      "name": "jev-1.16.0",
       "kind": "other",
       "hostedBy": [
         "vercel_ai_gateway"
@@ -117079,8 +117184,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -124464,6 +124569,33 @@
       "sourceUrl": "https://docs.typesafe.ai/models"
     },
     {
+      "id": "typesafe/jev-1.16.0",
+      "creator": "typesafe",
+      "slug": "jev-1.16.0",
+      "name": "jev-1.16.0",
+      "kind": "other",
+      "hostedBy": [
+        "typesafe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 65536,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.typesafe.ai/models"
+    },
+    {
       "id": "typesafe/jev-latest",
       "creator": "typesafe",
       "slug": "jev-latest",
@@ -124662,7 +124794,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1000000,
-      "maxOutput": 131072,
+      "maxOutput": 128000,
       "inputModalities": [
         "text",
         "image"
@@ -124689,7 +124821,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1000000,
-      "maxOutput": 131072,
+      "maxOutput": 128000,
       "inputModalities": [
         "text",
         "image"
@@ -124742,7 +124874,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1000000,
-      "maxOutput": 131072,
+      "maxOutput": 128000,
       "inputModalities": [
         "text",
         "image"
@@ -129462,7 +129594,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
+      "contextWindow": 872000,
       "maxOutput": 128000,
       "inputModalities": [
         "text"
@@ -129475,7 +129607,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
+      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html"
     },
     {
       "id": "zhipu/glm-latest",
@@ -129514,7 +129646,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
+      "contextWindow": 872000,
       "maxOutput": 128000,
       "inputModalities": [
         "text"
@@ -129527,7 +129659,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
+      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html"
     },
     {
       "id": "amazon/nova-2-5-sonic",
@@ -129810,7 +129942,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1000000,
-      "maxOutput": 131072,
+      "maxOutput": 128000,
       "inputModalities": [
         "text",
         "image"
@@ -131695,6 +131827,32 @@
       "creator": "meta",
       "slug": "muse-image-1.0",
       "name": "muse-image-1.0",
+      "kind": "image",
+      "hostedBy": [
+        "meta"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    {
+      "id": "meta/muse-image-2.0",
+      "creator": "meta",
+      "slug": "muse-image-2.0",
+      "name": "muse-image-2.0",
       "kind": "image",
       "hostedBy": [
         "meta"
@@ -159942,6 +160100,59 @@
       "sourceUrl": "https://fal.ai/models/meta/muse-image/text-to-image"
     },
     {
+      "id": "meta/muse-image-2",
+      "creator": "meta",
+      "slug": "muse-image-2",
+      "name": "muse-image-2",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meta/muse-image-2"
+    },
+    {
+      "id": "muse-image-2/edit",
+      "creator": "muse-image-2",
+      "slug": "edit",
+      "name": "edit",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meta/muse-image-2/edit"
+    },
+    {
       "id": "h3-max-turbo/extend-video",
       "creator": "h3-max-turbo",
       "slug": "extend-video",
@@ -176717,8 +176928,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -177920,8 +178131,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -178536,8 +178747,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-2/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -178877,8 +179088,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-3/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -179851,8 +180062,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-central-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -180336,8 +180547,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-north-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -181325,8 +181536,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -182718,8 +182929,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -183619,8 +183830,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -185014,8 +185225,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/sa-east-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -186764,8 +186975,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -187740,8 +187951,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -188716,8 +188927,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-2/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -189665,8 +189876,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-3/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -190564,8 +190775,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-central-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -191279,8 +191490,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-north-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -192097,8 +192308,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -192863,8 +193074,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -193760,8 +193971,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -194736,8 +194947,8 @@
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/sa-east-1/index.json"
     },
     {
-      "id": "google/palmyra-vision-7b",
-      "creator": "google",
+      "id": "writer/palmyra-vision-7b",
+      "creator": "writer",
       "slug": "palmyra-vision-7b",
       "name": "palmyra-vision-7b",
       "kind": "chat",
@@ -201072,6 +201283,60 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "creator": "minimax",
+      "slug": "minimax-m4",
+      "name": "minimax-m4",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "system/ai.typesafeai-jev-1-16-0",
+      "creator": "system",
+      "slug": "ai.typesafeai-jev-1-16-0",
+      "name": "ai.typesafeai-jev-1-16-0",
+      "kind": "other",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
     }
   ],
   "prices": [
@@ -201219,7 +201484,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-x4-v1:0",
+      "modelId": "writer/palmyra-x4-v1:0",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "us.writer.palmyra-x4-v1:0",
@@ -201232,7 +201497,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-x5-v1:0",
+      "modelId": "writer/palmyra-x5-v1:0",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "us.writer.palmyra-x5-v1:0",
@@ -201245,7 +201510,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-x4-v1:0",
+      "modelId": "writer/palmyra-x4-v1:0",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "writer.palmyra-x4-v1:0",
@@ -201258,7 +201523,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-x5-v1:0",
+      "modelId": "writer/palmyra-x5-v1:0",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "writer.palmyra-x5-v1:0",
@@ -201271,7 +201536,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "writer.palmyra-vision-7b",
@@ -228974,6 +229239,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "typesafe-ai/jev-1.16.0",
+      "source": "litellm",
+      "provider": "vercel_ai_gateway",
+      "upstreamId": "vercel_ai_gateway/typesafe-ai/jev-1.16.0",
+      "inputPerM": 0.021,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "vercel/v0-1.0-md",
       "source": "litellm",
       "provider": "vercel_ai_gateway",
@@ -243534,7 +243812,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/writer.palmyra-vision-7b",
@@ -247044,6 +247322,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "typesafe/jev-1.16.0",
+      "source": "litellm",
+      "provider": "typesafe",
+      "upstreamId": "typesafe/jev-1.16.0",
+      "inputPerM": 0.021,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "typesafe/jev-latest",
       "source": "litellm",
       "provider": "typesafe",
@@ -247061,7 +247352,7 @@
       "source": "litellm",
       "provider": "typesafe",
       "upstreamId": "typesafe/jev-preview",
-      "inputPerM": 0.042,
+      "inputPerM": 0.021,
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -258497,7 +258788,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/ap-northeast-1/writer.palmyra-vision-7b",
@@ -259082,7 +259373,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/ap-south-1/writer.palmyra-vision-7b",
@@ -259381,7 +259672,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/ap-southeast-2/writer.palmyra-vision-7b",
@@ -259550,7 +259841,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/ap-southeast-3/writer.palmyra-vision-7b",
@@ -260018,7 +260309,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/eu-central-1/writer.palmyra-vision-7b",
@@ -260252,7 +260543,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/eu-north-1/writer.palmyra-vision-7b",
@@ -260733,7 +261024,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/eu-south-1/writer.palmyra-vision-7b",
@@ -261409,7 +261700,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/eu-west-1/writer.palmyra-vision-7b",
@@ -261851,7 +262142,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/eu-west-2/writer.palmyra-vision-7b",
@@ -262527,7 +262818,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "bedrock/sa-east-1/writer.palmyra-vision-7b",
@@ -263372,7 +263663,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/ap-northeast-1/writer.palmyra-vision-7b",
@@ -263853,7 +264144,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/ap-south-1/writer.palmyra-vision-7b",
@@ -264334,7 +264625,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/ap-southeast-2/writer.palmyra-vision-7b",
@@ -264802,7 +265093,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/ap-southeast-3/writer.palmyra-vision-7b",
@@ -265244,7 +265535,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/eu-central-1/writer.palmyra-vision-7b",
@@ -265595,7 +265886,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/eu-north-1/writer.palmyra-vision-7b",
@@ -265998,7 +266289,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/eu-south-1/writer.palmyra-vision-7b",
@@ -266375,7 +266666,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/eu-west-1/writer.palmyra-vision-7b",
@@ -266817,7 +267108,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/eu-west-2/writer.palmyra-vision-7b",
@@ -267298,7 +267589,7 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
-      "modelId": "google/palmyra-vision-7b",
+      "modelId": "writer/palmyra-vision-7b",
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/sa-east-1/writer.palmyra-vision-7b",
@@ -269174,9 +269465,9 @@
       "source": "litellm",
       "provider": "baseten",
       "upstreamId": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.007,
+      "inputPerM": 0.25,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.005,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -269421,9 +269712,9 @@
       "source": "litellm",
       "provider": "baseten",
       "upstreamId": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
-      "inputPerM": 0.6,
-      "outputPerM": 2.4,
-      "cacheReadPerM": 0.014,
+      "inputPerM": 0.5,
+      "outputPerM": 2,
+      "cacheReadPerM": 0.01,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -269451,6 +269742,32 @@
       "outputPerM": 0.24,
       "cacheReadPerM": 0.0012,
       "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "minimax/minimax-m4",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/models/minimax-m4",
+      "inputPerM": 0.8,
+      "outputPerM": 3.1,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.typesafeai-jev-1-16-0",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.typesafeai-jev-1-16-0",
+      "inputPerM": 0.021,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.021,
+      "cacheWritePerM": 0.021,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"

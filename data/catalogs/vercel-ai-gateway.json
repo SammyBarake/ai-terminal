@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-16T22:39:46.012Z",
+  "fetchedAt": "2026-12-17T09:57:04.478Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -5446,6 +5446,62 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/gemini-embedding-2"
     },
     {
+      "id": "google/gemini-live-1",
+      "creator": "google",
+      "slug": "gemini-live-1",
+      "name": "Gemini Live 1",
+      "kind": "other",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-16",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text",
+        "audio"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/gemini-live-1"
+    },
+    {
+      "id": "google/gemini-live-duplex-1",
+      "creator": "google",
+      "slug": "gemini-live-duplex-1",
+      "name": "Gemini Live Duplex 1",
+      "kind": "other",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-16",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text",
+        "audio"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/gemini-live-duplex-1"
+    },
+    {
       "id": "google/gemini-nano-banana-2.1",
       "creator": "google",
       "slug": "gemini-nano-banana-2.1",
@@ -6565,32 +6621,6 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/kling-v3.0-t2v"
     },
     {
-      "id": "langchain/raven-1",
-      "creator": "langchain",
-      "slug": "raven-1",
-      "name": "Raven 1",
-      "kind": "other",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-12-16",
-      "knowledgeCutoff": null,
-      "contextWindow": 5000000,
-      "maxOutput": null,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": null,
-      "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/raven-1"
-    },
-    {
       "id": "liquid/d1.2",
       "creator": "liquid",
       "slug": "d1.2",
@@ -6994,6 +7024,33 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/muse-image-1.0"
     },
     {
+      "id": "meta/muse-image-2.0",
+      "creator": "meta",
+      "slug": "muse-image-2.0",
+      "name": "Muse Image 2.0",
+      "kind": "image",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-16",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "image"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/muse-image-2.0"
+    },
+    {
       "id": "meta/muse-spark-1.1",
       "creator": "meta",
       "slug": "muse-spark-1.1",
@@ -7105,6 +7162,34 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/muse-spark-open"
+    },
+    {
+      "id": "meta/muse-video-2.0",
+      "creator": "meta",
+      "slug": "muse-video-2.0",
+      "name": "Muse Video 2.0",
+      "kind": "video",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-16",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "video"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/muse-video-2.0"
     },
     {
       "id": "meta/muse-wonder-1.0",
@@ -16689,6 +16774,32 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "google/gemini-live-1",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "google/gemini-live-1",
+      "inputPerM": 0.75,
+      "outputPerM": 4.5,
+      "cacheReadPerM": 0.0375,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "google/gemini-live-duplex-1",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "google/gemini-live-duplex-1",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "google/gemini-nano-banana-2.1",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -17033,19 +17144,6 @@
       "upstreamId": "juice/juice-1",
       "inputPerM": 4,
       "outputPerM": 22,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "langchain/raven-1",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "langchain/raven-1",
-      "inputPerM": 0,
-      "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
