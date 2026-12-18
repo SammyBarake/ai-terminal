@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "mistral-pricing",
+    "vendor": "Mistral",
+    "url": "https://mistral.ai/pricing",
+    "mode": "text-hash",
+    "detectedAt": "2026-12-18T09:42:00.347Z",
+    "before": "bc9d7fc844ac911ebce5f39c95fbc651f9e0b048ab76529811c2eea395f7af25",
+    "after": "72f5cb561d605012e4c74e4c1d9b84ab1dead002b4a049cafb26ddb9ef02f8a5"
+  }
+]

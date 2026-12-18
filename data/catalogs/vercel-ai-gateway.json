@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-17T09:57:04.478Z",
+  "fetchedAt": "2026-12-18T09:41:59.165Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -3780,6 +3780,33 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/deepseek-v4.1-flash-1214"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214-fast",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-14",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/deepseek-v4.1-flash-1214-fast"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-fast",
       "creator": "deepseek",
       "slug": "deepseek-v4.1-flash-fast",
@@ -7051,6 +7078,34 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/muse-image-2.0"
     },
     {
+      "id": "meta/muse-realtime-voice-1.0",
+      "creator": "meta",
+      "slug": "muse-realtime-voice-1.0",
+      "name": "Muse Realtime Voice 1.0",
+      "kind": "other",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-17",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text",
+        "audio"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/muse-realtime-voice-1.0"
+    },
+    {
       "id": "meta/muse-spark-1.1",
       "creator": "meta",
       "slug": "muse-spark-1.1",
@@ -7960,6 +8015,62 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/ministral-8b"
     },
     {
+      "id": "mistral/mistral-5-flash",
+      "creator": "mistral",
+      "slug": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-17",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/mistral-5-flash"
+    },
+    {
+      "id": "mistral/mistral-5-nano",
+      "creator": "mistral",
+      "slug": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-17",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/mistral-5-nano"
+    },
+    {
       "id": "mistral/mistral-embed",
       "creator": "mistral",
       "slug": "mistral-embed",
@@ -8551,33 +8662,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/morph-v3-large"
-    },
-    {
-      "id": "nace-ai/drex-max-v1.2",
-      "creator": "nace-ai",
-      "slug": "drex-max-v1.2",
-      "name": "Drex Max v1.2",
-      "kind": "other",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-11-25",
-      "knowledgeCutoff": null,
-      "contextWindow": 262144,
-      "maxOutput": null,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": null,
-      "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/drex-max-v1.2"
     },
     {
       "id": "nace-ai/drex-max-v2",
@@ -16024,9 +16108,22 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1214",
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.007,
+      "inputPerM": 0.25,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.005,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "inputPerM": 0.5,
+      "outputPerM": 2,
+      "cacheReadPerM": 0.01,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17723,6 +17820,32 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "mistral/mistral-5-flash",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "mistral/mistral-5-flash",
+      "inputPerM": 0.21,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.025,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "mistral/mistral-5-nano",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "mistral/mistral-5-nano",
+      "inputPerM": 0.105,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.0125,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "mistral/mistral-embed",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -18002,19 +18125,6 @@
       "upstreamId": "morph/morph-v3-large",
       "inputPerM": 0.9,
       "outputPerM": 1.9,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "nace-ai/drex-max-v1.2",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "nace-ai/drex-max-v1.2",
-      "inputPerM": 0.04,
-      "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",

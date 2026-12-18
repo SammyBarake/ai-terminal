@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-17T09:57:04.478Z",
+  "fetchedAt": "2026-12-18T09:41:59.165Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -21041,9 +21041,35 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
+      "deprecationDate": "2027-02-15",
+      "successor": "cohere/parse-v5.1",
+      "sourceUrl": "https://cohere.com/blog/parse"
+    },
+    {
+      "id": "cohere/parse-v5.1",
+      "creator": "cohere",
+      "slug": "parse-v5.1",
+      "name": "parse-v5.1",
+      "kind": "other",
+      "hostedBy": [
+        "cohere"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 8192,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://cohere.com/blog/parse"
+      "sourceUrl": "https://cohere.com/pricing"
     },
     {
       "id": "cohere/rerank-v3-5:0",
@@ -46636,7 +46662,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": false,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-30",
       "successor": "gemini/gemini-3.8-flash-tts",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     },
@@ -47208,7 +47234,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": false,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-30",
       "successor": "gemini/gemini-3.8-flash-tts",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     },
@@ -49099,7 +49125,7 @@
       "reasoning": true,
       "toolCall": true,
       "deprecationDate": "2026-10-14",
-      "successor": "chatgpt/gpt-6.1-sol",
+      "successor": "chatgpt/gpt-6.2-sol",
       "sourceUrl": "https://platform.openai.com/docs/models/gpt-5.5"
     },
     {
@@ -56869,9 +56895,63 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
+      "deprecationDate": "2026-09-12",
+      "successor": "crusoe/deepseek-ai/DeepSeek-V4.1-Flash",
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -56901,6 +56981,33 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "id": "google/gemma-4-31b-it",
+      "creator": "google",
+      "slug": "gemma-4-31b-it",
+      "name": "gemma-4-31b-it",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 260079,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
       "id": "meta/llama-3.3-70b-instruct",
       "creator": "meta",
       "slug": "llama-3.3-70b-instruct",
@@ -56922,8 +57029,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-09-12",
+      "successor": "crusoe/deepseek-ai/DeepSeek-V4.1-Flash",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -56953,6 +57060,86 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "id": "nvidia/nemotron-3-nano-omni-reasoning-30b-a3b",
+      "creator": "nvidia",
+      "slug": "nemotron-3-nano-omni-reasoning-30b-a3b",
+      "name": "nemotron-3-nano-omni-reasoning-30b-a3b",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "creator": "nvidia",
+      "slug": "nemotron-3.5-lightning-30b-a3b",
+      "name": "nemotron-3.5-lightning-30b-a3b",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": 262143,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
+      "id": "nvidia/nvidia-nemotron-3.5-super-vl",
+      "creator": "nvidia",
+      "slug": "nvidia-nemotron-3.5-super-vl",
+      "name": "nvidia-nemotron-3.5-super-vl",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
       "id": "openai/gpt-oss-120b",
       "creator": "openai",
       "slug": "gpt-oss-120b",
@@ -56972,11 +57159,11 @@
         "text"
       ],
       "openWeights": null,
-      "reasoning": null,
+      "reasoning": true,
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
     },
     {
       "id": "alibaba/qwen3-235b-a22b-instruct-2507",
@@ -57000,9 +57187,116 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2026-09-12",
       "successor": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "id": "alibaba/qwen3.8-27b",
+      "creator": "alibaba",
+      "slug": "qwen3.8-27b",
+      "name": "qwen3.8-27b",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
+      "id": "zhipu/glm-5.3",
+      "creator": "zhipu",
+      "slug": "glm-5.3",
+      "name": "glm-5.3",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 786432,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2026-12-24",
+      "successor": "crusoe/zai-org/GLM-5.4",
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
+      "id": "zhipu/glm-5.3-flash",
+      "creator": "zhipu",
+      "slug": "glm-5.3-flash",
+      "name": "glm-5.3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
+    },
+    {
+      "id": "zhipu/glm-5.4",
+      "creator": "zhipu",
+      "slug": "glm-5.4",
+      "name": "glm-5.4",
+      "kind": "chat",
+      "hostedBy": [
+        "crusoe"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.crusoe.ai/cloud/pricing"
     },
     {
       "id": "inception/mercury-2",
@@ -62006,6 +62300,114 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://docs.mistral.ai/models/mistral-large-4-0"
+    },
+    {
+      "id": "mistral/mistral-5-flash",
+      "creator": "mistral",
+      "slug": "mistral-5-flash",
+      "name": "mistral-5-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 256000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/mistral-5-flash"
+    },
+    {
+      "id": "mistral/mistral-5-0-flash",
+      "creator": "mistral",
+      "slug": "mistral-5-0-flash",
+      "name": "mistral-5-0-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 256000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/mistral-5-flash"
+    },
+    {
+      "id": "mistral/mistral-5-nano",
+      "creator": "mistral",
+      "slug": "mistral-5-nano",
+      "name": "mistral-5-nano",
+      "kind": "chat",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 256000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/mistral-5-nano"
+    },
+    {
+      "id": "mistral/mistral-5-0-nano",
+      "creator": "mistral",
+      "slug": "mistral-5-0-nano",
+      "name": "mistral-5-0-nano",
+      "kind": "chat",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 256000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/mistral-5-nano"
     },
     {
       "id": "mistral/mistral-large-latest",
@@ -100599,7 +101001,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": false,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-30",
       "successor": "gemini/gemini-3.8-flash-tts",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     },
@@ -100677,7 +101079,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": false,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-30",
       "successor": "gemini/gemini-3.8-flash-tts",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     },
@@ -160153,6 +160555,84 @@
       "sourceUrl": "https://fal.ai/models/meta/muse-image-2/edit"
     },
     {
+      "id": "muse-video-2/image-to-video",
+      "creator": "muse-video-2",
+      "slug": "image-to-video",
+      "name": "image-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meta/muse-video-2/image-to-video"
+    },
+    {
+      "id": "muse-video-2/reference-to-video",
+      "creator": "muse-video-2",
+      "slug": "reference-to-video",
+      "name": "reference-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meta/muse-video-2/reference-to-video"
+    },
+    {
+      "id": "muse-video-2/text-to-video",
+      "creator": "muse-video-2",
+      "slug": "text-to-video",
+      "name": "text-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meta/muse-video-2/text-to-video"
+    },
+    {
       "id": "h3-max-turbo/extend-video",
       "creator": "h3-max-turbo",
       "slug": "extend-video",
@@ -200926,6 +201406,33 @@
       "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
     },
     {
+      "id": "deepseek/deepseek-v4p1-flash-1214-flex",
+      "creator": "deepseek",
+      "slug": "deepseek-v4p1-flash-1214-flex",
+      "name": "deepseek-v4p1-flash-1214-flex",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.fireworks.ai/serverless/pricing.md"
+    },
+    {
       "id": "in/anthropic.claude-haiku-5-5",
       "creator": "in",
       "slug": "anthropic.claude-haiku-5-5",
@@ -201337,6 +201844,222 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "meta/muse-realtime-voice-1.0",
+      "creator": "meta",
+      "slug": "muse-realtime-voice-1.0",
+      "name": "muse-realtime-voice-1.0",
+      "kind": "other",
+      "hostedBy": [
+        "meta"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits.md"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "novita"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://novita.ai/pricing"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "novita"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://novita.ai/pricing"
+    },
+    {
+      "id": "zhipu/glm-5.4",
+      "creator": "zhipu",
+      "slug": "glm-5.4",
+      "name": "glm-5.4",
+      "kind": "chat",
+      "hostedBy": [
+        "novita"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://novita.ai/pricing"
+    },
+    {
+      "id": "alibaba/qwen4-max",
+      "creator": "alibaba",
+      "slug": "qwen4-max",
+      "name": "qwen4-max",
+      "kind": "chat",
+      "hostedBy": [
+        "novita"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://novita.ai/pricing"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.1-pro",
+      "name": "kimi-k3.1-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "novita"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://novita.ai/pricing"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214-fast",
+      "name": "deepseek-v4.1-flash-1214-fast",
+      "kind": "chat",
+      "hostedBy": [
+        "together_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.together.ai/v1/models"
+    },
+    {
+      "id": "pixelcut/expand",
+      "creator": "pixelcut",
+      "slug": "expand",
+      "name": "expand",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/pixelcut/expand"
     }
   ],
   "prices": [
@@ -219593,6 +220316,32 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/deepseek-ai/DeepSeek-V4.1-Flash",
+      "inputPerM": 0.29,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.007,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "inputPerM": 0.29,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.007,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "google/gemma-3-12b-it",
       "source": "litellm",
       "provider": "crusoe",
@@ -219600,6 +220349,19 @@
       "inputPerM": 0.1,
       "outputPerM": 0.1,
       "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemma-4-31b-it",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/google/gemma-4-31b-it",
+      "inputPerM": 0.14,
+      "outputPerM": 0.4,
+      "cacheReadPerM": 0.14,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -219632,13 +220394,52 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "nvidia/nemotron-3-nano-omni-reasoning-30b-a3b",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B",
+      "inputPerM": 0.3,
+      "outputPerM": 1.83,
+      "cacheReadPerM": 0.3,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/nvidia/Nemotron-3.5-Lightning-30B-A3B",
+      "inputPerM": 0.05,
+      "outputPerM": 0.2,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "nvidia/nvidia-nemotron-3.5-super-vl",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+      "inputPerM": 0.1,
+      "outputPerM": 0.4,
+      "cacheReadPerM": 0.08,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "openai/gpt-oss-120b",
       "source": "litellm",
       "provider": "crusoe",
       "upstreamId": "crusoe/openai/gpt-oss-120b",
-      "inputPerM": 0.8,
-      "outputPerM": 0.8,
-      "cacheReadPerM": null,
+      "inputPerM": 0.05,
+      "outputPerM": 0.25,
+      "cacheReadPerM": 0.05,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -219652,6 +220453,58 @@
       "inputPerM": 3,
       "outputPerM": 3,
       "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "alibaba/qwen3.8-27b",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/Qwen/Qwen3.8-27B",
+      "inputPerM": 0.25,
+      "outputPerM": 2,
+      "cacheReadPerM": 0.15,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/zai-org/GLM-5.3",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3-flash",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/zai-org/GLM-5.3-Flash",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4",
+      "source": "litellm",
+      "provider": "crusoe",
+      "upstreamId": "crusoe/zai-org/GLM-5.4",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -221537,6 +222390,58 @@
       "inputPerM": 0.7,
       "outputPerM": 2.1,
       "cacheReadPerM": 0.07,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "mistral/mistral-5-flash",
+      "source": "litellm",
+      "provider": "mistral",
+      "upstreamId": "mistral/mistral-5-flash",
+      "inputPerM": 0.21,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.025,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "mistral/mistral-5-0-flash",
+      "source": "litellm",
+      "provider": "mistral",
+      "upstreamId": "mistral/mistral-5-0-flash",
+      "inputPerM": 0.21,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.025,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "mistral/mistral-5-nano",
+      "source": "litellm",
+      "provider": "mistral",
+      "upstreamId": "mistral/mistral-5-nano",
+      "inputPerM": 0.105,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.0125,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "mistral/mistral-5-0-nano",
+      "source": "litellm",
+      "provider": "mistral",
+      "upstreamId": "mistral/mistral-5-0-nano",
+      "inputPerM": 0.105,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.0125,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -236172,8 +237077,8 @@
       "source": "litellm",
       "provider": "novita",
       "upstreamId": "novita/qwen/qwen-mt-plus",
-      "inputPerM": 0.25,
-      "outputPerM": 0.75,
+      "inputPerM": 0.259,
+      "outputPerM": 0.775,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -269591,6 +270496,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "deepseek/deepseek-v4p1-flash-1214-flex",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.0015,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "in/anthropic.claude-haiku-5-5",
       "source": "litellm",
       "provider": "bedrock_converse",
@@ -269768,6 +270686,84 @@
       "outputPerM": 0,
       "cacheReadPerM": 0.021,
       "cacheWritePerM": 0.021,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "novita",
+      "upstreamId": "novita/deepseek/deepseek-v4.1-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "novita",
+      "upstreamId": "novita/deepseek/deepseek-v4.1-flash-1214",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4",
+      "source": "litellm",
+      "provider": "novita",
+      "upstreamId": "novita/zai-org/glm-5.4",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "alibaba/qwen4-max",
+      "source": "litellm",
+      "provider": "novita",
+      "upstreamId": "novita/qwen/qwen4-max",
+      "inputPerM": 1.413,
+      "outputPerM": 4.24,
+      "cacheReadPerM": 0.071,
+      "cacheWritePerM": 1.767,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.1-pro",
+      "source": "litellm",
+      "provider": "novita",
+      "upstreamId": "novita/moonshotai/kimi-k3.1-pro",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 2,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "source": "litellm",
+      "provider": "together_ai",
+      "upstreamId": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+      "inputPerM": 0.48,
+      "outputPerM": 1.92,
+      "cacheReadPerM": 0.0096,
+      "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"

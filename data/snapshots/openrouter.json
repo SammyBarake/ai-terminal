@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "hash": "57812a2161ffd580b468b23bcb837253629285a11507ad24213e47b1b86b8061",
-  "bytes": 948802,
-  "fetchedAt": "2026-12-17T09:57:04.478Z",
-  "lastChangedAt": "2026-12-17T09:57:04.478Z",
+  "hash": "ac155a4fc0aed70853123c21336d4152638a58f35b1462c40ea8f08b328358b9",
+  "bytes": 950906,
+  "fetchedAt": "2026-12-18T09:41:59.165Z",
+  "lastChangedAt": "2026-12-18T09:41:59.165Z",
   "lastStatus": 200,
   "finalUrl": "https://openrouter.ai/api/v1/models",
   "staleSince": null,
