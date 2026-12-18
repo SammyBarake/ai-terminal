@@ -1,12 +1,12 @@
 {
   "consecutiveFailures": 0,
-  "hash": "ad52cb0c402dc01a7cb7e665982cd102ee4bf647824bd66bef8ae6df8574345c",
-  "bytes": 8005,
-  "fetchedAt": "2026-12-18T06:18:22.522Z",
-  "lastChangedAt": "2026-12-18T06:18:22.522Z",
+  "hash": "d6f4147f592997acc115e15fa686bbfd08feec6d666dc57da72c5edc210f9174",
+  "bytes": 5098,
+  "fetchedAt": "2026-12-18T13:12:22.370Z",
+  "lastChangedAt": "2026-12-18T13:12:22.370Z",
   "lastStatus": 200,
   "finalUrl": "https://status.openai.com/api/v2/summary.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "All Systems Operational; 24 components, 1 open incidents"
+  "lastSummary": "All Systems Operational; 24 components, 0 open incidents"
 }

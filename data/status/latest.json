@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:18:26.787Z",
+  "generatedAt": "2026-12-18T13:12:31.805Z",
   "pages": [
     {
       "id": "status-claude",
@@ -46,8 +46,8 @@
         }
       ],
       "incidents": [],
-      "updatedAt": "2026-12-18T05:59:54.505Z",
-      "fetchedAt": "2026-12-18T06:18:22.521Z"
+      "updatedAt": "2026-12-18T12:59:47.178Z",
+      "fetchedAt": "2026-12-18T13:12:22.369Z"
     },
     {
       "id": "status-cohere",
@@ -341,18 +341,9 @@
           "status": "operational"
         }
       ],
-      "incidents": [
-        {
-          "name": "Issue creating new support requests",
-          "status": "monitoring",
-          "impact": "none",
-          "createdAt": "2026-12-18T00:02:26Z",
-          "updatedAt": "2026-12-18T04:06:59Z",
-          "url": null
-        }
-      ],
-      "updatedAt": "2026-12-18T04:06:59Z",
-      "fetchedAt": "2026-12-18T06:18:22.522Z"
+      "incidents": [],
+      "updatedAt": "2026-12-10T17:49:04Z",
+      "fetchedAt": "2026-12-18T13:12:22.370Z"
     },
     {
       "id": "status-perplexity",
