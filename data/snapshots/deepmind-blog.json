@@ -1,13 +1,14 @@
 {
   "consecutiveFailures": 0,
   "etag": "\"fA0Zeg\"",
-  "hash": "2dd51bb34486dacc927a6213e02af56f49007dc3c2405cdb8577d95aac81b746",
-  "bytes": 62806,
-  "fetchedAt": "2026-12-18T13:12:23.029Z",
-  "lastChangedAt": "2026-12-16T22:37:53.171Z",
+  "hash": "ac41f26be6cad61c3ec8f8716cf63580ab9f52ccd12b62fc9db3c8c98a851c97",
+  "bytes": 62182,
+  "fetchedAt": "2026-12-18T18:17:36.580Z",
+  "lastChangedAt": "2026-12-18T18:17:36.580Z",
   "lastStatus": 200,
   "finalUrl": "https://deepmind.google/blog/rss.xml",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "100 items"
+  "lastSummary": "100 items",
+  "lastModified": "Wed, 16 Dec 2026 20:03:38 GMT"
 }
