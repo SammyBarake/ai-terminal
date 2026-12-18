@@ -1,7 +1,223 @@
 {
-  "generatedAt": "2026-12-18T18:17:39.581Z",
-  "count": 2074,
+  "generatedAt": "2026-12-18T22:19:03.995Z",
+  "count": 2092,
   "items": [
+    {
+      "id": "5409d5a8672b7360",
+      "title": "0.180.0-alpha.8",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "publishedAt": "2026-12-18T22:18:53.000Z",
+      "summary": "Release 0.180.0-alpha.8",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-18T18:17:38.619Z"
+    },
+    {
+      "id": "e51182879ce6656b",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "summary": "Machine Intelligence",
+      "publisher": "Google Research Blog",
+      "feedId": "google-research-blog",
+      "category": "research",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:51.877Z"
+    },
+    {
+      "id": "b76765001466629c",
+      "title": "b13468",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13468",
+      "publishedAt": "2026-12-18T22:04:39.000Z",
+      "summary": "jinja : fix dictsort to return list of tuples ( #35099 ) dictsort sanity test dictsort returns a list of tuples Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83701362 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 2…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T22:18:52.988Z"
+    },
+    {
+      "id": "15a0183d196655c3",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "publishedAt": "2026-12-18T21:59:31.000Z",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "publisher": "Ars Technica AI",
+      "feedId": "arstechnica-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies; Conde Nast terms exclude LLM/RAG use",
+      "fetchedAt": "2026-12-18T22:18:54.011Z"
+    },
+    {
+      "id": "8623f9f6f78401e5",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "publishedAt": "2026-12-18T21:31:00.000Z",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports. Y…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-18T22:18:54.363Z"
+    },
+    {
+      "id": "1082d1f6164dc6fb",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T22:18:53.930Z"
+    },
+    {
+      "id": "6b4f72d7f62223fb",
+      "title": "v2.1.353",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge,…",
+      "publisher": "Claude Code releases",
+      "feedId": "gh-claude-code",
+      "category": "releases",
+      "licence": "GitHub Atom feed",
+      "fetchedAt": "2026-12-18T22:18:53.493Z"
+    },
+    {
+      "id": "852b761c232ef6cb",
+      "title": "b13487: release : disable Ubuntu ROCm and revert HIP compression (#35140)",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13487",
+      "publishedAt": "2026-12-18T20:21:40.000Z",
+      "summary": "Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (MacBook, M5 Max, 128GB)",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T22:18:52.988Z"
+    },
+    {
+      "id": "9620d4a70d6fde14",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "link": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "publishedAt": "2026-12-18T20:00:47.000Z",
+      "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI F…",
+      "publisher": "Meta Newsroom",
+      "feedId": "meta-newsroom",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:52.073Z"
+    },
+    {
+      "id": "ab33ccc9738319e2",
+      "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "link": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+      "publishedAt": "2026-12-18T19:58:15.000Z",
+      "summary": "Perplexity announced Guardian 1 Decider on Dec. 16, a decision model that screens AI agent sessions and logs for prompt injection, data exfiltration and suspicious actions at 2 cents per million input tokens. A decision model returns a score for each option instead of writing text. Asked whether anyone outside the company tested Guardian before release, a spokesperson told VentureBeat yes, citing…",
+      "publisher": "VentureBeat (feedburner mirror)",
+      "feedId": "venturebeat-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T22:18:54.204Z"
+    },
+    {
+      "id": "d1aea5ddcc83ffc8",
+      "title": "Mathematical proof discovery with Gemini",
+      "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "summary": "Algorithms & Theory",
+      "publisher": "Google Research Blog",
+      "feedId": "google-research-blog",
+      "category": "research",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:51.877Z"
+    },
+    {
+      "id": "9d9ef4b4078f1ee4",
+      "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "link": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "publishedAt": "2026-12-18T19:19:44.000Z",
+      "summary": "Five weeks isn't a long time span for most human endeavors — but in the AI industry, it's long enough to trade up for a newer, faster, more capable model. Read more",
+      "publisher": "VentureBeat (feedburner mirror)",
+      "feedId": "venturebeat-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T22:18:54.204Z"
+    },
+    {
+      "id": "a24def305ce38970",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "publishedAt": "2026-12-18T19:14:55.000Z",
+      "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared f…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T22:18:54.191Z"
+    },
+    {
+      "id": "bc2303eded1b2712",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "publisher": "AWS Machine Learning Blog",
+      "feedId": "aws-ml-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:52.265Z"
+    },
+    {
+      "id": "7d9cdfa10bd6f004",
+      "title": "b13467",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467",
+      "publishedAt": "2026-12-18T19:01:24.000Z",
+      "summary": "tests : split test-backend-ops into one file per op group ( #35075 ) tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp, other.cpp and main.cpp. Each group file holds its test structs and registers its eval and perf cases with add_eval_cases_(…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T18:17:37.687Z"
+    },
+    {
+      "id": "a3a710533101c796",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "publisher": "AWS Machine Learning Blog",
+      "feedId": "aws-ml-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:52.265Z"
+    },
+    {
+      "id": "98ef094e9a747310",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "publishedAt": "2026-12-18T18:34:29.000Z",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T22:18:54.191Z"
+    },
+    {
+      "id": "0d5a55f717316c86",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
+      "publisher": "AWS Machine Learning Blog",
+      "feedId": "aws-ml-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:52.265Z"
+    },
     {
       "id": "091107b0b971d004",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -13,18 +229,6 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies; Conde Nast terms exclude LLM/RAG use",
       "fetchedAt": "2026-12-18T18:17:38.941Z"
-    },
-    {
-      "id": "5409d5a8672b7360",
-      "title": "rust-v0.180.0-alpha.8",
-      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
-      "publishedAt": "2026-12-18T17:57:32.000Z",
-      "summary": "Release 0.180.0-alpha.8",
-      "publisher": "OpenAI Codex releases",
-      "feedId": "gh-codex",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence Apache-2.0",
-      "fetchedAt": "2026-12-18T18:17:38.619Z"
     },
     {
       "id": "182cd9434a7bc8cd",
@@ -159,6 +363,18 @@
       "fetchedAt": "2026-12-18T18:17:39.169Z"
     },
     {
+      "id": "b75bdbad6003e088",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "publisher": "Google Keyword: AI",
+      "feedId": "google-ai-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:51.800Z"
+    },
+    {
       "id": "abcf81671e011eda",
       "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
       "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
@@ -195,18 +411,6 @@
       "fetchedAt": "2026-12-18T18:17:37.671Z"
     },
     {
-      "id": "7d9cdfa10bd6f004",
-      "title": "b13467: tests : split test-backend-ops into one file per op group (#35075)",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467",
-      "publishedAt": "2026-12-18T12:35:20.000Z",
-      "summary": "tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp, other.cpp and main.cpp. Each group file holds its test structs and registers its eval and perf cases with add_eval_cases_() / add_perf_cases_(). The test cases are unchanged; only the order b…",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-18T18:17:37.687Z"
-    },
-    {
       "id": "17ec5abd64e14c2f",
       "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
       "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
@@ -217,6 +421,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-18T13:12:25.714Z"
+    },
+    {
+      "id": "b5e1195242e57697",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "publisher": "OpenAI News",
+      "feedId": "openai-news",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:51.464Z"
     },
     {
       "id": "7eeb0797bf46d55a",
@@ -4311,6 +4527,30 @@
       "fetchedAt": "2026-12-18T18:17:37.377Z"
     },
     {
+      "id": "b1c52083442305bb",
+      "title": "Claude Platform release notes — December 18, 2026",
+      "link": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools .",
+      "publisher": "Claude Platform release notes",
+      "feedId": "claude-platform-release-notes",
+      "category": "releases",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:52.570Z"
+    },
+    {
+      "id": "27aa8ec5be9b0a19",
+      "title": "Claude Platform release notes — December 18, 2026",
+      "link": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version .",
+      "publisher": "Claude Platform release notes",
+      "feedId": "claude-platform-release-notes",
+      "category": "releases",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T22:18:52.570Z"
+    },
+    {
       "id": "701b4f9d1612b70f",
       "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
@@ -4399,7 +4639,7 @@
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "publishedAt": "2026-12-17T22:16:36.000Z",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "publisher": "TechCrunch AI",
       "feedId": "techcrunch-ai",
       "category": "news",
@@ -4483,7 +4723,7 @@
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "publishedAt": "2026-12-17T20:52:29.000Z",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "publisher": "TechCrunch AI",
       "feedId": "techcrunch-ai",
       "category": "news",
@@ -4543,7 +4783,7 @@
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "publishedAt": "2026-12-17T19:55:41.000Z",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "publisher": "TechCrunch AI",
       "feedId": "techcrunch-ai",
       "category": "news",
@@ -4576,10 +4816,10 @@
     },
     {
       "id": "1bef4e50d383c6b3",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "publishedAt": "2026-12-17T19:30:32.000Z",
-      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical [&#8230;]",
       "publisher": "TechCrunch AI",
       "feedId": "techcrunch-ai",
       "category": "news",
@@ -4732,7 +4972,7 @@
     },
     {
       "id": "ddf032b338baaa07",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "publishedAt": "2026-12-17T18:29:37.000Z",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
@@ -24865,30 +25105,6 @@
       "category": "releases",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:54.192Z"
-    },
-    {
-      "id": "0bb993bdef2b99fc",
-      "title": "[Grok Build: Review Agents (Bugbot)] 3 \"Slow clones from GH due to Github degradation\"",
-      "link": "https://status.x.ai/review-agents-bugbot/ps_b88ca87004b1d3b9",
-      "publishedAt": "2026-11-03T21:40:43.000Z",
-      "summary": "Status: RESOLVED Severity: info Resolved: Tue, 03 Nov 2026 22:53:01 GMT Updates: Tue, 03 Nov 2026 22:53:01 GMT Resolved GitHub has mitigated the Git operations incident, and Cloud Agent startup and Bugbot run times have returned to normal. Tue, 03 Nov 2026 21:40:43 GMT Investigating We're seeing slower Cloud Agent startups and Bugbot runs caused by an ongoing GitHub incident affecting Git operati…",
-      "publisher": "xAI status",
-      "feedId": "status-xai",
-      "category": "status",
-      "licence": "Operational feed; display with link",
-      "fetchedAt": "2026-12-16T22:37:52.773Z"
-    },
-    {
-      "id": "e580376360630ca4",
-      "title": "Elon Is Doing It Again: SpaceX Will Be The World’s Biggest AI Cloud",
-      "link": "https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will",
-      "publishedAt": "2026-11-03T20:44:53.000Z",
-      "summary": "Making 13GW in 1.5 Years A Reality, Repurposing Rocket Ship Campuses, A Datacenter at TeraFab?",
-      "publisher": "SemiAnalysis newsletter",
-      "feedId": "semianalysis",
-      "category": "news",
-      "licence": "Newsletter; headline + link",
-      "fetchedAt": "2026-12-16T22:37:58.398Z"
     }
   ]
 }
