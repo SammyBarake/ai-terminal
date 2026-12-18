@@ -1,12 +1,12 @@
 {
   "consecutiveFailures": 0,
-  "hash": "d7c8cefb1eb824bfe7ac72fcd4c8646832f2c51becc96bf8a5f7fe1d6c6feb48",
-  "bytes": 15849,
-  "fetchedAt": "2026-12-18T00:55:01.939Z",
-  "lastChangedAt": "2026-12-17T21:26:31.512Z",
+  "hash": "07d15f98abf4c6151625b93adbe59bec2d2228538f4f7af4a8aad319a1306825",
+  "bytes": 16862,
+  "fetchedAt": "2026-12-18T06:18:23.073Z",
+  "lastChangedAt": "2026-12-18T06:18:23.073Z",
   "lastStatus": 200,
   "finalUrl": "https://claude.com/resources/articles/rss.xml",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "45 items"
+  "lastSummary": "48 items"
 }

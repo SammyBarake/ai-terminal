@@ -1,7 +1,151 @@
 {
-  "generatedAt": "2026-12-18T00:55:20.983Z",
-  "count": 1661,
+  "generatedAt": "2026-12-18T06:18:26.771Z",
+  "count": 1676,
   "items": [
+    {
+      "id": "86997d7a0f917ccd",
+      "title": "v0.40.24",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "publishedAt": "2026-12-18T06:08:01.000Z",
+      "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ol…",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T06:18:24.499Z"
+    },
+    {
+      "id": "ff308b73d12d0ea7",
+      "title": "b13451: opencl : add CONV_3D support (#32210)",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13451",
+      "publishedAt": "2026-12-18T06:00:03.000Z",
+      "summary": "ggml-opencl : add generic CONV_3D Assisted-by: OpenCode ggml-opencl : use 64-bit CONV_3D indices Assisted-by: OpenCode ggml-opencl : clarify CONV_3D index casts Make conversions explicit for static analysis. No functional change. Assisted-by: OpenCode opencl: respect CONV_3D tensor strides and signed padding Assisted-by: Codex opencl: format Assisted-by: Codex Co-authored-by: Li He lih@qti.qualco…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T06:18:24.150Z"
+    },
+    {
+      "id": "f074499daa099964",
+      "title": "b13450",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13450",
+      "publishedAt": "2026-12-18T05:16:32.000Z",
+      "summary": "CUDA: split gate and up weight reads for small-k MMVQ ( #33019 )",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T06:18:24.150Z"
+    },
+    {
+      "id": "09e587d1439a70a1",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "summary": null,
+      "publisher": "Hugging Face Blog",
+      "feedId": "huggingface-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T06:18:23.383Z"
+    },
+    {
+      "id": "8b291c4438a7e410",
+      "title": "0.180.0-alpha.5",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "publishedAt": "2026-12-18T04:24:19.000Z",
+      "summary": "Release 0.180.0-alpha.5",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-18T06:18:24.932Z"
+    },
+    {
+      "id": "4a982f49d7ff3fbd",
+      "title": "0.180.0-alpha.4",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "publishedAt": "2026-12-18T04:12:45.000Z",
+      "summary": "Release 0.180.0-alpha.4",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-18T06:18:24.932Z"
+    },
+    {
+      "id": "413a1a368e06ba83",
+      "title": "[Grok API: Chat (Global, api.x.ai)] Grok API Key issue",
+      "link": "https://status.x.ai/api-global/ps_5f8da7c943965e3e",
+      "publishedAt": "2026-12-18T04:00:40.000Z",
+      "summary": "Status: RESOLVED Severity: disruption Resolved: Fri, 18 Dec 2026 04:03:48 GMT Updates: Fri, 18 Dec 2026 04:03:48 GMT Resolved This incident has been resolved. Fri, 18 Dec 2026 04:00:40 GMT Investigating We are investigating an issue affecting Grok API keys that is causing delays in creating new API keys and causing some API requests to be blocked. We will share an update as soon as we have more i…",
+      "publisher": "xAI status",
+      "feedId": "status-xai",
+      "category": "status",
+      "licence": "Operational feed; display with link",
+      "fetchedAt": "2026-12-18T06:18:22.835Z"
+    },
+    {
+      "id": "efb108ac4a57a702",
+      "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
+      "link": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+      "publishedAt": "2026-12-18T03:50:50.000Z",
+      "summary": "Enterprise AI teams evaluating open-weight models in late 2026 face a steep infrastructure tax: the smartest downloadable models now exceed a trillion parameters, forcing organizations that want to self-host sensitive workloads to buy or rent multi-node GPU clusters. Today, Paris-based Mistral AI targets that bottleneck directly with the preview release of Mistral 5 Nano and Mistral 5 Flash—offic…",
+      "publisher": "VentureBeat (feedburner mirror)",
+      "feedId": "venturebeat-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T06:18:25.591Z"
+    },
+    {
+      "id": "a28731097dfc43cb",
+      "title": "b13449: sycl: Delay recording graph until it is likely to pay off (#34145)",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13449",
+      "publishedAt": "2026-12-18T02:12:44.000Z",
+      "summary": "Signed-off-by: Todd Malsbary todd.malsbary@intel.com",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T06:18:24.150Z"
+    },
+    {
+      "id": "6226ffd7642d0684",
+      "title": "v0.40.24-rc2",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "publishedAt": "2026-12-18T01:35:11.000Z",
+      "summary": "llama.cpp: version bump b13448 ( #20648 )",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-18T06:18:24.499Z"
+    },
+    {
+      "id": "dc477bbbaa983b04",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T06:18:25.354Z"
+    },
+    {
+      "id": "9b7096582d77a80e",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-18T06:18:25.354Z"
+    },
     {
       "id": "ecc2b04e5ec50e1a",
       "title": "v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
@@ -61,18 +205,6 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-18T00:55:03.409Z"
-    },
-    {
-      "id": "a8f34c654656f629",
-      "title": "v0.40.24",
-      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-      "publishedAt": "2026-12-17T23:35:45.000Z",
-      "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ol…",
-      "publisher": "Ollama releases",
-      "feedId": "gh-ollama",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-17T21:26:32.728Z"
     },
     {
       "id": "868f0ef9ee365a70",
@@ -279,6 +411,18 @@
       "fetchedAt": "2026-12-17T21:26:34.065Z"
     },
     {
+      "id": "a8f34c654656f629",
+      "title": "v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+      "publishedAt": "2026-12-17T20:00:19.000Z",
+      "summary": "Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim. Keep literal markup in typed text and avoid advertising generic tools or thinking inherited from Qwen3.5.",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-17T21:26:32.728Z"
+    },
+    {
       "id": "ecb9f8ea5203daac",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -483,6 +627,18 @@
       "fetchedAt": "2026-12-17T21:26:33.718Z"
     },
     {
+      "id": "3ef2684b3612922b",
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "link": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "publishedAt": "2026-12-17T18:07:37.000Z",
+      "summary": null,
+      "publisher": "Claude Blog",
+      "feedId": "claude-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T06:18:23.073Z"
+    },
+    {
       "id": "9b1bafde0d25ac0a",
       "title": "Meta’s Muse wants to be the voice of your app",
       "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
@@ -517,6 +673,30 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-17T21:26:31.937Z"
+    },
+    {
+      "id": "523bb50fab0f4085",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "link": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "publishedAt": "2026-12-17T17:57:25.000Z",
+      "summary": null,
+      "publisher": "Claude Blog",
+      "feedId": "claude-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T06:18:23.073Z"
+    },
+    {
+      "id": "874be989f8535b35",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "link": "https://claude.com/resources/articles/talk-instead-of-type",
+      "publishedAt": "2026-12-17T17:56:52.000Z",
+      "summary": null,
+      "publisher": "Claude Blog",
+      "feedId": "claude-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-18T06:18:23.073Z"
     },
     {
       "id": "4b19ac21fb753177",
