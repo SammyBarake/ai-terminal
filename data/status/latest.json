@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-19T13:53:49.464Z",
+  "generatedAt": "2026-12-19T18:09:04.650Z",
   "pages": [
     {
       "id": "status-claude",
       "name": "Claude",
       "url": "https://status.claude.com",
-      "indicator": "none",
-      "description": "All Systems Operational",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
       "components": [
         {
           "name": "claude.ai",
-          "status": "operational"
+          "status": "degraded_performance"
         },
         {
           "name": "Claude Platform on AWS",
@@ -45,9 +45,18 @@
           "status": "operational"
         }
       ],
-      "incidents": [],
-      "updatedAt": "2026-12-19T13:34:42.981Z",
-      "fetchedAt": "2026-12-19T13:53:27.545Z"
+      "incidents": [
+        {
+          "name": "Some users unable to sign in with Apple on the Claude iOS app",
+          "status": "investigating",
+          "impact": "minor",
+          "createdAt": "2026-12-19T17:55:43.013Z",
+          "updatedAt": "2026-12-19T17:55:43.142Z",
+          "url": "https://stspg.io/l42xrw8rf59h"
+        }
+      ],
+      "updatedAt": "2026-12-19T17:55:43.146Z",
+      "fetchedAt": "2026-12-19T18:08:44.898Z"
     },
     {
       "id": "status-cohere",
