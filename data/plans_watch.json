@@ -1,6 +1,6 @@
 {
   "source": "plans-watchlist",
-  "fetchedAt": "2026-12-18T09:42:00.347Z",
+  "fetchedAt": "2026-12-19T09:18:58.439Z",
   "entries": [
     {
       "id": "claude-pricing",
@@ -9,7 +9,7 @@
       "mode": "jsonld-faq",
       "hash": "44769ddea561692f27958a5c184b86bc71d3b864a6cec7e66164ffc00bf38965",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-18T09:42:00.347Z",
+      "lastCheckedAt": "2026-12-19T09:18:58.439Z",
       "lastChangedAt": "2026-12-16T22:37:50.406Z",
       "status": "ok",
       "finalUrl": "https://claude.com/pricing"
@@ -19,10 +19,10 @@
       "vendor": "OpenAI",
       "url": "https://chatgpt.com/pricing",
       "mode": "text-hash",
-      "hash": "0e9e27d502a9d7753da720da7971506de16abb1f75d941a734de155f9255c17d",
+      "hash": "c2b7bef204376ac498470fef321a4910716d2b73dffd777d7aa897535fb953ab",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-18T09:42:00.347Z",
-      "lastChangedAt": "2026-12-16T22:37:50.406Z",
+      "lastCheckedAt": "2026-12-19T09:18:58.439Z",
+      "lastChangedAt": "2026-12-19T09:18:58.439Z",
       "status": "ok",
       "finalUrl": "https://chatgpt.com/pricing/"
     },
@@ -33,7 +33,7 @@
       "mode": "jsonld-faq",
       "hash": "24f1296b540eef96285657bb33b5a2f846c4353dda10a8aa060fc45adb4c23c0",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-18T09:42:00.347Z",
+      "lastCheckedAt": "2026-12-19T09:18:58.439Z",
       "lastChangedAt": "2026-12-16T22:37:50.406Z",
       "status": "ok",
       "finalUrl": "https://gemini.google/subscriptions/"
@@ -45,7 +45,7 @@
       "mode": "jsonld-faq",
       "hash": "9c49a18dd7f235dff2add50b9fbe25922a20a74a1038e2eb784970df08253aa9",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-18T09:42:00.347Z",
+      "lastCheckedAt": "2026-12-19T09:18:58.439Z",
       "lastChangedAt": "2026-12-16T22:37:50.406Z",
       "status": "ok",
       "finalUrl": "https://github.com/features/copilot/plans"
@@ -57,7 +57,7 @@
       "mode": "text-hash",
       "hash": "72f5cb561d605012e4c74e4c1d9b84ab1dead002b4a049cafb26ddb9ef02f8a5",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-18T09:42:00.347Z",
+      "lastCheckedAt": "2026-12-19T09:18:58.439Z",
       "lastChangedAt": "2026-12-18T09:42:00.347Z",
       "status": "ok",
       "finalUrl": "https://mistral.ai/pricing/"

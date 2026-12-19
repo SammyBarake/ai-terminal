@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-18T09:41:59.165Z",
+  "fetchedAt": "2026-12-19T09:18:57.774Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -10945,7 +10945,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/"
     },
     {
@@ -10971,7 +10971,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-06-16",
-      "successor": "azure/gpt-image-2",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/"
     },
     {
@@ -10997,7 +10997,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-06-16",
-      "successor": "azure/gpt-image-2",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/"
     },
     {
@@ -11135,7 +11135,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11161,7 +11161,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11187,7 +11187,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11213,7 +11213,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11239,7 +11239,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11265,7 +11265,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11291,7 +11291,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11317,7 +11317,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -11343,7 +11343,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-04-07",
-      "successor": "gpt-image-2.6-sunburst",
+      "successor": "gpt-image-2.6-flare",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
@@ -48859,7 +48859,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2026-12-18",
-      "successor": null,
+      "successor": "github_copilot/kimi-k3.1-pro",
       "sourceUrl": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml"
     },
     {
@@ -122032,7 +122032,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2027-09-10",
-      "successor": null,
+      "successor": "azure/gpt-live-1.1",
       "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
     },
     {
@@ -136650,7 +136650,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
     },
     {
       "id": "databricks/databricks-gemini-2-5-flash-lite",
@@ -173085,6 +173085,90 @@
       "sourceUrl": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
     },
     {
+      "id": "google/gemini-helium",
+      "creator": "google",
+      "slug": "gemini-helium",
+      "name": "gemini-helium",
+      "kind": "chat",
+      "hostedBy": [
+        "gemini"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium"
+    },
+    {
+      "id": "google/gemini-4-helium",
+      "creator": "google",
+      "slug": "gemini-4-helium",
+      "name": "gemini-4-helium",
+      "kind": "chat",
+      "hostedBy": [
+        "unknown"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "id": "google/gemini-4-helium-eap",
+      "creator": "google",
+      "slug": "gemini-4-helium-eap",
+      "name": "gemini-4-helium-eap",
+      "kind": "chat",
+      "hostedBy": [
+        "gemini"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium"
+    },
+    {
       "id": "thinkingmachines/inkling-2-small",
       "creator": "thinkingmachines",
       "slug": "inkling-2-small",
@@ -199771,7 +199855,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
     },
     {
       "id": "magi-2/text-to-video",
@@ -201596,7 +201680,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -201843,7 +201927,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
     },
     {
       "id": "meta/muse-realtime-voice-1.0",
@@ -202060,6 +202144,406 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://fal.ai/models/pixelcut/expand"
+    },
+    {
+      "id": "openai/gpt-live-1.1",
+      "creator": "openai",
+      "slug": "gpt-live-1.1",
+      "name": "gpt-live-1.1",
+      "kind": "other",
+      "hostedBy": [
+        "azure"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": "2027-02-19",
+      "successor": null,
+      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+    },
+    {
+      "id": "deepseek/deepseek-v4p1-flash-1214-flex-spot",
+      "creator": "deepseek",
+      "slug": "deepseek-v4p1-flash-1214-flex-spot",
+      "name": "deepseek-v4p1-flash-1214-flex-spot",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "google/gemini-helium",
+      "creator": "google",
+      "slug": "gemini-helium",
+      "name": "gemini-helium",
+      "kind": "chat",
+      "hostedBy": [
+        "vertex_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+    },
+    {
+      "id": "openai/gpt-live-1.2",
+      "creator": "openai",
+      "slug": "gpt-live-1.2",
+      "name": "gpt-live-1.2",
+      "kind": "other",
+      "hostedBy": [
+        "openai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "id": "google/gemini-helium",
+      "creator": "google",
+      "slug": "gemini-helium",
+      "name": "gemini-helium",
+      "kind": "chat",
+      "hostedBy": [
+        "github_copilot"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 200000,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+    },
+    {
+      "id": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+      "creator": "databricks",
+      "slug": "databricks-deepseek-v4-1-flash-1214-fast",
+      "name": "databricks-deepseek-v4-1-flash-1214-fast",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 384000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "seedance-2.6/text-to-video",
+      "creator": "seedance-2.6",
+      "slug": "text-to-video",
+      "name": "text-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video"
+    },
+    {
+      "id": "seedance-2.6/image-to-video",
+      "creator": "seedance-2.6",
+      "slug": "image-to-video",
+      "name": "image-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/bytedance/seedance-2.6/image-to-video"
+    },
+    {
+      "id": "runwayml/seedance2_6",
+      "creator": "runwayml",
+      "slug": "seedance2_6",
+      "name": "seedance2_6",
+      "kind": "video",
+      "hostedBy": [
+        "runwayml"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+    },
+    {
+      "id": "runwayml/krea_image_3",
+      "creator": "runwayml",
+      "slug": "krea_image_3",
+      "name": "krea_image_3",
+      "kind": "image",
+      "hostedBy": [
+        "runwayml"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+    },
+    {
+      "id": "runwayml/fish_s2_1_pro",
+      "creator": "runwayml",
+      "slug": "fish_s2_1_pro",
+      "name": "fish_s2_1_pro",
+      "kind": "audio",
+      "hostedBy": [
+        "runwayml"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+    },
+    {
+      "id": "runwayml/fish_drama_3",
+      "creator": "runwayml",
+      "slug": "fish_drama_3",
+      "name": "fish_drama_3",
+      "kind": "audio",
+      "hostedBy": [
+        "runwayml"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+    },
+    {
+      "id": "runwayml/muse_image_2",
+      "creator": "runwayml",
+      "slug": "muse_image_2",
+      "name": "muse_image_2",
+      "kind": "image",
+      "hostedBy": [
+        "runwayml"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.dev.runwayml.com/openapi.json"
+    },
+    {
+      "id": "alibaba/qwen4-35b-a3b",
+      "creator": "alibaba",
+      "slug": "qwen4-35b-a3b",
+      "name": "qwen4-35b-a3b",
+      "kind": "chat",
+      "hostedBy": [
+        "wandb"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "wandb"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1049000,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
     }
   ],
   "prices": [
@@ -253275,10 +253759,10 @@
       "source": "litellm",
       "provider": "databricks",
       "upstreamId": "databricks/system.ai.gpt-6-3-astra",
-      "inputPerM": 8,
-      "outputPerM": 40,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 8,
+      "inputPerM": 8.00002,
+      "outputPerM": 40.00003,
+      "cacheReadPerM": 0.39998,
+      "cacheWritePerM": 9.99999,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -258306,6 +258790,32 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-4-hydrogen",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-helium",
+      "source": "litellm",
+      "provider": "gemini",
+      "upstreamId": "gemini/gemini-helium",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-4-helium-eap",
+      "source": "litellm",
+      "provider": "gemini",
+      "upstreamId": "gemini/gemini-4-helium-eap",
       "inputPerM": 1.5,
       "outputPerM": 7.5,
       "cacheReadPerM": 0.075,
@@ -270565,10 +271075,10 @@
       "source": "litellm",
       "provider": "databricks",
       "upstreamId": "databricks/databricks-deepseek-v4-1-flash-1214",
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.006,
-      "cacheWritePerM": 0.3,
+      "inputPerM": 0.24997,
+      "outputPerM": 1.00002,
+      "cacheReadPerM": 0.00497,
+      "cacheWritePerM": 0.24997,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -270763,6 +271273,84 @@
       "inputPerM": 0.48,
       "outputPerM": 1.92,
       "cacheReadPerM": 0.0096,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4p1-flash-1214-flex-spot",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
+      "inputPerM": 0.0375,
+      "outputPerM": 0.15,
+      "cacheReadPerM": 0.00075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-helium",
+      "source": "litellm",
+      "provider": "vertex_ai",
+      "upstreamId": "vertex_ai/gemini-helium",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-helium",
+      "source": "litellm",
+      "provider": "github_copilot",
+      "upstreamId": "github_copilot/gemini-helium",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+      "inputPerM": 0.50001,
+      "outputPerM": 1.99997,
+      "cacheReadPerM": 0.01001,
+      "cacheWritePerM": 0.50001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "alibaba/qwen4-35b-a3b",
+      "source": "litellm",
+      "provider": "wandb",
+      "upstreamId": "wandb/Qwen/Qwen4-35B-A3B",
+      "inputPerM": 0.06,
+      "outputPerM": 0.36,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "wandb",
+      "upstreamId": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.003,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

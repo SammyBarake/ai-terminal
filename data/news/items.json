@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T07:31:52.937Z",
-  "count": 2113,
+  "generatedAt": "2026-12-19T09:19:09.958Z",
+  "count": 2133,
   "items": [
     {
       "id": "44216f1e6e77431a",
@@ -13,6 +13,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence Apache-2.0",
       "fetchedAt": "2026-12-19T07:31:44.531Z"
+    },
+    {
+      "id": "091812588e4d0c04",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "publisher": "Latent Space",
+      "feedId": "latent-space",
+      "category": "news",
+      "licence": "Substack newsletter; headline + link",
+      "fetchedAt": "2026-12-19T09:18:59.077Z"
     },
     {
       "id": "2707497a5b7ec754",
@@ -447,6 +459,18 @@
       "fetchedAt": "2026-12-18T18:17:38.941Z"
     },
     {
+      "id": "5466004c8c125208",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "link": "https://latent.space/p/databricks-unity-ontology/",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "publisher": "Latent Space",
+      "feedId": "latent-space",
+      "category": "news",
+      "licence": "Substack newsletter; headline + link",
+      "fetchedAt": "2026-12-19T09:18:59.077Z"
+    },
+    {
       "id": "182cd9434a7bc8cd",
       "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
       "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
@@ -625,6 +649,18 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-19T07:31:42.751Z"
+    },
+    {
+      "id": "b0427426f559b97c",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "link": "https://latent.space/p/atlassian/",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "publisher": "Latent Space",
+      "feedId": "latent-space",
+      "category": "news",
+      "licence": "Substack newsletter; headline + link",
+      "fetchedAt": "2026-12-19T09:18:59.077Z"
     },
     {
       "id": "d8d26b0d2fc9dd33",
@@ -5787,6 +5823,18 @@
       "fetchedAt": "2026-12-17T17:19:44.004Z"
     },
     {
+      "id": "5b458f6ab09bc0b3",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "link": "https://huggingface.co/papers/2612.29449",
+      "publishedAt": "2026-12-17T13:59:59.000Z",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fra…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
       "id": "b504d23569d35005",
       "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
       "link": "https://huggingface.co/papers/2612.29446",
@@ -5799,6 +5847,18 @@
       "fetchedAt": "2026-12-18T09:42:00.870Z"
     },
     {
+      "id": "e53f540138379e2c",
+      "title": "Joint Discrete Diffusion",
+      "link": "https://huggingface.co/papers/2612.29437",
+      "publishedAt": "2026-12-17T13:59:35.000Z",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to mode…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
       "id": "b29b34c3863f1cc4",
       "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
       "link": "https://huggingface.co/papers/2612.29408",
@@ -5809,6 +5869,18 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2026-12-18T09:42:00.870Z"
+    },
+    {
+      "id": "a7fc2327b5108bbe",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "link": "https://huggingface.co/papers/2612.29393",
+      "publishedAt": "2026-12-17T13:51:00.000Z",
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileg…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
     },
     {
       "id": "93c543ada74f991e",
@@ -6087,6 +6159,18 @@
       "fetchedAt": "2026-12-17T11:29:01.920Z"
     },
     {
+      "id": "b8b24d923ec57c95",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "link": "https://huggingface.co/papers/2612.28870",
+      "publishedAt": "2026-12-17T10:03:22.000Z",
+      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
       "id": "bb09ae51f86116bd",
       "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
       "link": "https://huggingface.co/papers/2612.28819",
@@ -6097,6 +6181,30 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2026-12-18T09:42:00.870Z"
+    },
+    {
+      "id": "7da3e4aecb6b013d",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "link": "https://huggingface.co/papers/2612.28817",
+      "publishedAt": "2026-12-17T09:40:56.000Z",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 v…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
+      "id": "cdf1d46d09180e6d",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "link": "https://huggingface.co/papers/2612.28814",
+      "publishedAt": "2026-12-17T09:40:18.000Z",
+      "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present FaithProfile-Bench, an evidence-grounded benchmark for eva…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
     },
     {
       "id": "562629b3bbcce339",
@@ -6181,6 +6289,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-17T11:29:00.485Z"
+    },
+    {
+      "id": "b94d87dbabdfdb68",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "link": "https://huggingface.co/papers/2612.28528",
+      "publishedAt": "2026-12-17T07:24:06.000Z",
+      "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models le…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
     },
     {
       "id": "d406cb77ab7e3c30",
@@ -9819,6 +9939,18 @@
       "fetchedAt": "2026-12-17T04:53:42.241Z"
     },
     {
+      "id": "0ccdcc08ff74e00c",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "link": "https://huggingface.co/papers/2612.28290",
+      "publishedAt": "2026-12-17T04:52:55.000Z",
+      "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improv…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
       "id": "a143fdf74f7c2e5b",
       "title": "b13408",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13408",
@@ -9937,6 +10069,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-17T04:53:40.964Z"
+    },
+    {
+      "id": "77faabb20818dc4b",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "link": "https://huggingface.co/papers/2612.28106",
+      "publishedAt": "2026-12-17T02:40:36.000Z",
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, an…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
     },
     {
       "id": "57ac2e81758d3969",
@@ -10323,6 +10467,18 @@
       "fetchedAt": "2026-12-16T22:37:56.934Z"
     },
     {
+      "id": "9a2b6f53e6730ad7",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "link": "https://huggingface.co/papers/2612.27739",
+      "publishedAt": "2026-12-16T20:36:40.000Z",
+      "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract fi…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
       "id": "c6d08bb87e9eccfe",
       "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
@@ -10513,6 +10669,30 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2026-12-18T09:42:00.870Z"
+    },
+    {
+      "id": "ff22cd1952669e39",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "link": "https://huggingface.co/papers/2612.29367",
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
+      "id": "6787f54027f33932",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "link": "https://huggingface.co/papers/2612.29445",
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense sti…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
     },
     {
       "id": "3c58f132ba38bd7e",
@@ -10777,6 +10957,18 @@
       "category": "news",
       "licence": "HN API MIT; hnrss MIT",
       "fetchedAt": "2026-12-16T22:37:56.719Z"
+    },
+    {
+      "id": "5d23c9e330d38bed",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "link": "https://huggingface.co/papers/2612.27545",
+      "publishedAt": "2026-12-16T16:20:47.000Z",
+      "summary": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
     },
     {
       "id": "32776e823af8fccc",
@@ -16203,6 +16395,18 @@
       "fetchedAt": "2026-12-16T22:37:56.719Z"
     },
     {
+      "id": "3963ba9ea1f0bc4b",
+      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+      "link": "https://huggingface.co/papers/2612.23820",
+      "publishedAt": "2026-12-15T01:08:04.000Z",
+      "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrai…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
       "id": "b9bd50058baa7529",
       "title": "2.1.347",
       "link": "https://code.claude.com/docs/en/changelog#2-1-347",
@@ -16767,6 +16971,30 @@
       "fetchedAt": "2026-12-18T09:42:00.870Z"
     },
     {
+      "id": "e091b96ce36cf884",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "link": "https://huggingface.co/papers/2612.23707",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout traini…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
+      "id": "e27f306a040885e8",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "link": "https://huggingface.co/papers/2612.25628",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether th…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
+    },
+    {
       "id": "225818bae0970d5c",
       "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
       "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
@@ -16993,6 +17221,18 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:53.132Z"
+    },
+    {
+      "id": "88975a1c360d15c3",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "link": "https://huggingface.co/papers/2612.22924",
+      "publishedAt": "2026-12-14T13:55:40.000Z",
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so t…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-19T09:18:58.890Z"
     },
     {
       "id": "37eb514d528fb166",

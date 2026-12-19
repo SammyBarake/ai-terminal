@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-18T09:41:59.165Z",
+  "fetchedAt": "2026-12-19T09:18:57.774Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -725,7 +725,9 @@
       "maxOutput": 131072,
       "inputModalities": [
         "text",
-        "image"
+        "audio",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -748,7 +750,7 @@
       ],
       "releaseDate": "2026-12-03",
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
+      "contextWindow": 1048576,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -2935,6 +2937,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/seedance-2.5-flash"
+    },
+    {
+      "id": "bytedance/seedance-2.6",
+      "creator": "bytedance",
+      "slug": "seedance-2.6",
+      "name": "Seedance 2.6",
+      "kind": "video",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-18",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "video"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/seedance-2.6"
     },
     {
       "id": "bytedance/seedance-v1.0-pro",
@@ -5473,6 +5502,35 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/gemini-embedding-2"
     },
     {
+      "id": "google/gemini-helium",
+      "creator": "google",
+      "slug": "gemini-helium",
+      "name": "Gemini Helium",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-18",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/gemini-helium"
+    },
+    {
       "id": "google/gemini-live-1",
       "creator": "google",
       "slug": "gemini-live-1",
@@ -6413,6 +6471,32 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/kling-4.0-flash"
     },
     {
+      "id": "klingai/kling-4.5-preview",
+      "creator": "klingai",
+      "slug": "kling-4.5-preview",
+      "name": "Kling 4.5 Preview",
+      "kind": "video",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-18",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "video"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/kling-4.5-preview"
+    },
+    {
       "id": "klingai/kling-image-4.0",
       "creator": "klingai",
       "slug": "kling-image-4.0",
@@ -6646,6 +6730,32 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/kling-v3.0-t2v"
+    },
+    {
+      "id": "langchain/raven-1",
+      "creator": "langchain",
+      "slug": "raven-1",
+      "name": "raven-1",
+      "kind": "other",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-16",
+      "knowledgeCutoff": null,
+      "contextWindow": 5000000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/raven-1"
     },
     {
       "id": "liquid/d1.2",
@@ -7868,7 +7978,8 @@
       "maxOutput": 262144,
       "inputModalities": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -15175,7 +15286,7 @@
       "inputPerM": 0.06,
       "outputPerM": 0.36,
       "cacheReadPerM": 0.003,
-      "cacheWritePerM": 0.075,
+      "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
@@ -16871,6 +16982,19 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "google/gemini-helium",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "google/gemini-helium",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "google/gemini-live-1",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -17241,6 +17365,19 @@
       "upstreamId": "juice/juice-1",
       "inputPerM": 4,
       "outputPerM": 22,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "langchain/raven-1",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "langchain/raven-1",
+      "inputPerM": 0,
+      "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -19683,10 +19820,10 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "quiverai/arrow-2.5",
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.4,
+      "cacheWritePerM": 5,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"

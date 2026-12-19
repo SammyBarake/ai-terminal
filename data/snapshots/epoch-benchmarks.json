@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "\"cb00723517ca6820922c44c02a745940\"",
-  "hash": "c1c72a7f19894c31bbc1e9d77037c52a75e7a3cd17903c918144414bdf8a1c64",
-  "bytes": 2432693,
-  "fetchedAt": "2026-12-18T09:41:59.594Z",
-  "lastChangedAt": "2026-12-18T09:41:59.594Z",
+  "etag": "\"7e0857f52625a6d9b7e8fe66ff284ad0\"",
+  "hash": "5f7efe13af6d585870a58d8ba11fa1e11ae4af82403a3b2a50457497d2297fb9",
+  "bytes": 2442642,
+  "fetchedAt": "2026-12-19T09:18:58.153Z",
+  "lastChangedAt": "2026-12-19T09:18:58.153Z",
   "lastStatus": 200,
   "finalUrl": "https://epoch.ai/data/benchmark_data.zip",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "3735 rows from 92 CSVs"
+  "lastSummary": "3763 rows from 93 CSVs"
 }
