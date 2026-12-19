@@ -1,7 +1,91 @@
 {
-  "generatedAt": "2026-12-19T01:31:35.401Z",
-  "count": 2100,
+  "generatedAt": "2026-12-19T07:31:52.937Z",
+  "count": 2113,
   "items": [
+    {
+      "id": "44216f1e6e77431a",
+      "title": "rust-v0.180.0-alpha.10",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+      "publishedAt": "2026-12-19T06:57:06.000Z",
+      "summary": "Release 0.180.0-alpha.10",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-19T07:31:44.531Z"
+    },
+    {
+      "id": "2707497a5b7ec754",
+      "title": "b13499",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499",
+      "publishedAt": "2026-12-19T02:58:51.000Z",
+      "summary": "models : apply the attention output gate to the strided view, drop th…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T07:31:43.845Z"
+    },
+    {
+      "id": "a0dec69dbe6c1395",
+      "title": "b13494",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "publishedAt": "2026-12-19T02:33:53.000Z",
+      "summary": "webgpu : enable tuning wg_size for MMVQ path ( #33423 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83779821 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (V…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T07:31:43.845Z"
+    },
+    {
+      "id": "3692f6ce7f96af7a",
+      "title": "What Was AlphaFold?",
+      "link": "https://blog.cappnc.org/blog/alphafold-part-two/",
+      "publishedAt": "2026-12-19T02:15:37.000Z",
+      "summary": "Comments",
+      "publisher": "Lobsters: ai tag",
+      "feedId": "lobsters-ai",
+      "category": "news",
+      "licence": "Community site; headline + link",
+      "fetchedAt": "2026-12-19T07:31:44.669Z"
+    },
+    {
+      "id": "486b83897789f953",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-19T02:07:26.000Z",
+      "summary": "Comments",
+      "publisher": "Lobsters: ai tag",
+      "feedId": "lobsters-ai",
+      "category": "news",
+      "licence": "Community site; headline + link",
+      "fetchedAt": "2026-12-19T07:31:44.669Z"
+    },
+    {
+      "id": "ecb1792dc99e80e6",
+      "title": "b13492",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492",
+      "publishedAt": "2026-12-19T01:53:47.000Z",
+      "summary": "sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 ( #34671 ) Co-authored-by: Neo na@example.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83771194 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T07:31:43.845Z"
+    },
+    {
+      "id": "ea7358c4a2907059",
+      "title": "b13491",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+      "publishedAt": "2026-12-19T01:39:00.000Z",
+      "summary": "add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast method in -sm tensor case ( #33609 ) Co-authored-by: Neo na@example.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83768044 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T01:30:44.710Z"
+    },
     {
       "id": "08faf82805b14c4c",
       "title": "b13489",
@@ -51,6 +135,18 @@
       "fetchedAt": "2026-12-19T01:30:45.602Z"
     },
     {
+      "id": "ddf75deebdb22cab",
+      "title": "b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13496",
+      "publishedAt": "2026-12-18T22:46:02.000Z",
+      "summary": "mtmd : write the video buffer to ffmpeg in chunks A single fwrite of 4 GiB or more fails on Windows without writing anything, so ffprobe got an empty stream and videos over 4 GiB sent as a buffer could not be loaded. Write the buffer in 16 MiB chunks and stop on a short write, which also covers the reader exiting early. Fixes #34006 Assisted-by: Claude Opus 5.5 mtmd : write the video in chunks on…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T07:31:43.845Z"
+    },
+    {
       "id": "a6a49fd370204e02",
       "title": "rust-v0.180.0-alpha.9",
       "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
@@ -61,6 +157,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence Apache-2.0",
       "fetchedAt": "2026-12-19T01:30:45.435Z"
+    },
+    {
+      "id": "4af36313da80378b",
+      "title": "b13495",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495",
+      "publishedAt": "2026-12-18T22:27:55.000Z",
+      "summary": "vocab : replace std::regex with a dedicated pre-tokenizer regex engin…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T07:31:43.845Z"
     },
     {
       "id": "5409d5a8672b7360",
@@ -75,6 +183,18 @@
       "fetchedAt": "2026-12-18T18:17:38.619Z"
     },
     {
+      "id": "ff1a8bd8a3480b3f",
+      "title": "b13493: sycl : support add() ut for f16_fp32 to fix the ut crash (#34567)",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13493",
+      "publishedAt": "2026-12-18T22:20:40.000Z",
+      "summary": "Co-authored-by: Neo na@example.com",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T07:31:43.845Z"
+    },
+    {
       "id": "07be62ac630dbbba",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -85,18 +205,6 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-19T01:30:45.712Z"
-    },
-    {
-      "id": "ea7358c4a2907059",
-      "title": "b13491",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
-      "publishedAt": "2026-12-18T22:19:08.000Z",
-      "summary": "add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast metho…",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-19T01:30:44.710Z"
     },
     {
       "id": "e51182879ce6656b",
@@ -315,6 +423,18 @@
       "fetchedAt": "2026-12-18T22:18:52.265Z"
     },
     {
+      "id": "156b33c752cea4bd",
+      "title": "Seven security projects for defenders to start now",
+      "link": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "publishedAt": "2026-12-18T18:08:46.000Z",
+      "summary": null,
+      "publisher": "Claude Blog",
+      "feedId": "claude-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-19T07:31:42.751Z"
+    },
+    {
       "id": "091107b0b971d004",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
@@ -349,6 +469,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence Apache-2.0",
       "fetchedAt": "2026-12-18T13:12:24.890Z"
+    },
+    {
+      "id": "dd2f8c0712e19232",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "link": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "publishedAt": "2026-12-18T17:17:04.000Z",
+      "summary": null,
+      "publisher": "Claude Blog",
+      "feedId": "claude-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-19T07:31:42.751Z"
     },
     {
       "id": "6231626b055c2059",
@@ -481,6 +613,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-18T18:17:39.064Z"
+    },
+    {
+      "id": "7413f6feeac23eaa",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "link": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "publishedAt": "2026-12-18T15:00:08.000Z",
+      "summary": null,
+      "publisher": "Claude Blog",
+      "feedId": "claude-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-19T07:31:42.751Z"
     },
     {
       "id": "d8d26b0d2fc9dd33",
@@ -4681,6 +4825,18 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-19T01:30:43.918Z"
+    },
+    {
+      "id": "2b623cce27ab9666",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "publisher": "Anthropic News (community mirror)",
+      "feedId": "anthropic-news",
+      "category": "news",
+      "licence": "Feed generator MIT (Olshansk/rss-feeds); content (c) Anthropic, headline + link only",
+      "fetchedAt": "2026-12-19T07:31:42.492Z"
     },
     {
       "id": "701b4f9d1612b70f",
