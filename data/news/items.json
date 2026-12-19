@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-19T18:09:04.621Z",
-  "count": 2160,
+  "generatedAt": "2026-12-19T21:36:20.580Z",
+  "count": 2165,
   "items": [
+    {
+      "id": "46f4c6ce6c0b179e",
+      "title": "v0.40.25",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "publishedAt": "2026-12-19T21:04:12.000Z",
+      "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @…",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T21:36:07.752Z"
+    },
+    {
+      "id": "87183213644d41e6",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-19T21:36:08.579Z"
+    },
+    {
+      "id": "98ec92ca4936ea52",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-19T21:36:08.579Z"
+    },
+    {
+      "id": "39cd0eef06af45fb",
+      "title": "b13525",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525",
+      "publishedAt": "2026-12-19T19:37:59.000Z",
+      "summary": "ggml : fix 1 + erf cancellation in the exact GELU ( #35117 ) ggml : fix 1 + erf cancellation in the exact GELU Assisted-by: Claude Opus 5 ggml : take erfcf only in the cancelling tail erfcf costs 1.27x erff in this loop, which makes a FFN layer 10-13% slower on CPU. The cancellation only happens below x = -5.54, so take erfcf under a threshold and keep the current expression above it: same correc…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T21:36:07.598Z"
+    },
+    {
+      "id": "af14abc92bd896ec",
+      "title": "b13524",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
+      "publishedAt": "2026-12-19T19:18:02.000Z",
+      "summary": "CUDA: MMQ re-quant of q2_k to q8_0 on load ( #35103 ) cuda: convert Q2_K to Q8_0 on load for MMQ MMA path hip: use ggml_hip_perm for Q2_K MMQ tile load to avoid scratch spills hip: always prefer MMQ for Q2_K on MFMA and WMMA cuda: optimize Q2_K to Q8_0 tile load with Q8.8 fixed-point, pow2 scale, and byte_perm cuda: document Q2_K to Q8_0 MMQ MMA tile load hip: use hipBLAS for Q2_K on CDNA when ne…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T18:08:47.123Z"
+    },
+    {
+      "id": "84836fdd525cb632",
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "publishedAt": "2026-12-19T18:46:58.000Z",
+      "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI&#039;s AI agents took on more research decisions while hum…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-19T21:36:09.016Z"
+    },
     {
       "id": "7c56a7f76307bcc3",
       "title": "b13523",
@@ -27,6 +99,18 @@
       "fetchedAt": "2026-12-19T18:08:47.123Z"
     },
     {
+      "id": "57eff73bf49b08d4",
+      "title": "b13526",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "publishedAt": "2026-12-19T17:14:41.000Z",
+      "summary": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on …",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T21:36:07.598Z"
+    },
+    {
       "id": "71974509df67d560",
       "title": "b13521",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13521",
@@ -44,18 +128,6 @@
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13520",
       "publishedAt": "2026-12-19T16:48:26.000Z",
       "summary": "Vulkan : Fails the graph when device is lost instead of aborting ( #27183 ) Vulkan : Fails the graph when device is lost instead of aborting Assisted-by: Fable 5.2 on OpenCode vulkan : log the device loss only once Assisted-by: Fable 5.2 on OpenCode vulkan : handle device loss in the tensor-parallel all-reduce Assisted-by: Opus 5.5 on OpenCode Website: https://llama.app Attestations: https://gith…",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-19T18:08:47.123Z"
-    },
-    {
-      "id": "af14abc92bd896ec",
-      "title": "b13524: CUDA: MMQ re-quant of q2_k to q8_0 on load (#35103)",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
-      "publishedAt": "2026-12-19T16:35:23.000Z",
-      "summary": "cuda: convert Q2_K to Q8_0 on load for MMQ MMA path hip: use ggml_hip_perm for Q2_K MMQ tile load to avoid scratch spills hip: always prefer MMQ for Q2_K on MFMA and WMMA cuda: optimize Q2_K to Q8_0 tile load with Q8.8 fixed-point, pow2 scale, and byte_perm cuda: document Q2_K to Q8_0 MMQ MMA tile load hip: use hipBLAS for Q2_K on CDNA when ne11 > 256",
       "publisher": "llama.cpp releases",
       "feedId": "gh-llama-cpp",
       "category": "releases",
@@ -351,18 +423,6 @@
       "fetchedAt": "2026-12-19T13:53:30.369Z"
     },
     {
-      "id": "a977cfdc60df329b",
-      "title": "v0.40.25",
-      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
-      "publishedAt": "2026-12-19T09:09:59.000Z",
-      "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @…",
-      "publisher": "Ollama releases",
-      "feedId": "gh-ollama",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-19T13:53:29.317Z"
-    },
-    {
       "id": "7ba459311c838029",
       "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
       "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
@@ -373,6 +433,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-19T13:53:30.369Z"
+    },
+    {
+      "id": "a977cfdc60df329b",
+      "title": "v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+      "publishedAt": "2026-12-19T07:55:59.000Z",
+      "summary": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning budgets and tool history. Cover both layouts and compare rendered prompts with the publisher template.",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T13:53:29.317Z"
     },
     {
       "id": "44216f1e6e77431a",
@@ -25904,18 +25976,6 @@
       "link": "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations/",
       "publishedAt": "2026-11-04T22:00:17.000Z",
       "summary": "As GPU clusters scale, operations span compute, network, hardware, and scheduling. Site reliability engineers (SREs) often have to examine multiple dashboards...",
-      "publisher": "NVIDIA Technical Blog",
-      "feedId": "nvidia-technical-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.784Z"
-    },
-    {
-      "id": "f8a17b719ae8e506",
-      "title": "NVIDIA CUDA 13.5 Brings NVIDIA Vera Rubin GA Support",
-      "link": "https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support/",
-      "publishedAt": "2026-11-04T18:46:07.000Z",
-      "summary": "As artificial intelligence and accelerated computing continue to push the boundaries of what's possible, the latest NVIDIA CUDA release arrives to unlock...",
       "publisher": "NVIDIA Technical Blog",
       "feedId": "nvidia-technical-blog",
       "category": "news",
