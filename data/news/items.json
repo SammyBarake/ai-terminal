@@ -1,18 +1,102 @@
 {
-  "generatedAt": "2026-12-18T22:19:03.995Z",
-  "count": 2092,
+  "generatedAt": "2026-12-19T01:31:35.401Z",
+  "count": 2100,
   "items": [
+    {
+      "id": "08faf82805b14c4c",
+      "title": "b13489",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13489",
+      "publishedAt": "2026-12-19T01:08:15.000Z",
+      "summary": "model : support Glimmer 1.5 vision and video (mtmd + converter) ( #35153 ) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shuffle average pooling for video_compression_ratio, along with the matching GGUF converter updates. Requires an mmproj GGU…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T01:30:44.710Z"
+    },
+    {
+      "id": "c082fb3db4670653",
+      "title": "2.1.353",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-353",
+      "publishedAt": "2026-12-19T00:08:53.000Z",
+      "summary": "Added Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off Added…",
+      "publisher": "Claude Code changelog",
+      "feedId": "claude-code-changelog",
+      "category": "releases",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-19T01:30:44.467Z"
+    },
+    {
+      "id": "961e1ea483acb6b3",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-19T01:30:45.712Z"
+    },
+    {
+      "id": "cfdc243118e351c6",
+      "title": "A Cascaded Approach to Duplex Problems",
+      "link": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+      "publishedAt": "2026-12-18T23:29:52.000Z",
+      "summary": "Comments",
+      "publisher": "Lobsters: ai tag",
+      "feedId": "lobsters-ai",
+      "category": "news",
+      "licence": "Community site; headline + link",
+      "fetchedAt": "2026-12-19T01:30:45.602Z"
+    },
+    {
+      "id": "a6a49fd370204e02",
+      "title": "rust-v0.180.0-alpha.9",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
+      "publishedAt": "2026-12-18T22:34:06.000Z",
+      "summary": "Release 0.180.0-alpha.9",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-19T01:30:45.435Z"
+    },
     {
       "id": "5409d5a8672b7360",
       "title": "0.180.0-alpha.8",
       "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
-      "publishedAt": "2026-12-18T22:18:53.000Z",
+      "publishedAt": "2026-12-18T22:23:08.000Z",
       "summary": "Release 0.180.0-alpha.8",
       "publisher": "OpenAI Codex releases",
       "feedId": "gh-codex",
       "category": "releases",
       "licence": "GitHub Atom feed; project licence Apache-2.0",
       "fetchedAt": "2026-12-18T18:17:38.619Z"
+    },
+    {
+      "id": "07be62ac630dbbba",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-19T01:30:45.712Z"
+    },
+    {
+      "id": "ea7358c4a2907059",
+      "title": "b13491",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+      "publishedAt": "2026-12-18T22:19:08.000Z",
+      "summary": "add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast metho…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T01:30:44.710Z"
     },
     {
       "id": "e51182879ce6656b",
@@ -49,6 +133,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies; Conde Nast terms exclude LLM/RAG use",
       "fetchedAt": "2026-12-18T22:18:54.011Z"
+    },
+    {
+      "id": "fbf6b3572f1fa6c6",
+      "title": "b13490",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13490",
+      "publishedAt": "2026-12-18T21:53:51.000Z",
+      "summary": "opencl: optimization and enhancement on dp4a MoE GEMMs, MoE on the Ad…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T01:30:44.710Z"
     },
     {
       "id": "8623f9f6f78401e5",
@@ -4551,6 +4647,42 @@
       "fetchedAt": "2026-12-18T22:18:52.570Z"
     },
     {
+      "id": "32339f1f6cedfc38",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "publisher": "OpenAI News",
+      "feedId": "openai-news",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-19T01:30:43.918Z"
+    },
+    {
+      "id": "6c400209b58942b3",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "publisher": "OpenAI News",
+      "feedId": "openai-news",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-19T01:30:43.918Z"
+    },
+    {
+      "id": "2f18306070d1d663",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "publisher": "OpenAI News",
+      "feedId": "openai-news",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-19T01:30:43.918Z"
+    },
+    {
       "id": "701b4f9d1612b70f",
       "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
@@ -5035,7 +5167,7 @@
       "title": "Claude will now let you trigger tasks and write emails by voice",
       "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "publishedAt": "2026-12-17T18:00:08.000Z",
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "publisher": "TechCrunch AI",
       "feedId": "techcrunch-ai",
       "category": "news",
@@ -25069,42 +25201,6 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:53.784Z"
-    },
-    {
-      "id": "2e4c5bdddcc32ad3",
-      "title": "Investigating vault particles with Claude",
-      "link": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "summary": "We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.",
-      "publisher": "Anthropic Research (community mirror)",
-      "feedId": "anthropic-research",
-      "category": "research",
-      "licence": "Feed generator MIT (Olshansk/rss-feeds); content (c) Anthropic, headline + link only",
-      "fetchedAt": "2026-12-16T22:37:53.115Z"
-    },
-    {
-      "id": "59750133b29efc48",
-      "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
-      "link": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.132Z"
-    },
-    {
-      "id": "f4647f7ca8e20eff",
-      "title": "Claude Platform release notes — November 4, 2026",
-      "link": "https://platform.claude.com/docs/en/release-notes/overview#sdk-error-codes",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "summary": "We’ve added error codes to the SDK so you can handle one cause of an error without parsing the response body. Each API error now carries the API’s error code, message, and details, and each error code has its own exception class (in Go, a constant). To use error codes, update to the latest version of the SDK . See Handle errors .",
-      "publisher": "Claude Platform release notes",
-      "feedId": "claude-platform-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.192Z"
     }
   ]
 }

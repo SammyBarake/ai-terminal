@@ -294,5 +294,21 @@
     },
     "statusPages": 5,
     "merge": null
+  },
+  {
+    "at": "2026-12-19T01:31:35.418Z",
+    "cadence": "frequent",
+    "ok": 11,
+    "unchanged": 32,
+    "failed": [
+      "hn-ai",
+      "the-decoder"
+    ],
+    "news": {
+      "total": 2100,
+      "added": 12
+    },
+    "statusPages": null,
+    "merge": null
   }
 ]
