@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-20T05:57:18.489Z",
-  "count": 2177,
+  "generatedAt": "2026-12-20T09:28:09.770Z",
+  "count": 2178,
   "items": [
+    {
+      "id": "0ead2a57b5cc667e",
+      "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+      "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+      "publishedAt": "2026-12-20T05:34:35.000Z",
+      "summary": "Busy racks, full substations, the world&#8217;s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+      "publisher": "SemiAnalysis newsletter",
+      "feedId": "semianalysis",
+      "category": "news",
+      "licence": "Newsletter; headline + link",
+      "fetchedAt": "2026-12-20T09:27:58.901Z"
+    },
     {
       "id": "b9080b965aca54de",
       "title": "Is this a pigeon? (×300)",

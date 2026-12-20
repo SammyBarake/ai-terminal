@@ -1,6 +1,6 @@
 {
   "source": "epoch-benchmarks",
-  "fetchedAt": "2026-12-19T09:18:58.153Z",
+  "fetchedAt": "2026-12-20T09:27:57.413Z",
   "benchmarks": {
     "gpqa_diamond": 358,
     "math_level_5": 108,
@@ -13,9 +13,9 @@
     "ebr_bench": 40,
     "simpleqa_verified": 120,
     "chess_puzzles": 183,
-    "precision_chess": 20,
+    "precision_chess": 30,
     "mystery_game_puzzles": 164,
-    "mirrorcode": 54,
+    "mirrorcode": 55,
     "frontiermath_erdos": 22,
     "furniture_assembly": 53,
     "spireclimb": 19,
@@ -30329,6 +30329,177 @@
     {
       "benchmark": "epoch:precision_chess",
       "source": "epoch-benchmarks",
+      "model": "deepseek-v4.1-flash_max",
+      "organization": "DeepSeek",
+      "score": 0.07165953250855366,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-09-09",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 14.1,
+        "trainingComputeFlop": 4.32e+24,
+        "country": "China",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "gemini-4-hydrogen_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.25648026709457766,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-11-12",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 5.8,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "gemini-3.1-pro-preview_high",
+      "organization": "Google DeepMind",
+      "score": 0.20917720948438615,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-02-19",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 5.4,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "claude-haiku-5-5_max",
+      "organization": "Anthropic",
+      "score": 0.15706256116062847,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-10-07",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 10.6,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-5_max",
+      "organization": "Anthropic",
+      "score": 0.19805803556352572,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-09-28",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 5,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-4-8_max",
+      "organization": "Anthropic",
+      "score": 0.12993141579630996,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-05-28",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 8.9,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "gpt-6-sol_max",
+      "organization": "OpenAI",
+      "score": 0.13308026563458009,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-09-22",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 6,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "gpt-5.4-2026-03-05_xhigh",
+      "organization": "OpenAI",
+      "score": 0.10816192970886979,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-03-05",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 18.8,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "gpt-5.2-2025-12-11_xhigh",
+      "organization": "OpenAI",
+      "score": 0.11578310446178416,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2025-12-11",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 6.7,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
       "model": "gpt-5-2025-08-07_high",
       "organization": "OpenAI",
       "score": 0.0705231088648886,
@@ -30397,6 +30568,25 @@
       "extra": {
         "stderr": 25.6,
         "trainingComputeFlop": null,
+        "country": "China",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "kimi-k3.1-pro-together_max",
+      "organization": "Moonshot",
+      "score": 0.12133153661342978,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-10-23",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 23.7,
+        "trainingComputeFlop": 2.0001e+25,
         "country": "China",
         "externalSource": null,
         "externalSourceLink": null
@@ -33816,6 +34006,25 @@
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": 0.03861229196653691,
+        "trainingComputeFlop": null,
+        "country": "China",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:mirrorcode",
+      "source": "epoch-benchmarks",
+      "model": "hy4-fp8-modal_high",
+      "organization": "Tencent",
+      "score": 0.4666666666666667,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-12",
+      "modelReleaseDate": "2026-11-04",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.10440053112638316,
         "trainingComputeFlop": null,
         "country": "China",
         "externalSource": null,
@@ -53368,7 +53577,7 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 1.5e+22,
-        "country": "United States of America,Germany",
+        "country": "Germany,United States of America",
         "externalSource": "XGen-7B Technical Report",
         "externalSourceLink": "http://arxiv.org/abs/2309.03450"
       }
@@ -57111,7 +57320,7 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 1.5e+22,
-        "country": "United States of America,Germany",
+        "country": "Germany,United States of America",
         "externalSource": "XGen-7B Technical Report",
         "externalSourceLink": "http://arxiv.org/abs/2309.03450"
       }

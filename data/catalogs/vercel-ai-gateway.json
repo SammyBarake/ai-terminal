@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-19T09:18:57.774Z",
+  "fetchedAt": "2026-12-20T09:27:57.171Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -7107,6 +7107,35 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/muse-ember-1.1"
     },
     {
+      "id": "meta/muse-glimmer-1.5",
+      "creator": "meta",
+      "slug": "muse-glimmer-1.5",
+      "name": "Muse Glimmer 1.5",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-18",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/muse-glimmer-1.5"
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "creator": "meta",
       "slug": "muse-glimmer-30b",
@@ -7883,32 +7912,6 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/minimax-m2.5"
     },
     {
-      "id": "minimax/minimax-m2.7",
-      "creator": "minimax",
-      "slug": "minimax-m2.7",
-      "name": "MiniMax M2.7",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-03-18",
-      "knowledgeCutoff": null,
-      "contextWindow": 204800,
-      "maxOutput": 131072,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/minimax-m2.7"
-    },
-    {
       "id": "minimax/minimax-m3",
       "creator": "minimax",
       "slug": "minimax-m3",
@@ -8473,32 +8476,6 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/mo"
     },
     {
-      "id": "moonshotai/kimi-k2",
-      "creator": "moonshotai",
-      "slug": "kimi-k2",
-      "name": "Kimi K2 Instruct",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2025-07-11",
-      "knowledgeCutoff": null,
-      "contextWindow": 131072,
-      "maxOutput": 131072,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": null,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/kimi-k2"
-    },
-    {
       "id": "moonshotai/kimi-k2.5",
       "creator": "moonshotai",
       "slug": "kimi-k2.5",
@@ -8519,7 +8496,7 @@
         "text"
       ],
       "openWeights": null,
-      "reasoning": true,
+      "reasoning": null,
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
@@ -11561,34 +11538,6 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/gpt-transcribe"
     },
     {
-      "id": "openai/o1",
-      "creator": "openai",
-      "slug": "o1",
-      "name": "o1",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2024-12-05",
-      "knowledgeCutoff": "2023-10-01",
-      "contextWindow": 200000,
-      "maxOutput": 100000,
-      "inputModalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/o1"
-    },
-    {
       "id": "openai/o3-mini",
       "creator": "openai",
       "slug": "o3-mini",
@@ -11613,34 +11562,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/o3-mini"
-    },
-    {
-      "id": "openai/o4-mini",
-      "creator": "openai",
-      "slug": "o4-mini",
-      "name": "o4-mini",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2025-04-16",
-      "knowledgeCutoff": "2024-06-01",
-      "contextWindow": 200000,
-      "maxOutput": 100000,
-      "inputModalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/o4-mini"
     },
     {
       "id": "openai/text-embedding-3-large",
@@ -13102,34 +13023,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/hy4-preview"
-    },
-    {
-      "id": "thinkingmachines/inkling",
-      "creator": "thinkingmachines",
-      "slug": "inkling",
-      "name": "Inkling",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-07-15",
-      "knowledgeCutoff": null,
-      "contextWindow": 256000,
-      "maxOutput": 256000,
-      "inputModalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/inkling"
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -17554,6 +17447,19 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "meta/muse-glimmer-1.5",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "meta/muse-glimmer-1.5",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.04,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "meta/muse-glimmer-30b",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -17840,19 +17746,6 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
-      "modelId": "minimax/minimax-m2.7",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "minimax/minimax-m2.7",
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.06,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
       "modelId": "minimax/minimax-m3",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -18119,19 +18012,6 @@
       "upstreamId": "modaic/mo",
       "inputPerM": 0.04,
       "outputPerM": 0,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "moonshotai/kimi-k2",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "moonshotai/kimi-k2",
-      "inputPerM": 0.57,
-      "outputPerM": 2.3,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -19556,19 +19436,6 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
-      "modelId": "openai/o1",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "openai/o1",
-      "inputPerM": 15,
-      "outputPerM": 60,
-      "cacheReadPerM": 7.5,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
       "modelId": "openai/o3-mini",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -19576,19 +19443,6 @@
       "inputPerM": 1.1,
       "outputPerM": 4.4,
       "cacheReadPerM": 0.55,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "openai/o4-mini",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "openai/o4-mini",
-      "inputPerM": 1.1,
-      "outputPerM": 4.4,
-      "cacheReadPerM": 0.275,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -20161,19 +20015,6 @@
       "inputPerM": 0.834,
       "outputPerM": 2.501,
       "cacheReadPerM": 0.042,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "thinkingmachines/inkling",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "thinkingmachines/inkling",
-      "inputPerM": 1,
-      "outputPerM": 4.05,
-      "cacheReadPerM": 0.17,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,

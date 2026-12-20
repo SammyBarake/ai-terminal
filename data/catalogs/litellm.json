@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-19T09:18:57.774Z",
+  "fetchedAt": "2026-12-20T09:27:57.171Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -125025,6 +125025,62 @@
       "sourceUrl": "https://docs.typesafe.ai/models"
     },
     {
+      "id": "bivia/dec-1",
+      "creator": "bivia",
+      "slug": "dec-1",
+      "name": "dec-1",
+      "kind": "other",
+      "hostedBy": [
+        "bivia"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.articul8.ai/bivia"
+    },
+    {
+      "id": "bivia/bivia",
+      "creator": "bivia",
+      "slug": "bivia",
+      "name": "bivia",
+      "kind": "other",
+      "hostedBy": [
+        "bivia"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.articul8.ai/bivia"
+    },
+    {
       "id": "typesafe/jev-preview",
       "creator": "typesafe",
       "slug": "jev-preview",
@@ -202544,6 +202600,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+    },
+    {
+      "id": "zhipu/glm-5p3-flash-ultrafast",
+      "creator": "zhipu",
+      "slug": "glm-5p3-flash-ultrafast",
+      "name": "glm-5p3-flash-ultrafast",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
     }
   ],
   "prices": [
@@ -248737,6 +248820,32 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "bivia/dec-1",
+      "source": "litellm",
+      "provider": "bivia",
+      "upstreamId": "bivia/dec-1",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "bivia/bivia",
+      "source": "litellm",
+      "provider": "bivia",
+      "upstreamId": "bivia/bivia",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "typesafe/jev-preview",
       "source": "litellm",
       "provider": "typesafe",
@@ -271351,6 +271460,19 @@
       "inputPerM": 0.15,
       "outputPerM": 0.6,
       "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5p3-flash-ultrafast",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

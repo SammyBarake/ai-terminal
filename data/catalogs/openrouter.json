@@ -1,6 +1,6 @@
 {
   "source": "openrouter",
-  "fetchedAt": "2026-12-19T09:18:57.774Z",
+  "fetchedAt": "2026-12-20T09:27:57.171Z",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -78,7 +78,7 @@
       ],
       "openWeights": true,
       "reasoning": true,
-      "toolCall": false,
+      "toolCall": true,
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/meta/muse-glimmer-1.5"
@@ -347,7 +347,7 @@
       "releaseDate": "2026-12-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 943718,
       "inputModalities": [
         "text",
         "image"
@@ -928,7 +928,7 @@
       "releaseDate": "2026-11-30",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 64000,
       "inputModalities": [
         "text",
         "image",
@@ -2427,7 +2427,7 @@
       "releaseDate": "2026-10-17",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 393216,
       "inputModalities": [
         "text",
         "image"
@@ -3929,7 +3929,7 @@
       "releaseDate": "2026-09-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 943718,
       "inputModalities": [
         "text",
         "image"
@@ -9403,7 +9403,7 @@
       "releaseDate": "2026-01-27",
       "knowledgeCutoff": null,
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 131072,
       "inputModalities": [
         "text",
         "image"
@@ -11974,7 +11974,7 @@
       "releaseDate": "2025-03-12",
       "knowledgeCutoff": "2024-08-31",
       "contextWindow": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "inputModalities": [
         "text",
         "image"
@@ -13364,9 +13364,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1214",
-      "inputPerM": 0.15,
+      "inputPerM": 0.034,
       "outputPerM": 0.6,
-      "cacheReadPerM": 0.003,
+      "cacheReadPerM": 0.0165,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -14339,9 +14339,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1017",
-      "inputPerM": 0.1,
-      "outputPerM": 0.4,
-      "cacheReadPerM": 0.002,
+      "inputPerM": 0.098,
+      "outputPerM": 0.294,
+      "cacheReadPerM": 0.00294,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15041,9 +15041,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "~deepseek/deepseek-flash-latest",
-      "inputPerM": 0.15,
+      "inputPerM": 0.034,
       "outputPerM": 0.6,
-      "cacheReadPerM": 0.003,
+      "cacheReadPerM": 0.0165,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17602,9 +17602,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "moonshotai/kimi-k2.5",
-      "inputPerM": 0.5,
-      "outputPerM": 2.5,
-      "cacheReadPerM": 0.15,
+      "inputPerM": 0.6,
+      "outputPerM": 3,
+      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -18838,8 +18838,8 @@
       "provider": "openrouter",
       "upstreamId": "google/gemma-3-27b-it",
       "inputPerM": 0.08,
-      "outputPerM": 0.16,
-      "cacheReadPerM": null,
+      "outputPerM": 0.45,
+      "cacheReadPerM": 0.04,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
