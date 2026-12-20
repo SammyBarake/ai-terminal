@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-19T21:36:20.580Z",
-  "count": 2165,
+  "generatedAt": "2026-12-20T00:32:19.008Z",
+  "count": 2164,
   "items": [
+    {
+      "id": "37f868fcc27d2dd2",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "publishedAt": "2026-12-19T23:56:01.000Z",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-20T00:31:57.335Z"
+    },
+    {
+      "id": "57eff73bf49b08d4",
+      "title": "b13526",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "publishedAt": "2026-12-19T22:45:35.000Z",
+      "summary": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer ( #33995 ) CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks CUDA: pass ne12 and gqa_ratio to all FA kernels Revert \"CUDA: pass ne12 and gqa_ratio to all FA kernels\" CUDA: group the Q heads for the…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-19T21:36:07.598Z"
+    },
+    {
+      "id": "5bc0d0ea786150d4",
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrig…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-20T00:31:57.335Z"
+    },
     {
       "id": "46f4c6ce6c0b179e",
       "title": "v0.40.25",
@@ -99,16 +135,16 @@
       "fetchedAt": "2026-12-19T18:08:47.123Z"
     },
     {
-      "id": "57eff73bf49b08d4",
-      "title": "b13526",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
-      "publishedAt": "2026-12-19T17:14:41.000Z",
-      "summary": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on …",
+      "id": "27f2d34b591d04c1",
+      "title": "b13527",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
+      "publishedAt": "2026-12-19T17:16:01.000Z",
+      "summary": "vulkan: avoid 8-bit vector pack/unpack, which miscompiles on multiple…",
       "publisher": "llama.cpp releases",
       "feedId": "gh-llama-cpp",
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-19T21:36:07.598Z"
+      "fetchedAt": "2026-12-20T00:31:56.021Z"
     },
     {
       "id": "71974509df67d560",
@@ -715,7 +751,7 @@
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
       "publishedAt": "2026-12-18T21:31:00.000Z",
-      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports. Y…",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.…",
       "publisher": "Simon Willison's Weblog",
       "feedId": "simon-willison",
       "category": "news",
@@ -771,6 +807,18 @@
       "fetchedAt": "2026-12-18T22:18:52.073Z"
     },
     {
+      "id": "07373d80d640ba74",
+      "title": "datasette-import-from-url 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "publishedAt": "2026-12-18T19:58:31.000Z",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-20T00:31:57.335Z"
+    },
+    {
       "id": "ab33ccc9738319e2",
       "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
       "link": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
@@ -781,6 +829,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-18T22:18:54.204Z"
+    },
+    {
+      "id": "8fb10078a169e301",
+      "title": "datasette-open-data-search 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "publishedAt": "2026-12-18T19:54:46.000Z",
+      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-20T00:31:57.335Z"
     },
     {
       "id": "d1aea5ddcc83ffc8",
@@ -939,6 +999,18 @@
       "fetchedAt": "2026-12-18T13:12:24.890Z"
     },
     {
+      "id": "fdec502e094aa3f6",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "publishedAt": "2026-12-18T17:30:39.000Z",
+      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-20T00:31:57.335Z"
+    },
+    {
       "id": "dd2f8c0712e19232",
       "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
       "link": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
@@ -1069,6 +1141,18 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-18T22:18:51.800Z"
+    },
+    {
+      "id": "efff78d5a33b7409",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "publishedAt": "2026-12-18T15:33:37.000Z",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all da…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-20T00:31:57.335Z"
     },
     {
       "id": "abcf81671e011eda",
@@ -25885,102 +25969,6 @@
       "category": "status",
       "licence": "Operational feed; display with link",
       "fetchedAt": "2026-12-16T22:37:52.773Z"
-    },
-    {
-      "id": "dc7159dd6d85121a",
-      "title": "AI for scientific discovery: How researchers use Claude",
-      "link": "https://www.anthropic.com/research/how-researchers-use-claude",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "summary": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
-      "publisher": "Anthropic Research (community mirror)",
-      "feedId": "anthropic-research",
-      "category": "research",
-      "licence": "Feed generator MIT (Olshansk/rss-feeds); content (c) Anthropic, headline + link only",
-      "fetchedAt": "2026-12-16T22:37:53.115Z"
-    },
-    {
-      "id": "26be03501bc42115",
-      "title": "Introducing Personal Finance in Claude",
-      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.132Z"
-    },
-    {
-      "id": "eebebc1e57a2d470",
-      "title": "More visibility and control over Claude Enterprise for security teams",
-      "link": "https://claude.com/resources/articles/claude-enterprise-security-updates",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.132Z"
-    },
-    {
-      "id": "5d081fdef4a35072",
-      "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "link": "https://huggingface.co/blog/phonon-tts",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "summary": null,
-      "publisher": "Hugging Face Blog",
-      "feedId": "huggingface-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.432Z"
-    },
-    {
-      "id": "f8330f9b1e28fd6e",
-      "title": "Claude Platform release notes — November 5, 2026",
-      "link": "https://platform.claude.com/docs/en/release-notes/overview#security-posture",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "summary": "The Compliance API now includes Security posture data, in beta for Claude Enterprise organizations. The Activity Feed records changes to attestations on the Security posture page in claude.ai Organization settings . The GET /v1/compliance/organizations/{organization_id}/security_posture endpoint returns an organization’s current Security posture results. See Security posture in the Compliance API…",
-      "publisher": "Claude Platform release notes",
-      "feedId": "claude-platform-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.192Z"
-    },
-    {
-      "id": "fee8a8e5935c86ab",
-      "title": "Claude Platform release notes — November 5, 2026",
-      "link": "https://platform.claude.com/docs/en/release-notes/overview#ip-allowlisting",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "summary": "You can now set up an IP allowlist for your organization in the Claude Console, in beta. Requests to covered services from addresses not on your list are refused, which limits where a leaked API key can be used. Add IPv4 and IPv6 addresses or CIDR ranges, up to 1,000 per organization. See IP allowlisting for what’s covered and how to set it up.",
-      "publisher": "Claude Platform release notes",
-      "feedId": "claude-platform-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.192Z"
-    },
-    {
-      "id": "33b75f031ab836ed",
-      "title": "Claude Platform release notes — November 5, 2026",
-      "link": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-sign-out",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "summary": "You can now sign a member of your Claude Enterprise (claude.ai) organization out of Claude everywhere with the Admin API. This capability is in beta. See the Admin API reference . The member stays in the organization and can sign in again. See Sign a member out everywhere for the beta header and what the request doesn’t end.",
-      "publisher": "Claude Platform release notes",
-      "feedId": "claude-platform-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.192Z"
-    },
-    {
-      "id": "227e4326e369ec2a",
-      "title": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
-      "link": "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations/",
-      "publishedAt": "2026-11-04T22:00:17.000Z",
-      "summary": "As GPU clusters scale, operations span compute, network, hardware, and scheduling. Site reliability engineers (SREs) often have to examine multiple dashboards...",
-      "publisher": "NVIDIA Technical Blog",
-      "feedId": "nvidia-technical-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.784Z"
     }
   ]
 }

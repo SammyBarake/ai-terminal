@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:36:20.606Z",
+  "generatedAt": "2026-12-20T00:32:19.028Z",
   "pages": [
     {
       "id": "status-claude",
@@ -51,12 +51,12 @@
           "status": "investigating",
           "impact": "minor",
           "createdAt": "2026-12-19T17:55:43.013Z",
-          "updatedAt": "2026-12-19T19:56:07.586Z",
+          "updatedAt": "2026-12-20T00:09:11.979Z",
           "url": "https://stspg.io/l42xrw8rf59h"
         }
       ],
-      "updatedAt": "2026-12-19T21:06:10.785Z",
-      "fetchedAt": "2026-12-19T21:36:05.081Z"
+      "updatedAt": "2026-12-20T00:09:11.983Z",
+      "fetchedAt": "2026-12-20T00:31:54.236Z"
     },
     {
       "id": "status-cohere",
