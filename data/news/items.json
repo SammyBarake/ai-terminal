@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-20T16:56:23.164Z",
-  "count": 2203,
+  "generatedAt": "2026-12-20T20:29:49.946Z",
+  "count": 2206,
   "items": [
+    {
+      "id": "3a636f704f51ae5b",
+      "title": "b13552",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
+      "publishedAt": "2026-12-20T20:19:07.000Z",
+      "summary": "hexagon: utilize a ggml toolchain manifest ( #34965 ) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android release build/install and shared manifest checks passed; HTP ADD correctness passed…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T20:29:46.130Z"
+    },
+    {
+      "id": "0a188a5a9cc22f21",
+      "title": "b13551",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
+      "publishedAt": "2026-12-20T20:00:34.000Z",
+      "summary": "CUDA: MMQ re-quant iq2_s to q8_0 on load ( #35307 ) cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84276774 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T20:29:46.130Z"
+    },
+    {
+      "id": "e21fe0e27c3fdb1b",
+      "title": "b13554: opencl: fuse the residual add into the following rms_norm * w (#30184)",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554",
+      "publishedAt": "2026-12-20T19:12:42.000Z",
+      "summary": "Every pre-norm in a transformer block is add(residual) -> rms_norm -> mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsnorm(s) * w. The matcher requires the norm to feed only the mul and all operands contiguous f32 rows of one shape. GGML_OPENCL_FUSE_ADD_RMS=0 opts out; GGML_OPENCL_FUSE_DEBUG=1 logs it firing. R…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T20:29:46.130Z"
+    },
+    {
+      "id": "45fbfa45c752a4dc",
+      "title": "b13550",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550",
+      "publishedAt": "2026-12-20T18:21:07.000Z",
+      "summary": "ggml-cuda : simplify MMVQ kernel launches ( #35142 ) Compute the grid and block dimensions once and pass the kernel arguments through a single launch site. Share the fusion check with the multi-token MoE path and keep the existing small-K and GB10 specializations. Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84256334 macOS/iOS: mac…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T20:29:46.130Z"
+    },
+    {
+      "id": "1f351ee323c29abc",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "publishedAt": "2026-12-20T17:26:34.000Z",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-20T20:29:47.667Z"
+    },
+    {
+      "id": "8c726dc618fd5c68",
+      "title": "b13549",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549",
+      "publishedAt": "2026-12-20T17:25:25.000Z",
+      "summary": "model : default GPT-NeoX to GELU_ERF and save/load hidden activation metadata ( #33441 ) default gpt-neox to gelu_erf and save/load hidden activation metadata add warning Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84245180 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T20:29:46.130Z"
+    },
     {
       "id": "65c0dfed625b9c85",
       "title": "rust-v0.180.0-alpha.11",
@@ -26401,42 +26473,6 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:53.432Z"
-    },
-    {
-      "id": "c42fa4a435e8d2de",
-      "title": "The Iron(wood) Throne: Google's TPU Stakes Its Claim on Inference",
-      "link": "https://newsletter.semianalysis.com/p/tpu-strikes-the-king",
-      "publishedAt": "2026-11-05T19:03:45.000Z",
-      "summary": "Viable Alternative of CUDA Moat, NVIDIA scared and working nights & weekends, Jensen&#8217;s Counter Submission, Kimi K3, Muse Spark Open, Qwen, GLM5.3, TorchTPU, vLLM, SGLang, llm-d, Ray",
-      "publisher": "SemiAnalysis newsletter",
-      "feedId": "semianalysis",
-      "category": "news",
-      "licence": "Newsletter; headline + link",
-      "fetchedAt": "2026-12-16T22:37:58.398Z"
-    },
-    {
-      "id": "836f465ca65f9290",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "publishedAt": "2026-11-05T17:05:16.000Z",
-      "summary": null,
-      "publisher": "Google DeepMind Blog",
-      "feedId": "deepmind-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.171Z"
-    },
-    {
-      "id": "c71221ac60d48b04",
-      "title": "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
-      "link": "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os/",
-      "publishedAt": "2026-11-05T17:00:00.000Z",
-      "summary": "One underperforming GPU can slow an entire distributed training job. The node may pass basic health checks and show normal utilization, leaving operators to...",
-      "publisher": "NVIDIA Technical Blog",
-      "feedId": "nvidia-technical-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.784Z"
     }
   ]
 }
