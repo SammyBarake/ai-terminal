@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-20T00:32:19.008Z",
-  "count": 2164,
+  "generatedAt": "2026-12-20T05:57:18.489Z",
+  "count": 2177,
   "items": [
+    {
+      "id": "b9080b965aca54de",
+      "title": "Is this a pigeon? (×300)",
+      "link": "https://johnlian.net/posts/wingdex/",
+      "publishedAt": "2026-12-20T02:30:47.000Z",
+      "summary": "Comments",
+      "publisher": "Lobsters: ai tag",
+      "feedId": "lobsters-ai",
+      "category": "news",
+      "licence": "Community site; headline + link",
+      "fetchedAt": "2026-12-20T05:56:29.217Z"
+    },
+    {
+      "id": "37cd68704ef75040",
+      "title": "b13537",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+      "publishedAt": "2026-12-20T01:31:52.000Z",
+      "summary": "sycl: add pragma to suppress compiler warning ( #35186 )",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T05:56:28.164Z"
+    },
+    {
+      "id": "9bc81a8737667caf",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "publishedAt": "2026-12-20T01:22:26.000Z",
+      "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 83 # Comments: 1",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
     {
       "id": "37f868fcc27d2dd2",
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -39,6 +75,18 @@
       "fetchedAt": "2026-12-20T00:31:57.335Z"
     },
     {
+      "id": "8ccd366042fa1d61",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "link": "https://dumpclaude.com/",
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 250 # Comments: 58",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
+    {
       "id": "46f4c6ce6c0b179e",
       "title": "v0.40.25",
       "link": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
@@ -73,6 +121,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-19T21:36:08.579Z"
+    },
+    {
+      "id": "7368e93fa8a04be6",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "publishedAt": "2026-12-19T20:04:52.000Z",
+      "summary": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 63 # Comments: 22",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
     },
     {
       "id": "39cd0eef06af45fb",
@@ -123,6 +183,18 @@
       "fetchedAt": "2026-12-19T18:08:47.123Z"
     },
     {
+      "id": "2ad66bbcb7fff91f",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "publishedAt": "2026-12-19T17:41:33.000Z",
+      "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 79 # Comments: 8",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
+    {
       "id": "0e46d479833a295a",
       "title": "b13522",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13522",
@@ -169,6 +241,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-19T18:08:47.123Z"
+    },
+    {
+      "id": "0562fced53993c2f",
+      "title": "Why Anthropic is in panic now",
+      "link": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "publishedAt": "2026-12-19T16:39:31.000Z",
+      "summary": "Article URL: https://twitter.com/AryehDubois/status/2134304218479788331 Comments URL: https://news.ycombinator.com/item?id=50966878 Points: 51 # Comments: 63",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
     },
     {
       "id": "ae6eba474893396a",
@@ -267,6 +351,18 @@
       "fetchedAt": "2026-12-19T18:08:48.685Z"
     },
     {
+      "id": "3efa63120f6cb187",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "publishedAt": "2026-12-19T14:06:24.000Z",
+      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2236 # Comments: 762",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
+    {
       "id": "4a7701a44e22232a",
       "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
       "link": "https://spectrum.ieee.org/california-deepfake-law",
@@ -277,6 +373,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-19T18:08:48.534Z"
+    },
+    {
+      "id": "2db847ac293a742c",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "publishedAt": "2026-12-19T13:39:22.000Z",
+      "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 327 # Comments: 210",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
     },
     {
       "id": "23b800c5bb6eb601",
@@ -567,6 +675,18 @@
       "fetchedAt": "2026-12-19T07:31:43.845Z"
     },
     {
+      "id": "6de88f1af5b3d213",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 770 # Comments: 792",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
+    {
       "id": "ea7358c4a2907059",
       "title": "b13491",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
@@ -625,6 +745,18 @@
       "category": "news",
       "licence": "Community site; headline + link",
       "fetchedAt": "2026-12-19T01:30:45.602Z"
+    },
+    {
+      "id": "bcd9df592224e6b9",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "publishedAt": "2026-12-18T23:17:24.000Z",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 569 # Comments: 148",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
     },
     {
       "id": "ddf75deebdb22cab",
@@ -783,6 +915,18 @@
       "fetchedAt": "2026-12-18T22:18:53.493Z"
     },
     {
+      "id": "138b9fbd5298a5ab",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "publishedAt": "2026-12-18T20:30:37.000Z",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 159 # Comments: 250",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
+    {
       "id": "852b761c232ef6cb",
       "title": "b13487: release : disable Ubuntu ROCm and revert HIP compression (#35140)",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13487",
@@ -939,6 +1083,18 @@
       "fetchedAt": "2026-12-18T22:18:52.265Z"
     },
     {
+      "id": "bf369bf1ee0876de",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "publishedAt": "2026-12-18T18:16:57.000Z",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 121 # Comments: 64",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
+    {
       "id": "156b33c752cea4bd",
       "title": "Seven security projects for defenders to start now",
       "link": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
@@ -1047,6 +1203,18 @@
       "fetchedAt": "2026-12-18T18:17:37.015Z"
     },
     {
+      "id": "0ffb64f7487842fa",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "link": "https://news.ycombinator.com/item?id=50954030",
+      "publishedAt": "2026-12-18T16:59:32.000Z",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 195 # Comments: 269",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-20T05:56:29.180Z"
+    },
+    {
       "id": "1282a4b4670dc535",
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
@@ -1087,7 +1255,7 @@
       "title": "Anthropic's Rattle Language",
       "link": "https://github.com/anthropics/rattle",
       "publishedAt": "2026-12-18T16:15:01.000Z",
-      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 243 # Comments: 175",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 800 # Comments: 448",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -1303,7 +1471,7 @@
       "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
       "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "publishedAt": "2026-12-18T09:50:47.000Z",
-      "summary": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 59 # Comments: 35",
+      "summary": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 75 # Comments: 43",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -1324,10 +1492,10 @@
     },
     {
       "id": "97cf7a048ddb1fb6",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "title": "Lies, damned lies, and AI benchmarks",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 360 # Comments: 142",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 545 # Comments: 191",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -1495,7 +1663,7 @@
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "link": "https://github.com/web-casa/divemakeup",
       "publishedAt": "2026-12-18T05:30:04.000Z",
-      "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 232 # Comments: 110",
+      "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 297 # Comments: 124",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -5527,7 +5695,7 @@
       "title": "AI companies said the quiet part out loud",
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "publishedAt": "2026-12-17T21:33:07.000Z",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 140 # Comments: 204",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 221",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -6427,7 +6595,7 @@
       "title": "If AI takes all the jobs, what will people do all day?",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "publishedAt": "2026-12-17T13:40:46.000Z",
-      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 163 # Comments: 453",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 181 # Comments: 515",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -10507,7 +10675,7 @@
       "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "publishedAt": "2026-12-17T04:20:49.000Z",
-      "summary": "https://www.youtube.com/watch?v=z8LU6oyhloM Comments URL: https://news.ycombinator.com/item?id=50930674 Points: 326 # Comments: 353",
+      "summary": "https://www.youtube.com/watch?v=z8LU6oyhloM Comments URL: https://news.ycombinator.com/item?id=50930674 Points: 336 # Comments: 375",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -25957,18 +26125,6 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:29:14.310Z"
-    },
-    {
-      "id": "51e866970639cb88",
-      "title": "[Grok Bot] Degraded Performance - Grok Bot",
-      "link": "https://status.x.ai/grok-bot/ps_c0cee9e504398968",
-      "publishedAt": "2026-11-05T00:34:40.000Z",
-      "summary": "Status: RESOLVED Severity: disruption Resolved: Thu, 05 Nov 2026 01:49:31 GMT Updates: Thu, 05 Nov 2026 01:49:31 GMT Resolved We have identified and resolved the issue. Thu, 05 Nov 2026 00:34:40 GMT Investigating We are currently investigating errors with Grok Bot.",
-      "publisher": "xAI status",
-      "feedId": "status-xai",
-      "category": "status",
-      "licence": "Operational feed; display with link",
-      "fetchedAt": "2026-12-16T22:37:52.773Z"
     }
   ]
 }

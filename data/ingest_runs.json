@@ -404,5 +404,20 @@
     },
     "statusPages": 5,
     "merge": null
+  },
+  {
+    "at": "2026-12-20T05:57:18.512Z",
+    "cadence": "frequent",
+    "ok": 9,
+    "unchanged": 35,
+    "failed": [
+      "the-decoder"
+    ],
+    "news": {
+      "total": 2177,
+      "added": 15
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]
