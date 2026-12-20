@@ -1,13 +1,13 @@
 {
-  "consecutiveFailures": 0,
+  "consecutiveFailures": 1,
   "lastModified": "Sun, 20 Dec 2026 14:12:38 GMT",
   "hash": "b3637d7d3a793345ba60c2f99c037725408372b46e28e70bab42f487d3f9fcf9",
   "bytes": 16698,
-  "fetchedAt": "2026-12-20T20:29:47.157Z",
+  "fetchedAt": "2026-12-20T23:48:21.138Z",
   "lastChangedAt": "2026-12-20T16:56:21.461Z",
   "lastStatus": 304,
   "finalUrl": "https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+DeepMind&points=50",
-  "staleSince": null,
-  "lastError": null,
+  "staleSince": "2026-12-20T16:56:21.461Z",
+  "lastError": "HTTP 502 for https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+DeepMind&points=50",
   "lastSummary": "20 items"
 }
