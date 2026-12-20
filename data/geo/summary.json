@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:40:09.943Z",
+  "generatedAt": "2026-12-20T10:16:13.122Z",
   "features": 109,
   "rejected": 0,
   "counts": {
@@ -9,6 +9,6 @@
     "hq": 10,
     "lab": 5
   },
-  "geocodeCallsThisRun": 75,
+  "geocodeCallsThisRun": 0,
   "cachedGeocodes": 115
 }

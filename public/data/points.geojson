@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-16T22:40:09.941Z",
+  "generatedAt": "2026-12-20T10:16:13.121Z",
   "features": [
     {
       "type": "Feature",
@@ -2596,7 +2596,7 @@
         "h100e": null,
         "start": null,
         "end": null,
-        "url": "https://apple.com.cn/",
+        "url": "https://apple.com/ke/",
         "source": "wikidata",
         "licence": "CC0 (Wikidata)",
         "approx": false
