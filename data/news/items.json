@@ -1,7 +1,127 @@
 {
-  "generatedAt": "2026-12-20T09:28:09.770Z",
-  "count": 2178,
+  "generatedAt": "2026-12-20T11:47:38.804Z",
+  "count": 2187,
   "items": [
+    {
+      "id": "3ad93371f8955ed5",
+      "title": "b13542",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13542",
+      "publishedAt": "2026-12-20T11:33:42.000Z",
+      "summary": "metal: add TQ1_0 ternary matmul support ( #35093 ) Co-authored-by: staccDOTsol 22843601+staccDOTsol@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84168728 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "704e5b68c432dd44",
+      "title": "b13541",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13541",
+      "publishedAt": "2026-12-20T11:17:29.000Z",
+      "summary": "metal : copy transposed sources in tiles ( #34426 ) metal : copy transposed sources in tiles A source that is contiguous along dim 1, as in ggml_cont(ggml_transpose(x)), goes through the regular copy kernel with strided reads. For f32/f16 sources and destinations, copy it through a 32x32 threadgroup tile instead, so both the reads and the writes are coalesced. A tile costs about the same however…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "e6c781fb089a4972",
+      "title": "b13540",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13540",
+      "publishedAt": "2026-12-20T11:04:57.000Z",
+      "summary": "metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op ( #35121 ) metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op The Metal CONV_TRANSPOSE_1D kernel asserts that both inputs are contiguous, but supports_op returned true for non-contiguous tensors, so the scheduler picked Metal and aborted. Apply the same checks as CONV_TRANSPOSE_2D so the operation falls back…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "08a8e0156b8b2bc1",
+      "title": "b13539",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13539",
+      "publishedAt": "2026-12-20T10:48:15.000Z",
+      "summary": "opencl: speculative decoding verify path on X2 Elite and Adreno A8X ( #35161 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84159943 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s39…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "19364afef24e7b54",
+      "title": "b13538",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13538",
+      "publishedAt": "2026-12-20T10:29:08.000Z",
+      "summary": "llama : check draft devices for DFlash feature buffer access ( #35226 ) Exclude backends added only for ctx_other from the row access check. Otherwise the scheduler can copy the full target feature buffer to the draft device before gathering the requested rows. Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84154899 macOS/iOS:…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "37cd68704ef75040",
+      "title": "b13537",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+      "publishedAt": "2026-12-20T10:13:23.000Z",
+      "summary": "sycl: add pragma to suppress compiler warning ( #35186 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84151322 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T05:56:28.164Z"
+    },
+    {
+      "id": "7baff2b2b7df3bdf",
+      "title": "b13536",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13536",
+      "publishedAt": "2026-12-20T09:55:50.000Z",
+      "summary": "opencl: perf optimization for the decode GEMVs (q4_0 / q4_K split-K, tiled q4_K / q6_K heads, f16 GEMV for f32 weights) ( #35166 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84147865 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "bd06c05dc5d04342",
+      "title": "b13535",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13535",
+      "publishedAt": "2026-12-20T09:42:37.000Z",
+      "summary": "mtmd : transfer embeddings directly to llama_batch_ext ( #35055 ) llama : allow adding embedding rows from a tensor to llama_batch_ext mtmd : transfer encoded embeddings directly to llama_batch_ext mtmd : avoid graph reallocations with device embeddings and pass decoded ranges to callback mtmd : reserve output buffer during warmup and reuse it across batches llama : simplify device embedding inpu…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "4f0ce0413e0d72c0",
+      "title": "b13544",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
+      "publishedAt": "2026-12-20T06:51:01.000Z",
+      "summary": "opencl : fix unused ids_aligned warning when Adreno kernels are disab…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
+    {
+      "id": "05f97b5996f9d115",
+      "title": "b13543",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13543",
+      "publishedAt": "2026-12-20T06:49:47.000Z",
+      "summary": "opencl: fix the IM2COL BF16 issue and a few others in the current tes…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-20T11:46:48.629Z"
+    },
     {
       "id": "0ead2a57b5cc667e",
       "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
@@ -25,18 +145,6 @@
       "category": "news",
       "licence": "Community site; headline + link",
       "fetchedAt": "2026-12-20T05:56:29.217Z"
-    },
-    {
-      "id": "37cd68704ef75040",
-      "title": "b13537",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
-      "publishedAt": "2026-12-20T01:31:52.000Z",
-      "summary": "sycl: add pragma to suppress compiler warning ( #35186 )",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-20T05:56:28.164Z"
     },
     {
       "id": "9bc81a8737667caf",

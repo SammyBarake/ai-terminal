@@ -438,5 +438,20 @@
       "prices": 17337,
       "priceChanges": 528
     }
+  },
+  {
+    "at": "2026-12-20T11:47:38.829Z",
+    "cadence": "frequent",
+    "ok": 8,
+    "unchanged": 36,
+    "failed": [
+      "the-decoder"
+    ],
+    "news": {
+      "total": 2187,
+      "added": 28
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]

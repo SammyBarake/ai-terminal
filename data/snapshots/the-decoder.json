@@ -1,10 +1,10 @@
 {
-  "consecutiveFailures": 1,
+  "consecutiveFailures": 2,
   "etag": "\"3c12b121bd9fdec50d6a0dab71565500\"",
   "lastModified": "Sat, 19 Dec 2026 18:46:58 GMT",
   "hash": "5306fbacbcf5b5349319977f0e73aa1ead599fc9318a5d9a3d1e79e29aa3cf16",
   "bytes": 21273,
-  "fetchedAt": "2026-12-20T05:56:29.520Z",
+  "fetchedAt": "2026-12-20T11:46:49.678Z",
   "lastChangedAt": "2026-12-19T21:36:09.016Z",
   "lastStatus": 304,
   "finalUrl": "https://the-decoder.com/feed/",
