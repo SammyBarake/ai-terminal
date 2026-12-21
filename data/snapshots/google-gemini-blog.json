@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "hash": "34c4a0ebf8283e8a596f9ee7507a0932889b7f9ba134b6797b152687034b827d",
-  "bytes": 33435,
-  "fetchedAt": "2026-12-21T12:12:00.215Z",
-  "lastChangedAt": "2026-12-18T18:17:36.623Z",
+  "hash": "c7d1829468fe3a15bbc8c9e1e64903e89d088a3a2a7f2700066859372bef7def",
+  "bytes": 33668,
+  "fetchedAt": "2026-12-21T21:14:47.430Z",
+  "lastChangedAt": "2026-12-21T21:14:47.430Z",
   "lastStatus": 200,
   "finalUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
   "staleSince": null,

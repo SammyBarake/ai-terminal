@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T12:12:17.310Z",
+  "generatedAt": "2026-12-21T21:14:59.719Z",
   "pages": [
     {
       "id": "status-claude",
       "name": "Claude",
       "url": "https://status.claude.com",
-      "indicator": "minor",
-      "description": "Partially Degraded Service",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "components": [
         {
           "name": "claude.ai",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Claude Platform on AWS",
@@ -45,18 +45,9 @@
           "status": "operational"
         }
       ],
-      "incidents": [
-        {
-          "name": "Some users unable to sign in with Apple on the Claude iOS app",
-          "status": "investigating",
-          "impact": "minor",
-          "createdAt": "2026-12-19T17:55:43.013Z",
-          "updatedAt": "2026-12-20T04:11:30.598Z",
-          "url": "https://stspg.io/l42xrw8rf59h"
-        }
-      ],
-      "updatedAt": "2026-12-21T11:59:30.823Z",
-      "fetchedAt": "2026-12-21T12:11:59.576Z"
+      "incidents": [],
+      "updatedAt": "2026-12-21T19:55:31.847Z",
+      "fetchedAt": "2026-12-21T21:14:46.904Z"
     },
     {
       "id": "status-cohere",
@@ -164,11 +155,39 @@
         {
           "name": "tiny-aya-global",
           "status": "operational"
+        },
+        {
+          "name": "tiny-aya-earth",
+          "status": "operational"
+        },
+        {
+          "name": "tiny-aya-fire",
+          "status": "operational"
+        },
+        {
+          "name": "tiny-aya-water",
+          "status": "operational"
+        },
+        {
+          "name": "Docs",
+          "status": "operational"
+        },
+        {
+          "name": "Infrastructure",
+          "status": "operational"
+        },
+        {
+          "name": "Playground",
+          "status": "operational"
+        },
+        {
+          "name": "Website",
+          "status": "operational"
         }
       ],
       "incidents": [],
       "updatedAt": "2026-09-01T15:46:17Z",
-      "fetchedAt": "2026-12-16T22:37:51.534Z"
+      "fetchedAt": "2026-12-21T21:14:46.904Z"
     },
     {
       "id": "status-mistral",
@@ -348,11 +367,59 @@
         {
           "name": "Deep Research",
           "status": "operational"
+        },
+        {
+          "name": "Agent",
+          "status": "operational"
+        },
+        {
+          "name": "Dots",
+          "status": "operational"
+        },
+        {
+          "name": "Space",
+          "status": "operational"
+        },
+        {
+          "name": "Sites",
+          "status": "operational"
+        },
+        {
+          "name": "Plugins",
+          "status": "operational"
+        },
+        {
+          "name": "Codex on Web",
+          "status": "operational"
+        },
+        {
+          "name": "Codex API",
+          "status": "operational"
+        },
+        {
+          "name": "CLI",
+          "status": "operational"
+        },
+        {
+          "name": "VS Code extension",
+          "status": "operational"
+        },
+        {
+          "name": "FedRAMP",
+          "status": "operational"
+        },
+        {
+          "name": "Ads Manager",
+          "status": "operational"
+        },
+        {
+          "name": "Ads API",
+          "status": "operational"
         }
       ],
       "incidents": [],
       "updatedAt": "2026-12-10T17:49:04Z",
-      "fetchedAt": "2026-12-18T22:18:51.194Z"
+      "fetchedAt": "2026-12-21T21:14:46.904Z"
     },
     {
       "id": "status-perplexity",
