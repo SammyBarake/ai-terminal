@@ -1,23 +1,23 @@
 {
   "source": "epoch-benchmarks",
-  "fetchedAt": "2026-12-20T09:27:57.413Z",
+  "fetchedAt": "2026-12-21T10:42:36.495Z",
   "benchmarks": {
-    "gpqa_diamond": 358,
+    "gpqa_diamond": 360,
     "math_level_5": 108,
     "swe_bench_verified": 35,
-    "otis_mock_aime_2024_2025": 336,
+    "otis_mock_aime_2024_2025": 338,
     "frontiermath": 101,
     "frontiermath_tier_4": 72,
-    "frontiermath_tiers_1_3_v2": 141,
-    "frontiermath_tier_4_v2": 97,
+    "frontiermath_tiers_1_3_v2": 143,
+    "frontiermath_tier_4_v2": 99,
     "ebr_bench": 40,
-    "simpleqa_verified": 120,
-    "chess_puzzles": 183,
+    "simpleqa_verified": 122,
+    "chess_puzzles": 184,
     "precision_chess": 30,
-    "mystery_game_puzzles": 164,
+    "mystery_game_puzzles": 166,
     "mirrorcode": 55,
     "frontiermath_erdos": 22,
-    "furniture_assembly": 53,
+    "furniture_assembly": 54,
     "spireclimb": 19,
     "spireclimb_sts1_a20_heart": 19,
     "spireclimb_sts2_a10": 19,
@@ -100,6 +100,44 @@
     {
       "benchmark": "epoch:gpqa_diamond",
       "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "organization": "Meta AI",
+      "score": 0.8901515151515151,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.019250256089131394,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:gpqa_diamond",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "organization": "Meta AI",
+      "score": 0.9027777777777778,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.018302278393865574,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:gpqa_diamond",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-flash_max",
       "organization": "Mistral AI,Nvidia",
       "score": 0.9362373737373737,
@@ -111,7 +149,7 @@
       "extra": {
         "stderr": 0.014031275124671328,
         "trainingComputeFlop": 4.34e+24,
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -6818,7 +6856,7 @@
       "extra": {
         "stderr": 0.02107317439394748,
         "trainingComputeFlop": 401915904000000000000,
-        "country": "United States of America,China",
+        "country": "China,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -9619,6 +9657,44 @@
     {
       "benchmark": "epoch:otis_mock_aime_2024_2025",
       "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "organization": "Meta AI",
+      "score": 0.9916666666666667,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.006154574548966636,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:otis_mock_aime_2024_2025",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "organization": "Meta AI",
+      "score": 0.9944444444444445,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.0038834738634418433,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:otis_mock_aime_2024_2025",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-flash_max",
       "organization": "Mistral AI,Nvidia",
       "score": 1,
@@ -9630,7 +9706,7 @@
       "extra": {
         "stderr": 0,
         "trainingComputeFlop": 4.34e+24,
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -19290,6 +19366,44 @@
     {
       "benchmark": "epoch:frontiermath_tiers_1_3_v2",
       "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "organization": "Meta AI",
+      "score": 0.6877192982456141,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.027499133473298815,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:frontiermath_tiers_1_3_v2",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "organization": "Meta AI",
+      "score": 0.7473684210526316,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.0257841025556124,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:frontiermath_tiers_1_3_v2",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-flash_max",
       "organization": "Mistral AI,Nvidia",
       "score": 0.8210526315789474,
@@ -19301,7 +19415,7 @@
       "extra": {
         "stderr": 0.02274515950332741,
         "trainingComputeFlop": 4.34e+24,
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -21969,6 +22083,44 @@
     {
       "benchmark": "epoch:frontiermath_tier_4_v2",
       "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "organization": "Meta AI",
+      "score": 0.43902439024390244,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.07846686801046544,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:frontiermath_tier_4_v2",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "organization": "Meta AI",
+      "score": 0.4878048780487805,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.07903342315131537,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:frontiermath_tier_4_v2",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-flash_max",
       "organization": "Mistral AI,Nvidia",
       "score": 0.5609756097560976,
@@ -21980,7 +22132,7 @@
       "extra": {
         "stderr": 0.07846686801046543,
         "trainingComputeFlop": 4.34e+24,
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -24572,6 +24724,44 @@
     {
       "benchmark": "epoch:simpleqa_verified",
       "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "organization": "Meta AI",
+      "score": 0.118,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.010206869264381718,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:simpleqa_verified",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "organization": "Meta AI",
+      "score": 0.125,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.010463483381956722,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:simpleqa_verified",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-flash_max",
       "organization": "Mistral AI,Nvidia",
       "score": 0.296,
@@ -24583,7 +24773,7 @@
       "extra": {
         "stderr": 0.01444273494157504,
         "trainingComputeFlop": 4.34e+24,
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -26843,6 +27033,25 @@
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": 0.010169287802713343,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:chess_puzzles",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_high",
+      "organization": "Meta AI",
+      "score": 0.35,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.047937248544110224,
         "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,
@@ -30899,6 +31108,44 @@
     {
       "benchmark": "epoch:mystery_game_puzzles",
       "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_high",
+      "organization": "Meta AI",
+      "score": 0.19,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.039427724440366255,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:mystery_game_puzzles",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "organization": "Meta AI",
+      "score": 0.17,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.03775251680686369,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:mystery_game_puzzles",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-flash_max",
       "organization": "Mistral AI,Nvidia",
       "score": 0.37,
@@ -30910,7 +31157,7 @@
       "extra": {
         "stderr": 0.048523658709390974,
         "trainingComputeFlop": 4.34e+24,
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -35469,6 +35716,25 @@
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": 0,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:furniture_assembly",
+      "source": "epoch-benchmarks",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "organization": "Meta AI",
+      "score": 0.325,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-19",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.06039535470594156,
         "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,

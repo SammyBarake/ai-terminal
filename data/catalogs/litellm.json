@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-20T09:27:57.171Z",
+  "fetchedAt": "2026-12-21T10:42:36.299Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -202627,6 +202627,58 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "mischief-1/image-to-video",
+      "creator": "mischief-1",
+      "slug": "image-to-video",
+      "name": "image-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/tbc/mischief/mischief-1/image-to-video"
+    },
+    {
+      "id": "mischief-2/image-to-video",
+      "creator": "mischief-2",
+      "slug": "image-to-video",
+      "name": "image-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video"
     }
   ],
   "prices": [
