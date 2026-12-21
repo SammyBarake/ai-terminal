@@ -2,7 +2,7 @@
   "consecutiveFailures": 0,
   "hash": "d6f4147f592997acc115e15fa686bbfd08feec6d666dc57da72c5edc210f9174",
   "bytes": 5098,
-  "fetchedAt": "2026-12-20T23:48:18.399Z",
+  "fetchedAt": "2026-12-21T04:20:21.763Z",
   "lastChangedAt": "2026-12-18T22:18:51.194Z",
   "lastStatus": 200,
   "finalUrl": "https://status.openai.com/api/v2/summary.json",

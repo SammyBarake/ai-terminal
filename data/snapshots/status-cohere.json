@@ -2,7 +2,7 @@
   "consecutiveFailures": 0,
   "hash": "5381c59827db5ea9b4ec0eb31a7e0fba4fb3fc82a9f1f5e86144fea846331475",
   "bytes": 7409,
-  "fetchedAt": "2026-12-20T23:48:18.399Z",
+  "fetchedAt": "2026-12-21T04:20:21.763Z",
   "lastChangedAt": "2026-12-16T22:37:51.534Z",
   "lastStatus": 200,
   "finalUrl": "https://status.cohere.com/api/v2/summary.json",
