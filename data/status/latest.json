@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:20:32.575Z",
+  "generatedAt": "2026-12-21T12:12:17.310Z",
   "pages": [
     {
       "id": "status-claude",
@@ -55,8 +55,8 @@
           "url": "https://stspg.io/l42xrw8rf59h"
         }
       ],
-      "updatedAt": "2026-12-21T03:59:48.793Z",
-      "fetchedAt": "2026-12-21T04:20:21.762Z"
+      "updatedAt": "2026-12-21T11:59:30.823Z",
+      "fetchedAt": "2026-12-21T12:11:59.576Z"
     },
     {
       "id": "status-cohere",

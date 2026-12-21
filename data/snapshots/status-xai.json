@@ -1,12 +1,12 @@
 {
   "consecutiveFailures": 0,
-  "hash": "c26cbd6a63cc5eb79772b75169b11a472e05f64f79531df306a613383b3aee05",
-  "bytes": 183199,
-  "fetchedAt": "2026-12-21T04:20:22.085Z",
-  "lastChangedAt": "2026-12-21T04:20:22.085Z",
+  "hash": "3ea8f5e88c46341bc79f050b1b6a8b9cee3247844656e5b0bae1a7ddc2363e87",
+  "bytes": 187503,
+  "fetchedAt": "2026-12-21T12:11:59.836Z",
+  "lastChangedAt": "2026-12-21T12:11:59.836Z",
   "lastStatus": 200,
   "finalUrl": "https://status.x.ai/feed.xml",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "100 items (capped from 158)"
+  "lastSummary": "100 items (capped from 162)"
 }
