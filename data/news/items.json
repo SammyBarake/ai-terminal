@@ -1,7 +1,199 @@
 {
-  "generatedAt": "2026-12-22T02:49:53.511Z",
-  "count": 2646,
+  "generatedAt": "2026-12-22T09:53:51.457Z",
+  "count": 2672,
   "items": [
+    {
+      "id": "b918c4abc363922d",
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "publishedAt": "2026-12-22T09:40:04.000Z",
+      "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny s…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-22T09:53:49.518Z"
+    },
+    {
+      "id": "2c128d689327e9f3",
+      "title": "rust-v0.180.0-alpha.25",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25",
+      "publishedAt": "2026-12-22T09:17:34.000Z",
+      "summary": "Release 0.180.0-alpha.25",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-22T09:53:49.131Z"
+    },
+    {
+      "id": "e3dede5d96780aa3",
+      "title": "b13602",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602",
+      "publishedAt": "2026-12-22T08:59:34.000Z",
+      "summary": "llama : accept ACCEL devices for CPU layers in the fused op probe ( #3 …",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-22T09:53:47.997Z"
+    },
+    {
+      "id": "39c350a01389a18e",
+      "title": "b13599",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+      "publishedAt": "2026-12-22T08:52:28.000Z",
+      "summary": "vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs ( #34423 ) vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs clean up code and comments, add mask flag to xe fa key Co-authored-by: Ruben Ortlam rortlam@redhat.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85065140 macOS/iOS: macOS Apple Silicon (arm64) macOS…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-22T09:53:47.997Z"
+    },
+    {
+      "id": "5af37a8e458cd62b",
+      "title": "0.180.0-alpha.24",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24",
+      "publishedAt": "2026-12-22T08:49:42.000Z",
+      "summary": "Release 0.180.0-alpha.24",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-22T09:53:49.131Z"
+    },
+    {
+      "id": "432afe43566e9133",
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "publishedAt": "2026-12-22T08:32:23.000Z",
+      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The a…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-22T09:53:49.518Z"
+    },
+    {
+      "id": "02b9f4b39f86caa0",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "publishedAt": "2026-12-22T08:25:09.000Z",
+      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI age…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-22T09:53:49.518Z"
+    },
+    {
+      "id": "ade16f0a0f4c0e2c",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "link": "https://news.ycombinator.com/item?id=51002983",
+      "publishedAt": "2026-12-22T07:34:38.000Z",
+      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 267 # Comments: 33",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
+      "id": "6975160d91df3570",
+      "title": "0.180.0-alpha.23",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23",
+      "publishedAt": "2026-12-22T07:26:42.000Z",
+      "summary": "Release 0.180.0-alpha.23",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-22T09:53:49.131Z"
+    },
+    {
+      "id": "2fa25b91a2494a86",
+      "title": "2.1.355",
+      "link": "https://code.claude.com/docs/en/changelog#2-1-355",
+      "publishedAt": "2026-12-22T06:10:10.000Z",
+      "summary": "Bug fixes and reliability improvements",
+      "publisher": "Claude Code changelog",
+      "feedId": "claude-code-changelog",
+      "category": "releases",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-22T09:53:47.636Z"
+    },
+    {
+      "id": "672c5f70d1b4871e",
+      "title": "b13598",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598",
+      "publishedAt": "2026-12-22T06:03:17.000Z",
+      "summary": "metal : remove MetalKit framework from ggml-metal ( #34287 ) This commit removes the MetalKit framework from the ggml-metal backend. The motivation for this is that nothing from MetalKit is used in the backend as far as I can tell. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85004263 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64,…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-22T09:53:47.997Z"
+    },
+    {
+      "id": "65c41a0345c644b7",
+      "title": "v2.1.355",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "publishedAt": "2026-12-22T05:55:45.000Z",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "publisher": "Claude Code releases",
+      "feedId": "gh-claude-code",
+      "category": "releases",
+      "licence": "GitHub Atom feed",
+      "fetchedAt": "2026-12-22T09:53:48.910Z"
+    },
+    {
+      "id": "6904a7a53ff57730",
+      "title": "0.180.0-alpha.22",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22",
+      "publishedAt": "2026-12-22T05:18:53.000Z",
+      "summary": "Release 0.180.0-alpha.22",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-22T09:53:49.131Z"
+    },
+    {
+      "id": "0bdc59e600632974",
+      "title": "b13597",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13597",
+      "publishedAt": "2026-12-22T04:29:44.000Z",
+      "summary": "cuda : tile ssm_conv_state fusion along tokens for prompt batches ( #34386 ) Assisted-by: YouCoded Assistant Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84975031 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.0…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-22T09:53:47.997Z"
+    },
+    {
+      "id": "d0206d91b19160f0",
+      "title": "0.180.0-alpha.21",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
+      "publishedAt": "2026-12-22T03:51:01.000Z",
+      "summary": "Release 0.180.0-alpha.21",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-22T02:49:44.848Z"
+    },
+    {
+      "id": "ed7d83a3e183d73f",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "publishedAt": "2026-12-22T03:33:41.000Z",
+      "summary": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 244 # Comments: 70",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
     {
       "id": "ce3b003064f8bb59",
       "title": "b13595",
@@ -27,6 +219,30 @@
       "fetchedAt": "2026-12-22T02:49:44.040Z"
     },
     {
+      "id": "b05bdd40558c00d9",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "publishedAt": "2026-12-22T02:25:42.000Z",
+      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 424 # Comments: 66",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
+      "id": "96f96d7a9be31ce7",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 657 # Comments: 273",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
       "id": "751c5bcbf652ee37",
       "title": "b13593",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593",
@@ -49,18 +265,6 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-22T02:49:44.040Z"
-    },
-    {
-      "id": "d0206d91b19160f0",
-      "title": "rust-v0.180.0-alpha.21",
-      "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
-      "publishedAt": "2026-12-22T01:48:26.000Z",
-      "summary": "Release 0.180.0-alpha.21",
-      "publisher": "OpenAI Codex releases",
-      "feedId": "gh-codex",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence Apache-2.0",
-      "fetchedAt": "2026-12-22T02:49:44.848Z"
     },
     {
       "id": "57b40275760cbd80",
@@ -135,6 +339,18 @@
       "fetchedAt": "2026-12-22T02:49:44.040Z"
     },
     {
+      "id": "9a183244051d1140",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publishedAt": "2026-12-22T00:09:39.000Z",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 445 # Comments: 70",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
       "id": "ca9981bc4abb686b",
       "title": "Quoting Artificial Analysis",
       "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -157,6 +373,18 @@
       "category": "news",
       "licence": "Author blog; headline + link",
       "fetchedAt": "2026-12-22T02:49:45.431Z"
+    },
+    {
+      "id": "c342f0a6c6e21eed",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "link": "https://iacr.org/policy/ai_statement.html",
+      "publishedAt": "2026-12-21T22:56:11.000Z",
+      "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 85 # Comments: 20",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
     },
     {
       "id": "84058a21534a4a7e",
@@ -303,6 +531,18 @@
       "fetchedAt": "2026-12-21T21:14:50.112Z"
     },
     {
+      "id": "02e54d37b8e93b47",
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "link": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "publishedAt": "2026-12-21T20:35:49.000Z",
+      "summary": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 51 # Comments: 3",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
       "id": "45117b477d11742d",
       "title": "Robots build solar farms as US solar power growth faces labor shortage",
       "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
@@ -375,6 +615,18 @@
       "fetchedAt": "2026-12-21T21:14:50.112Z"
     },
     {
+      "id": "7535751bf63c3069",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "link": "https://commontraces.org/",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 741 # Comments: 248",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
       "id": "be5619b9aa4dd449",
       "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
       "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
@@ -397,6 +649,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed",
       "fetchedAt": "2026-12-21T21:14:49.524Z"
+    },
+    {
+      "id": "663a68b57b328d70",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "link": "https://claude.com/resources/articles/claude-3d-builds",
+      "publishedAt": "2026-12-21T19:34:45.000Z",
+      "summary": null,
+      "publisher": "Claude Blog",
+      "feedId": "claude-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-22T09:53:46.695Z"
     },
     {
       "id": "a23f712a951e9810",
@@ -663,6 +927,18 @@
       "fetchedAt": "2026-12-21T21:14:49.890Z"
     },
     {
+      "id": "735d4333ecdf511c",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "publishedAt": "2026-12-21T16:49:21.000Z",
+      "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 88 # Comments: 111",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
       "id": "d4349500c7976d10",
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
@@ -771,6 +1047,18 @@
       "fetchedAt": "2026-12-21T21:14:49.890Z"
     },
     {
+      "id": "b6b97c6b58a41698",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "link": "https://simmsreeve.com/blog/lucky/",
+      "publishedAt": "2026-12-21T14:47:45.000Z",
+      "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 891 # Comments: 461",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
+    },
+    {
       "id": "cbd0373b0ea97b61",
       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -829,6 +1117,18 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-21T21:14:47.210Z"
+    },
+    {
+      "id": "31d7ef414e439e61",
+      "title": "OpenAI Voyager",
+      "link": "https://openai.com/index/voyager/",
+      "publishedAt": "2026-12-21T13:58:01.000Z",
+      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 624 # Comments: 410",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
     },
     {
       "id": "9187564b1a6e21fc",
@@ -913,6 +1213,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-21T12:12:01.729Z"
+    },
+    {
+      "id": "46813bf9ac272aee",
+      "title": "Epic Games prohibits AI models to train on their content",
+      "link": "https://legal.epicgames.com/epicgames/tos/preview",
+      "publishedAt": "2026-12-21T09:38:13.000Z",
+      "summary": "Article URL: https://legal.epicgames.com/epicgames/tos/preview Comments URL: https://news.ycombinator.com/item?id=50988148 Points: 63 # Comments: 65",
+      "publisher": "Hacker News (AI keywords, 50+ points)",
+      "feedId": "hn-ai",
+      "category": "news",
+      "licence": "HN API MIT; hnrss MIT",
+      "fetchedAt": "2026-12-22T09:53:49.140Z"
     },
     {
       "id": "63dc2a655cc16717",
@@ -4651,7 +4963,7 @@
       "title": "Anthropic designed Rattle to prevent ML research",
       "link": "https://twitter.com/macintogdev/status/2134722652149358923",
       "publishedAt": "2026-12-21T03:09:08.000Z",
-      "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 70 # Comments: 24",
+      "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 304 # Comments: 99",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -4660,10 +4972,10 @@
     },
     {
       "id": "321515851125b840",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "publishedAt": "2026-12-21T01:58:31.000Z",
-      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 87 # Comments: 38",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 329 # Comments: 221",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -4675,7 +4987,7 @@
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "publishedAt": "2026-12-21T01:45:19.000Z",
-      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 95 # Comments: 53",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 136",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -4687,7 +4999,7 @@
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "publishedAt": "2026-12-21T01:30:52.000Z",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 200 # Comments: 40",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 566 # Comments: 130",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -4711,7 +5023,7 @@
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "publishedAt": "2026-12-21T00:50:08.000Z",
-      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 291 # Comments: 149",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 579 # Comments: 277",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -4735,7 +5047,7 @@
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "publishedAt": "2026-12-21T00:41:17.000Z",
-      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 294 # Comments: 84",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -4915,7 +5227,7 @@
       "title": "Goodbye, Anthropic",
       "link": "https://verne.sh/goodbye-anthropic/",
       "publishedAt": "2026-12-20T23:50:36.000Z",
-      "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 580 # Comments: 280",
+      "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1742 # Comments: 906",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",
@@ -5227,7 +5539,7 @@
       "title": "Ask HN: Future of AI?",
       "link": "https://news.ycombinator.com/item?id=50977135",
       "publishedAt": "2026-12-20T14:12:38.000Z",
-      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 167 # Comments: 359",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 182 # Comments: 421",
       "publisher": "Hacker News (AI keywords, 50+ points)",
       "feedId": "hn-ai",
       "category": "news",

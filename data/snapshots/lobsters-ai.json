@@ -1,10 +1,10 @@
 {
   "consecutiveFailures": 0,
-  "etag": "\"dnqx32hk2ume-csu-gzip\"",
-  "lastModified": "Tue, 22 Dec 2026 02:48:10 GMT",
+  "etag": "\"dnr64kafsgib-csu-gzip\"",
+  "lastModified": "Tue, 22 Dec 2026 09:53:17 GMT",
   "hash": "78061ac44ba49aedde134878e7b8c929ae67fee47ce7a4aa7dc76771ea52730c",
   "bytes": 16590,
-  "fetchedAt": "2026-12-22T02:49:45.027Z",
+  "fetchedAt": "2026-12-22T09:53:49.293Z",
   "lastChangedAt": "2026-12-21T21:14:49.882Z",
   "lastStatus": 200,
   "finalUrl": "https://lobste.rs/t/ai.rss",
