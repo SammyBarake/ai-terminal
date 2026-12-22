@@ -1,6 +1,6 @@
 {
   "source": "sec-edgar",
-  "fetchedAt": "2026-12-21T10:42:37.098Z",
+  "fetchedAt": "2026-12-22T10:21:16.946Z",
   "profiles": [
     {
       "id": "nvidia",
@@ -233,7 +233,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "microsoft",
@@ -466,7 +466,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "alphabet",
@@ -705,7 +705,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "meta",
@@ -940,7 +940,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "amazon",
@@ -1173,7 +1173,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "apple",
@@ -1406,7 +1406,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "oracle",
@@ -1641,7 +1641,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "amd",
@@ -1874,7 +1874,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002488&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     },
     {
       "id": "broadcom",
@@ -2107,7 +2107,7 @@
         }
       ],
       "atomFeed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=8-K&dateb=&owner=include&count=40&output=atom",
-      "fetchedAt": "2026-12-21T10:42:37.098Z"
+      "fetchedAt": "2026-12-22T10:21:16.946Z"
     }
   ]
 }

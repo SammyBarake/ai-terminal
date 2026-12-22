@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-21T10:42:36.299Z",
+  "fetchedAt": "2026-12-22T10:21:16.457Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -1951,6 +1951,62 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/claude-opus-5.5-batch"
     },
     {
+      "id": "anthropic/claude-opus-5.6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/claude-opus-5.6"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6-batch",
+      "creator": "anthropic",
+      "slug": "claude-opus-5.6-batch",
+      "name": "Claude Opus 5.6 (Batch)",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/claude-opus-5.6-batch"
+    },
+    {
       "id": "anthropic/claude-sonnet-4.5",
       "creator": "anthropic",
       "slug": "claude-sonnet-4.5",
@@ -2145,6 +2201,62 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/claude-sonnet-5.5-batch"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/claude-sonnet-5.6"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6-batch",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5.6-batch",
+      "name": "Claude Sonnet 5.6 (Batch)",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/claude-sonnet-5.6-batch"
     },
     {
       "id": "assemblyai/stt-3.7",
@@ -3436,6 +3548,162 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/laya"
     },
     {
+      "id": "deepgram/aura-2",
+      "creator": "deepgram",
+      "slug": "aura-2",
+      "name": "Aura-2",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "audio"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/aura-2"
+    },
+    {
+      "id": "deepgram/flux-general-en",
+      "creator": "deepgram",
+      "slug": "flux-general-en",
+      "name": "Flux General (English)",
+      "kind": "image",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/flux-general-en"
+    },
+    {
+      "id": "deepgram/flux-general-multi",
+      "creator": "deepgram",
+      "slug": "flux-general-multi",
+      "name": "Flux General (Multilingual)",
+      "kind": "image",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/flux-general-multi"
+    },
+    {
+      "id": "deepgram/flux-tts",
+      "creator": "deepgram",
+      "slug": "flux-tts",
+      "name": "Flux TTS",
+      "kind": "image",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "audio"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/flux-tts"
+    },
+    {
+      "id": "amazon/nova-3",
+      "creator": "amazon",
+      "slug": "nova-3",
+      "name": "Nova-3",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/nova-3"
+    },
+    {
+      "id": "amazon/nova-3-medical",
+      "creator": "amazon",
+      "slug": "nova-3-medical",
+      "name": "Nova-3 Medical",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/nova-3-medical"
+    },
+    {
       "id": "deepseek/deepseek-r1",
       "creator": "deepseek",
       "slug": "deepseek-r1",
@@ -3834,6 +4102,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/deepseek-v4.1-flash-1214-fast"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214-ultrafast",
+      "name": "DeepSeek V4.1 Flash 1214 Ultrafast",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/deepseek-v4.1-flash-1214-ultrafast"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-fast",
@@ -8371,6 +8666,58 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/voxtral-mini-transcribe-3"
     },
     {
+      "id": "mistral/voxtral-mini-transcribe-3.1",
+      "creator": "mistral",
+      "slug": "voxtral-mini-transcribe-3.1",
+      "name": "Voxtral Mini Transcribe 3.1",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/voxtral-mini-transcribe-3.1"
+    },
+    {
+      "id": "mistral/voxtral-mini-transcribe-realtime-3.1",
+      "creator": "mistral",
+      "slug": "voxtral-mini-transcribe-realtime-3.1",
+      "name": "Voxtral Mini Transcribe Realtime 3.1",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/voxtral-mini-transcribe-realtime-3.1"
+    },
+    {
       "id": "mistral/voxtral-mini-tts-3",
       "creator": "mistral",
       "slug": "voxtral-mini-tts-3",
@@ -8397,6 +8744,32 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/voxtral-mini-tts-3"
     },
     {
+      "id": "mistral/voxtral-mini-tts-3.1",
+      "creator": "mistral",
+      "slug": "voxtral-mini-tts-3.1",
+      "name": "Voxtral Mini TTS 3.1",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "audio"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/voxtral-mini-tts-3.1"
+    },
+    {
       "id": "mistral/voxtral-small-transcribe-3",
       "creator": "mistral",
       "slug": "voxtral-small-transcribe-3",
@@ -8421,6 +8794,32 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/voxtral-small-transcribe-3"
+    },
+    {
+      "id": "mistral/voxtral-small-transcribe-3.1",
+      "creator": "mistral",
+      "slug": "voxtral-small-transcribe-3.1",
+      "name": "Voxtral Small Transcribe 3.1",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/voxtral-small-transcribe-3.1"
     },
     {
       "id": "mixedbread/toast-1",
@@ -11244,6 +11643,34 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/gpt-live-1.1"
     },
     {
+      "id": "openai/gpt-live-1.2",
+      "creator": "openai",
+      "slug": "gpt-live-1.2",
+      "name": "GPT-Live 1.2",
+      "kind": "other",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-18",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text",
+        "audio"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/gpt-live-1.2"
+    },
+    {
       "id": "openai/gpt-live-transcribe",
       "creator": "openai",
       "slug": "gpt-live-transcribe",
@@ -12812,6 +13239,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/subq-savant-1.4"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "creator": "subquadratic",
+      "slug": "subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 4194304,
+      "maxOutput": 4194304,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/subq-savant-1.5"
     },
     {
       "id": "subquadratic/subq-snap-1.3",
@@ -15614,6 +16068,32 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "anthropic/claude-opus-5.6",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "anthropic/claude-opus-5.6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5.6-batch",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "anthropic/claude-opus-5.6-batch",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "anthropic/claude-sonnet-4.5",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -15696,6 +16176,32 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "anthropic/claude-sonnet-5.5-batch",
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": 1.25,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5.6",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "anthropic/claude-sonnet-5.6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5.6-batch",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "anthropic/claude-sonnet-5.6-batch",
       "inputPerM": 1,
       "outputPerM": 5,
       "cacheReadPerM": 0.05,
@@ -15939,6 +16445,58 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "deepgram/aura-2",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "deepgram/aura-2",
+      "inputPerM": 30,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "deepgram/flux-tts",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "deepgram/flux-tts",
+      "inputPerM": 45,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "amazon/nova-3",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "deepgram/nova-3",
+      "inputPerM": 0,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "amazon/nova-3-medical",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "deepgram/nova-3-medical",
+      "inputPerM": 0,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "deepseek/deepseek-r1",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -16128,6 +16686,19 @@
       "inputPerM": 0.5,
       "outputPerM": 2,
       "cacheReadPerM": 0.01,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+      "inputPerM": 0.375,
+      "outputPerM": 1.5,
+      "cacheReadPerM": 0.0075,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17967,11 +18538,37 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "mistral/voxtral-mini-transcribe-3.1",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "mistral/voxtral-mini-transcribe-3.1",
+      "inputPerM": 0,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "mistral/voxtral-mini-tts-3",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "mistral/voxtral-mini-tts-3",
-      "inputPerM": 16,
+      "inputPerM": 13,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "mistral/voxtral-mini-tts-3.1",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "mistral/voxtral-mini-tts-3.1",
+      "inputPerM": 13,
       "outputPerM": null,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -17984,6 +18581,19 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "mistral/voxtral-small-transcribe-3",
+      "inputPerM": 0,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "mistral/voxtral-small-transcribe-3.1",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "mistral/voxtral-small-transcribe-3.1",
       "inputPerM": 0,
       "outputPerM": null,
       "cacheReadPerM": null,
@@ -19908,6 +20518,19 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "subquadratic/subq-savant-1.4",
+      "inputPerM": 0.05,
+      "outputPerM": 0.25,
+      "cacheReadPerM": 0.005,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "subquadratic/subq-savant-1.5",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "subquadratic/subq-savant-1.5",
       "inputPerM": 0.05,
       "outputPerM": 0.25,
       "cacheReadPerM": 0.005,

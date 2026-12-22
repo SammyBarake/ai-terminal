@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-21T10:42:36.299Z",
+  "fetchedAt": "2026-12-22T10:21:16.457Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -19153,7 +19153,7 @@
       "reasoning": true,
       "toolCall": true,
       "deprecationDate": "2026-11-30",
-      "successor": "claude-sonnet-5-5",
+      "successor": "claude-sonnet-5-6",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
     },
     {
@@ -19181,7 +19181,7 @@
       "reasoning": true,
       "toolCall": true,
       "deprecationDate": "2026-11-30",
-      "successor": "claude-sonnet-5-5",
+      "successor": "claude-sonnet-5-6",
       "sourceUrl": "https://docs.anthropic.com/en/docs/about-claude/pricing"
     },
     {
@@ -19347,7 +19347,7 @@
       "reasoning": true,
       "toolCall": true,
       "deprecationDate": "2027-01-22",
-      "successor": "claude-opus-5-5",
+      "successor": "claude-opus-5-6",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
     },
     {
@@ -19375,7 +19375,7 @@
       "reasoning": true,
       "toolCall": true,
       "deprecationDate": "2027-01-22",
-      "successor": "claude-opus-5-5",
+      "successor": "claude-opus-5-6",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
     },
     {
@@ -44654,6 +44654,33 @@
       "sourceUrl": "https://api.friendli.ai/serverless/v1/models"
     },
     {
+      "id": "zhipu/glm-5.4",
+      "creator": "zhipu",
+      "slug": "glm-5.4",
+      "name": "glm-5.4",
+      "kind": "chat",
+      "hostedBy": [
+        "friendliai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.friendli.ai/serverless/v1/models"
+    },
+    {
       "id": "text-completion-openai/ft:babbage-002",
       "creator": "text-completion-openai",
       "slug": "ft:babbage-002",
@@ -61968,7 +61995,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": null,
+      "maxOutput": 131072,
       "inputModalities": [
         "text"
       ],
@@ -78321,7 +78348,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78347,7 +78374,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78373,7 +78400,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78399,7 +78426,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78425,7 +78452,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78451,7 +78478,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78477,7 +78504,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78503,7 +78530,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78529,7 +78556,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78555,7 +78582,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78581,7 +78608,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78607,7 +78634,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78633,7 +78660,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78659,7 +78686,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78685,7 +78712,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78789,7 +78816,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -78893,7 +78920,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -78919,7 +78946,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -78945,7 +78972,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -78971,7 +78998,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -78997,7 +79024,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79023,7 +79050,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79049,7 +79076,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79075,7 +79102,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79101,7 +79128,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79127,7 +79154,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79153,7 +79180,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79571,7 +79598,7 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79597,7 +79624,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -79623,7 +79650,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -79716,7 +79743,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
+      "contextWindow": 1048576,
       "maxOutput": 1048576,
       "inputModalities": [
         "text"
@@ -85271,6 +85298,62 @@
       "sourceUrl": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
     },
     {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "vertex_ai-anthropic_models"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cloud.google.com/model-garden/partner-models/pricing"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6@default",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6@default",
+      "name": "claude-opus-5-6@default",
+      "kind": "chat",
+      "hostedBy": [
+        "vertex_ai-anthropic_models"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cloud.google.com/model-garden/partner-models/pricing"
+    },
+    {
       "id": "anthropic/claude-opus-4-8",
       "creator": "anthropic",
       "slug": "claude-opus-4-8",
@@ -88328,7 +88411,7 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": null,
-      "deprecationDate": "2027-01-11",
+      "deprecationDate": "2026-12-21",
       "successor": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
     },
@@ -114870,7 +114953,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://www.together.ai/pricing"
     },
@@ -125108,6 +125191,141 @@
       "sourceUrl": "https://docs.typesafe.ai/models"
     },
     {
+      "id": "eevo/eevo-1",
+      "creator": "eevo",
+      "slug": "eevo-1",
+      "name": "eevo-1",
+      "kind": "other",
+      "hostedBy": [
+        "eevo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 73728,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://eevo.io/docs/reference/models-pricing"
+    },
+    {
+      "id": "eevo/eevo-1.1",
+      "creator": "eevo",
+      "slug": "eevo-1.1",
+      "name": "eevo-1.1",
+      "kind": "other",
+      "hostedBy": [
+        "eevo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 16384,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://eevo.io/docs/reference/models-pricing"
+    },
+    {
+      "id": "eevo/eevo-1.2",
+      "creator": "eevo",
+      "slug": "eevo-1.2",
+      "name": "eevo-1.2",
+      "kind": "other",
+      "hostedBy": [
+        "eevo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 73728,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://eevo.io/docs/reference/models-pricing"
+    },
+    {
+      "id": "eevo/eevo-1.3",
+      "creator": "eevo",
+      "slug": "eevo-1.3",
+      "name": "eevo-1.3",
+      "kind": "other",
+      "hostedBy": [
+        "eevo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 73728,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://eevo.io/docs/reference/models-pricing"
+    },
+    {
+      "id": "eevo/eevo-1.4",
+      "creator": "eevo",
+      "slug": "eevo-1.4",
+      "name": "eevo-1.4",
+      "kind": "other",
+      "hostedBy": [
+        "eevo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 73728,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://eevo.io/docs/reference/models-pricing"
+    },
+    {
       "id": "eu_jev/eu-jeff-1.0.0",
       "creator": "eu_jev",
       "slug": "eu-jeff-1.0.0",
@@ -125263,8 +125481,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-30",
+      "successor": "moonshotai.kimi-k3.1",
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
@@ -125290,8 +125508,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-30",
+      "successor": "global.moonshotai.kimi-k3.1",
       "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
     },
     {
@@ -125343,8 +125561,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-30",
+      "successor": "us.moonshotai.kimi-k3.1",
       "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
     },
     {
@@ -129537,6 +129755,62 @@
       "sourceUrl": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
     },
     {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "vertex_ai-anthropic_models"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cloud.google.com/model-garden/partner-models/pricing"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6@default",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6@default",
+      "name": "claude-sonnet-5-6@default",
+      "kind": "chat",
+      "hostedBy": [
+        "vertex_ai-anthropic_models"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cloud.google.com/model-garden/partner-models/pricing"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash",
       "creator": "deepseek",
       "slug": "deepseek-v4.1-flash",
@@ -130063,8 +130337,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-30",
+      "successor": "global.zai.glm-5.4",
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html"
     },
     {
@@ -130115,8 +130389,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-30",
+      "successor": "us.zai.glm-5.4",
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html"
     },
     {
@@ -130411,8 +130685,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-30",
+      "successor": "in.moonshotai.kimi-k3.1",
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3.md"
     },
     {
@@ -132264,7 +132538,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
+      "contextWindow": 1048576,
       "maxOutput": 1048576,
       "inputModalities": [
         "text",
@@ -133193,7 +133467,7 @@
       "reasoning": true,
       "toolCall": true,
       "deprecationDate": "2027-01-22",
-      "successor": "bedrock/claude_platform/claude-opus-5-5",
+      "successor": "bedrock/claude_platform/claude-opus-5-6",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing"
     },
     {
@@ -133361,7 +133635,7 @@
       "reasoning": true,
       "toolCall": true,
       "deprecationDate": "2026-11-30",
-      "successor": "bedrock/claude_platform/claude-sonnet-5-5",
+      "successor": "bedrock/claude_platform/claude-sonnet-5-6",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing"
     },
     {
@@ -147563,8 +147837,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-12-27",
+      "successor": "fal_ai/vast/eden-live-5b-video",
       "sourceUrl": "https://fal.ai/models/decart/lucy-2-5/realtime"
     },
     {
@@ -147589,8 +147863,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-12-27",
+      "successor": "fal_ai/vast/eden-live-5b-video",
       "sourceUrl": "https://fal.ai/models/decart/lucy-2-6/realtime"
     },
     {
@@ -147615,7 +147889,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2026-12-27",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/decart/lucy-restyle"
     },
@@ -147641,8 +147915,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-12-27",
+      "successor": "fal_ai/vast/eden-live-5b-video",
       "sourceUrl": "https://fal.ai/models/decart/lucy2-vton/realtime"
     },
     {
@@ -154988,7 +155262,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/krea-wan-14b/text-to-video"
     },
@@ -155014,7 +155288,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/krea-wan-14b/video-to-video"
     },
@@ -158279,7 +158553,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-22-vace-fun-a14b/depth"
     },
@@ -158799,8 +159073,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/image-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-i2v-lora"
     },
     {
@@ -158825,8 +159099,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/image-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-pro/image-to-video"
     },
     {
@@ -158851,8 +159125,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/text-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-t2v-lora"
     },
     {
@@ -158877,8 +159151,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max-turbo/image-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-5b/image-to-video"
     },
     {
@@ -158903,8 +159177,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max-turbo/text-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-5b/text-to-video"
     },
     {
@@ -159007,8 +159281,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/insert-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-22-vace-fun-a14b/inpainting"
     },
     {
@@ -159033,8 +159307,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/reframe-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-22-vace-fun-a14b/outpainting"
     },
     {
@@ -159059,8 +159333,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/reframe-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-22-vace-fun-a14b/reframe"
     },
     {
@@ -159190,7 +159464,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-14b"
     },
@@ -159216,7 +159490,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-14b/depth"
     },
@@ -159242,8 +159516,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/insert-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-14b/inpainting"
     },
     {
@@ -159268,8 +159542,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/reframe-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-14b/outpainting"
     },
     {
@@ -159294,7 +159568,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-14b/pose"
     },
@@ -159320,8 +159594,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/reframe-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-14b/reframe"
     },
     {
@@ -159346,7 +159620,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-apps/video-edit"
     },
@@ -159372,8 +159646,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/lip-sync/image-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-14b/speech-to-video"
     },
     {
@@ -159398,8 +159672,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/fal-ai/wan/v2.7/text-to-image",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-5b/text-to-image"
     },
     {
@@ -159425,8 +159699,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/fal-ai/wan/v2.7/edit",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-image"
     },
     {
@@ -159451,8 +159725,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/image-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-video"
     },
     {
@@ -159477,8 +159751,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/image-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-video/lora"
     },
     {
@@ -159503,8 +159777,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/fal-ai/wan/v2.7/text-to-image",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-image"
     },
     {
@@ -159529,8 +159803,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/fal-ai/wan/v2.7/text-to-image",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-image/lora"
     },
     {
@@ -159555,8 +159829,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/text-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-video"
     },
     {
@@ -159581,8 +159855,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/text-to-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-video/lora"
     },
     {
@@ -159607,7 +159881,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/video-to-video"
     },
@@ -161704,7 +161978,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-03",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/creatify/aurora"
     },
@@ -170421,8 +170695,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2027-01-04",
+      "successor": "fal_ai/minimax/h3-max/reframe-video",
       "sourceUrl": "https://fal.ai/models/fal-ai/wan-vace-apps/long-reframe"
     },
     {
@@ -170447,7 +170721,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-14b/animate/move"
     },
@@ -170473,7 +170747,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": null,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://fal.ai/models/fal-ai/wan/v2.2-14b/animate/replace"
     },
@@ -173194,35 +173468,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-    },
-    {
-      "id": "google/gemini-4-helium-eap",
-      "creator": "google",
-      "slug": "gemini-4-helium-eap",
-      "name": "gemini-4-helium-eap",
-      "kind": "chat",
-      "hostedBy": [
-        "gemini"
-      ],
-      "releaseDate": null,
-      "knowledgeCutoff": null,
-      "contextWindow": 1048576,
-      "maxOutput": 1048576,
-      "inputModalities": [
-        "text",
-        "image",
-        "audio",
-        "pdf"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -176527,7 +176772,7 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": "2026-12-18",
+      "deprecationDate": "2027-01-04",
       "successor": null,
       "sourceUrl": "https://api.together.ai/v1/models"
     },
@@ -196961,7 +197206,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
+      "contextWindow": 1048576,
       "maxOutput": 1048576,
       "inputModalities": [
         "text",
@@ -198197,8 +198442,7 @@
       "contextWindow": 922000,
       "maxOutput": 128000,
       "inputModalities": [
-        "text",
-        "image"
+        "text"
       ],
       "outputModalities": [
         "text"
@@ -198224,8 +198468,7 @@
       "contextWindow": 922000,
       "maxOutput": 128000,
       "inputModalities": [
-        "text",
-        "image"
+        "text"
       ],
       "outputModalities": [
         "text"
@@ -198251,8 +198494,7 @@
       "contextWindow": 922000,
       "maxOutput": 128000,
       "inputModalities": [
-        "text",
-        "image"
+        "text"
       ],
       "outputModalities": [
         "text"
@@ -202545,7 +202787,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://docs.dev.runwayml.com/openapi.json"
+      "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
     },
     {
       "id": "alibaba/qwen4-35b-a3b",
@@ -202679,6 +202921,1099 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video"
+    },
+    {
+      "id": "models/ultramarine-1-flash",
+      "creator": "models",
+      "slug": "ultramarine-1-flash",
+      "name": "ultramarine-1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.fireworks.ai/serverless/pricing.md"
+    },
+    {
+      "id": "openai/gpt-6.3-astra-law",
+      "creator": "openai",
+      "slug": "gpt-6.3-astra-law",
+      "name": "gpt-6.3-astra-law",
+      "kind": "chat",
+      "hostedBy": [
+        "openai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "id": "openai/gpt-6.3-astra-law",
+      "creator": "openai",
+      "slug": "gpt-6.3-astra-law",
+      "name": "gpt-6.3-astra-law",
+      "kind": "chat",
+      "hostedBy": [
+        "chatgpt"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "anthropic"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "anthropic"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-east-1/index.json"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json"
+    },
+    {
+      "id": "in/anthropic.claude-sonnet-5-6",
+      "creator": "in",
+      "slug": "anthropic.claude-sonnet-5-6",
+      "name": "anthropic.claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/ap-south-1/index.json"
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "creator": "openai",
+      "slug": "gpt-6.2-cyber",
+      "name": "gpt-6.2-cyber",
+      "kind": "chat",
+      "hostedBy": [
+        "openai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "azure_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5-6",
+      "name": "claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "azure_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models"
+    },
+    {
+      "id": "speridlabs/iris360-dev",
+      "creator": "speridlabs",
+      "slug": "iris360-dev",
+      "name": "iris360-dev",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/speridlabs/iris360-dev"
+    },
+    {
+      "id": "iris360-dev/fast",
+      "creator": "iris360-dev",
+      "slug": "fast",
+      "name": "fast",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/speridlabs/iris360-dev/fast"
+    },
+    {
+      "id": "speridlabs/iris360-pro",
+      "creator": "speridlabs",
+      "slug": "iris360-pro",
+      "name": "iris360-pro",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/speridlabs/iris360-pro"
+    },
+    {
+      "id": "runwayml/muse_video_2",
+      "creator": "runwayml",
+      "slug": "muse_video_2",
+      "name": "muse_video_2",
+      "kind": "video",
+      "hostedBy": [
+        "runwayml"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5.6",
+      "name": "claude-opus-5.6",
+      "kind": "chat",
+      "hostedBy": [
+        "github_copilot"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5.6",
+      "name": "claude-sonnet-5.6",
+      "kind": "chat",
+      "hostedBy": [
+        "github_copilot"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 936000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml"
+    },
+    {
+      "id": "mistral/voxtral-mini-transcribe-3-1",
+      "creator": "mistral",
+      "slug": "voxtral-mini-transcribe-3-1",
+      "name": "voxtral-mini-transcribe-3-1",
+      "kind": "audio",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 65536,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1"
+    },
+    {
+      "id": "mistral/voxtral-mini-transcribe-realtime-3-1",
+      "creator": "mistral",
+      "slug": "voxtral-mini-transcribe-realtime-3-1",
+      "name": "voxtral-mini-transcribe-realtime-3-1",
+      "kind": "audio",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 65536,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1"
+    },
+    {
+      "id": "mistral/voxtral-small-transcribe-3-1",
+      "creator": "mistral",
+      "slug": "voxtral-small-transcribe-3-1",
+      "name": "voxtral-small-transcribe-3-1",
+      "kind": "audio",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 65536,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1"
+    },
+    {
+      "id": "mistral/voxtral-mini-tts-3-1",
+      "creator": "mistral",
+      "slug": "voxtral-mini-tts-3-1",
+      "name": "voxtral-mini-tts-3-1",
+      "kind": "audio",
+      "hostedBy": [
+        "mistral"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 4096,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1"
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "creator": "openai",
+      "slug": "gpt-6.2-cyber",
+      "name": "gpt-6.2-cyber",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_mantle"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-cyber.html"
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "creator": "openai",
+      "slug": "gpt-6.2-cyber",
+      "name": "gpt-6.2-cyber",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-cyber.html"
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "creator": "openai",
+      "slug": "gpt-6.2-cyber",
+      "name": "gpt-6.2-cyber",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-cyber.html"
+    },
+    {
+      "id": "minimax/minimax-m3p1-flash-spot",
+      "creator": "minimax",
+      "slug": "minimax-m3p1-flash-spot",
+      "name": "minimax-m3p1-flash-spot",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.fireworks.ai/guides/spot-serverless"
+    },
+    {
+      "id": "system/ai.claude-opus-5-6",
+      "creator": "system",
+      "slug": "ai.claude-opus-5-6",
+      "name": "ai.claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.claude-sonnet-5-6",
+      "creator": "system",
+      "slug": "ai.claude-sonnet-5-6",
+      "name": "ai.claude-sonnet-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.gemini-helium",
+      "creator": "system",
+      "slug": "ai.gemini-helium",
+      "name": "ai.gemini-helium",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
     }
   ],
   "prices": [
@@ -216350,6 +217685,19 @@
       "source": "litellm",
       "provider": "friendliai",
       "upstreamId": "friendliai/zai-org/GLM-5.1",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4",
+      "source": "litellm",
+      "provider": "friendliai",
+      "upstreamId": "friendliai/zai-org/GLM-5.4",
       "inputPerM": 1.4,
       "outputPerM": 4.4,
       "cacheReadPerM": 0.26,
@@ -231287,6 +232635,32 @@
       "source": "litellm",
       "provider": "vertex_ai-anthropic_models",
       "upstreamId": "vertex_ai/claude-opus-5-5@default",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "vertex_ai-anthropic_models",
+      "upstreamId": "vertex_ai/claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6@default",
+      "source": "litellm",
+      "provider": "vertex_ai-anthropic_models",
+      "upstreamId": "vertex_ai/claude-opus-5-6@default",
       "inputPerM": 4,
       "outputPerM": 20,
       "cacheReadPerM": 0.2,
@@ -248911,6 +250285,71 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "eevo/eevo-1",
+      "source": "litellm",
+      "provider": "eevo",
+      "upstreamId": "eevo/eevo-1",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "eevo/eevo-1.1",
+      "source": "litellm",
+      "provider": "eevo",
+      "upstreamId": "eevo/eevo-1.1",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "eevo/eevo-1.2",
+      "source": "litellm",
+      "provider": "eevo",
+      "upstreamId": "eevo/eevo-1.2",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "eevo/eevo-1.3",
+      "source": "litellm",
+      "provider": "eevo",
+      "upstreamId": "eevo/eevo-1.3",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "eevo/eevo-1.4",
+      "source": "litellm",
+      "provider": "eevo",
+      "upstreamId": "eevo/eevo-1.4",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "eu_jev/eu-jeff-1.0.0",
       "source": "litellm",
       "provider": "eu_jev",
@@ -250852,6 +252291,32 @@
       "source": "litellm",
       "provider": "vertex_ai-anthropic_models",
       "upstreamId": "vertex_ai/claude-sonnet-5-5@default",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "vertex_ai-anthropic_models",
+      "upstreamId": "vertex_ai/claude-sonnet-5-6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6@default",
+      "source": "litellm",
+      "provider": "vertex_ai-anthropic_models",
+      "upstreamId": "vertex_ai/claude-sonnet-5-6@default",
       "inputPerM": 2,
       "outputPerM": 10,
       "cacheReadPerM": 0.1,
@@ -258964,19 +260429,6 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-helium",
-      "inputPerM": 1.5,
-      "outputPerM": 7.5,
-      "cacheReadPerM": 0.075,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token",
-      "effectiveDate": null,
-      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-    },
-    {
-      "modelId": "google/gemini-4-helium-eap",
-      "source": "litellm",
-      "provider": "gemini",
-      "upstreamId": "gemini/gemini-4-helium-eap",
       "inputPerM": 1.5,
       "outputPerM": 7.5,
       "cacheReadPerM": 0.075,
@@ -271275,10 +272727,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/eu/gpt-6.3-astra",
-      "inputPerM": 8.8,
-      "outputPerM": 44,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 11,
+      "inputPerM": 9.6,
+      "outputPerM": 48,
+      "cacheReadPerM": 0.48,
+      "cacheWritePerM": 12,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -271288,10 +272740,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/apac/gpt-6.3-astra",
-      "inputPerM": 8.8,
-      "outputPerM": 44,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 11,
+      "inputPerM": 9.6,
+      "outputPerM": 48,
+      "cacheReadPerM": 0.48,
+      "cacheWritePerM": 12,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -271522,10 +272974,413 @@
       "source": "litellm",
       "provider": "fireworks_ai",
       "upstreamId": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "inputPerM": 0.375,
+      "outputPerM": 1.25,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "models/ultramarine-1-flash",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash",
       "inputPerM": 0.15,
       "outputPerM": 0.5,
       "cacheReadPerM": 0.03,
       "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-6.3-astra-law",
+      "source": "litellm",
+      "provider": "openai",
+      "upstreamId": "gpt-6.3-astra-law",
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "cacheReadPerM": 0.4,
+      "cacheWritePerM": 10,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "anthropic",
+      "upstreamId": "claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "anthropic",
+      "upstreamId": "claude-sonnet-5-6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "anthropic.claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "global.anthropic.claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "us.anthropic.claude-opus-5-6",
+      "inputPerM": 4.4,
+      "outputPerM": 22,
+      "cacheReadPerM": 0.22,
+      "cacheWritePerM": 5.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "anthropic.claude-sonnet-5-6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "global.anthropic.claude-sonnet-5-6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "us.anthropic.claude-sonnet-5-6",
+      "inputPerM": 2.2,
+      "outputPerM": 11,
+      "cacheReadPerM": 0.11,
+      "cacheWritePerM": 2.75,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "us-gov.anthropic.claude-opus-5-6",
+      "inputPerM": 4.8,
+      "outputPerM": 24,
+      "cacheReadPerM": 0.24,
+      "cacheWritePerM": 6,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "bedrock",
+      "upstreamId": "bedrock/us-gov-east-1/anthropic.claude-opus-5-6",
+      "inputPerM": 4.8,
+      "outputPerM": 24,
+      "cacheReadPerM": 0.24,
+      "cacheWritePerM": 6,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "bedrock",
+      "upstreamId": "bedrock/us-gov-west-1/anthropic.claude-opus-5-6",
+      "inputPerM": 4.8,
+      "outputPerM": 24,
+      "cacheReadPerM": 0.24,
+      "cacheWritePerM": 6,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "us-gov.anthropic.claude-sonnet-5-6",
+      "inputPerM": 2.4,
+      "outputPerM": 12,
+      "cacheReadPerM": 0.12,
+      "cacheWritePerM": 3,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock",
+      "upstreamId": "bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6",
+      "inputPerM": 2.4,
+      "outputPerM": 12,
+      "cacheReadPerM": 0.12,
+      "cacheWritePerM": 3,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock",
+      "upstreamId": "bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6",
+      "inputPerM": 2.4,
+      "outputPerM": 12,
+      "cacheReadPerM": 0.12,
+      "cacheWritePerM": 3,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "in/anthropic.claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "in.anthropic.claude-sonnet-5-6",
+      "inputPerM": 2.2,
+      "outputPerM": 11,
+      "cacheReadPerM": 0.11,
+      "cacheWritePerM": 2.75,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-6.2-cyber",
+      "source": "litellm",
+      "provider": "openai",
+      "upstreamId": "gpt-6.2-cyber",
+      "inputPerM": 40,
+      "outputPerM": 200,
+      "cacheReadPerM": 2,
+      "cacheWritePerM": 50,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "bedrock",
+      "upstreamId": "bedrock/claude_platform/claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "bedrock",
+      "upstreamId": "bedrock/claude_platform/claude-sonnet-5-6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "azure_ai",
+      "upstreamId": "azure_ai/claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "azure_ai",
+      "upstreamId": "azure_ai/claude-sonnet-5-6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-opus-5.6",
+      "source": "litellm",
+      "provider": "github_copilot",
+      "upstreamId": "github_copilot/claude-opus-5.6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5.6",
+      "source": "litellm",
+      "provider": "github_copilot",
+      "upstreamId": "github_copilot/claude-sonnet-5.6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-6.2-cyber",
+      "source": "litellm",
+      "provider": "bedrock_mantle",
+      "upstreamId": "bedrock_mantle/openai.gpt-6.2-cyber",
+      "inputPerM": 44,
+      "outputPerM": 220,
+      "cacheReadPerM": 2.2,
+      "cacheWritePerM": 55,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-6.2-cyber",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "us.openai.gpt-6.2-cyber",
+      "inputPerM": 44,
+      "outputPerM": 220,
+      "cacheReadPerM": 2.2,
+      "cacheWritePerM": 55,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-6.2-cyber",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "global.openai.gpt-6.2-cyber",
+      "inputPerM": 40,
+      "outputPerM": 200,
+      "cacheReadPerM": 2,
+      "cacheWritePerM": 50,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "minimax/minimax-m3p1-flash-spot",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot",
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.0075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-5-6",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 4,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-sonnet-5-6",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-sonnet-5-6",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-helium",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-helium",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": 1.5,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
