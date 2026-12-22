@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"9834a7f96a48b4beef5e40b61c68dbc5-ssl\"",
-  "hash": "5a126329252665b643844708ec9e10786a26107e9bbdb11ed76d6a8de1f483c2",
-  "bytes": 30091,
-  "fetchedAt": "2026-12-22T09:53:46.993Z",
-  "lastChangedAt": "2026-12-17T21:26:31.672Z",
-  "lastStatus": 304,
+  "etag": "W/\"2aa5d19821b457254c38834e29f5df79-ssl\"",
+  "hash": "eda5df1ceebebf9ebbcb0a4da2d85f443f9f35bada27f419fa6cefa0c3a3affe",
+  "bytes": 30528,
+  "fetchedAt": "2026-12-22T17:26:02.447Z",
+  "lastChangedAt": "2026-12-22T17:26:02.447Z",
+  "lastStatus": 200,
   "finalUrl": "https://mistral.ai/news/rss",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "100 items"
+  "lastSummary": "100 items (capped from 101)"
 }
