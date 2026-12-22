@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"88b7882b1ead5a1d05533b85b52fefd840e58ac521e8c928110835c7c9a4724b\"",
-  "hash": "52607e630d2b315d261f79fd0b932b23082679357e0bd9f3c2e4a17dd4ce420d",
-  "bytes": 148605,
-  "fetchedAt": "2026-12-21T21:14:47.213Z",
-  "lastChangedAt": "2026-12-21T21:14:47.213Z",
+  "etag": "W/\"d970f88659dc7fee0af468c477b048326c0a213401835a2782904394a7bb9f3e\"",
+  "hash": "764aeb99465a04d675b25c6246a5ffad388edfb4f879c6dcbe9a2ebdaf22540f",
+  "bytes": 149078,
+  "fetchedAt": "2026-12-22T02:49:42.488Z",
+  "lastChangedAt": "2026-12-22T02:49:42.488Z",
   "lastStatus": 200,
   "finalUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "100 items (capped from 300)"
+  "lastSummary": "100 items (capped from 301)"
 }

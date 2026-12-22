@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"b5ef8db39bd0887097324ed6555d758b933956d3ef047e19e1e108f0ea2fdfad\"",
-  "hash": "19cac477e30cdf5b8c7f3cdbe608c9809eaaa275706ad2bfad6b7f64879a659d",
-  "bytes": 110568,
-  "fetchedAt": "2026-12-21T21:14:47.270Z",
-  "lastChangedAt": "2026-12-21T21:14:47.270Z",
+  "etag": "W/\"df21937eead09a9f683e8099d4f4776ede8139556ceb2afa5cea4075441b9c0e\"",
+  "hash": "1ba15f551c3b0f53a11308f9054be678c6affdfcbfc58e232c5c65c2bd9c933d",
+  "bytes": 111108,
+  "fetchedAt": "2026-12-22T02:49:42.495Z",
+  "lastChangedAt": "2026-12-22T02:49:42.495Z",
   "lastStatus": 200,
   "finalUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "100 items (capped from 217)"
+  "lastSummary": "100 items (capped from 218)"
 }
