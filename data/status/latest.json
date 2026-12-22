@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:26:13.462Z",
+  "generatedAt": "2026-12-22T22:20:20.784Z",
   "pages": [
     {
       "id": "status-claude",
@@ -46,8 +46,8 @@
         }
       ],
       "incidents": [],
-      "updatedAt": "2026-12-22T17:09:55.709Z",
-      "fetchedAt": "2026-12-22T17:26:01.566Z"
+      "updatedAt": "2026-12-22T21:49:34.530Z",
+      "fetchedAt": "2026-12-22T22:19:29.270Z"
     },
     {
       "id": "status-cohere",
@@ -193,86 +193,77 @@
       "id": "status-mistral",
       "name": "Mistral",
       "url": "https://status.mistral.ai",
-      "indicator": "major",
-      "description": "Major service outage",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "components": [
         {
           "name": "Completion API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Embedding API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "OCR API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Agents API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Conversations API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Fine-Tuning API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Audio API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Integrations API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Files API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Batch API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Workflows API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Console",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Prompts API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Responses API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Skills API",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Vibe",
-          "status": "degraded_performance"
+          "status": "operational"
         }
       ],
-      "incidents": [
-        {
-          "name": "API Service Degradation",
-          "status": "investigating",
-          "impact": "major",
-          "createdAt": "2026-12-22T07:04:04-08:00",
-          "updatedAt": "2026-12-22T08:20:19-08:00",
-          "url": "https://status.mistral.ai/incidents/99b360a5-ef77-443e-87cf-8fa240fcda5e"
-        }
-      ],
+      "incidents": [],
       "updatedAt": "2026-10-15T11:30:27-07:00",
-      "fetchedAt": "2026-12-22T17:26:01.566Z"
+      "fetchedAt": "2026-12-22T22:19:29.271Z"
     },
     {
       "id": "status-openai",

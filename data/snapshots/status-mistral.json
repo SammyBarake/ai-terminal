@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"cdce2d2aa323cce5a17499458f26b715\"",
-  "hash": "cdce2d2aa323cce5a17499458f26b715f7a133ae4a28aed07dad3c40d03d0b08",
-  "bytes": 7181,
-  "fetchedAt": "2026-12-22T17:26:01.566Z",
-  "lastChangedAt": "2026-12-22T17:26:01.566Z",
+  "etag": "W/\"4e1e26246d82465ed8c7dc30a56867af\"",
+  "hash": "4e1e26246d82465ed8c7dc30a56867af003fa78bc943b6240e901487330279f4",
+  "bytes": 4842,
+  "fetchedAt": "2026-12-22T22:19:29.271Z",
+  "lastChangedAt": "2026-12-22T22:19:29.271Z",
   "lastStatus": 200,
   "finalUrl": "https://status.mistral.ai/api/v2/summary.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "Major service outage; 16 components, 1 open incidents"
+  "lastSummary": "All Systems Operational; 16 components, 0 open incidents"
 }
