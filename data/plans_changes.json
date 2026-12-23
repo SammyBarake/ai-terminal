@@ -16,5 +16,23 @@
     "detectedAt": "2026-12-19T09:18:58.439Z",
     "before": "0e9e27d502a9d7753da720da7971506de16abb1f75d941a734de155f9255c17d",
     "after": "c2b7bef204376ac498470fef321a4910716d2b73dffd777d7aa897535fb953ab"
+  },
+  {
+    "id": "google-ai-plans",
+    "vendor": "Google",
+    "url": "https://gemini.google/subscriptions/",
+    "mode": "jsonld-faq",
+    "detectedAt": "2026-12-23T10:12:30.089Z",
+    "before": "24f1296b540eef96285657bb33b5a2f846c4353dda10a8aa060fc45adb4c23c0",
+    "after": "f4b72cda5a63f0bca88303a56a0aad984d57bcf023ac8b7ae3a904478ebd8a6c"
+  },
+  {
+    "id": "mistral-pricing",
+    "vendor": "Mistral",
+    "url": "https://mistral.ai/pricing",
+    "mode": "text-hash",
+    "detectedAt": "2026-12-23T10:12:30.089Z",
+    "before": "72f5cb561d605012e4c74e4c1d9b84ab1dead002b4a049cafb26ddb9ef02f8a5",
+    "after": "0a629f027e3ba1c121a18dc2e2dd4cea2596313e83137d47f0e79a8e9a04a4f2"
   }
 ]

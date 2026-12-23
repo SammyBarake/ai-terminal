@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-22T10:21:16.457Z",
+  "fetchedAt": "2026-12-23T10:12:28.835Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -3076,6 +3076,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/seedance-2.6"
+    },
+    {
+      "id": "bytedance/seedance-2.6-flash",
+      "creator": "bytedance",
+      "slug": "seedance-2.6-flash",
+      "name": "Seedance 2.6 Flash",
+      "kind": "video",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-22",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "video"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/seedance-2.6-flash"
     },
     {
       "id": "bytedance/seedance-v1.0-pro",
@@ -6635,6 +6662,32 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/inworld-stt-1"
     },
     {
+      "id": "inworld/inworld-stt-1.5",
+      "creator": "inworld",
+      "slug": "inworld-stt-1.5",
+      "name": "STT-1.5",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-22",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/inworld-stt-1.5"
+    },
+    {
       "id": "inworld/inworld-tts-2",
       "creator": "inworld",
       "slug": "inworld-tts-2",
@@ -8272,8 +8325,8 @@
       ],
       "releaseDate": "2026-12-03",
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
-      "maxOutput": 262144,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
       "inputModalities": [
         "text",
         "image",
@@ -13409,8 +13462,8 @@
       ],
       "releaseDate": "2026-11-03",
       "knowledgeCutoff": null,
-      "contextWindow": 1024000,
-      "maxOutput": 64000,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "inputModalities": [
         "text",
         "image"
@@ -13744,6 +13797,58 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/jev-1.16.0"
+    },
+    {
+      "id": "upstage/solar-mini-4.5",
+      "creator": "upstage",
+      "slug": "solar-mini-4.5",
+      "name": "Solar Mini 4.5",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-03",
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/solar-mini-4.5"
+    },
+    {
+      "id": "upstage/solar-pro-4",
+      "creator": "upstage",
+      "slug": "solar-pro-4",
+      "name": "Solar Pro 4",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-08-06",
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/solar-pro-4"
     },
     {
       "id": "cohere/rerank-2.5",
@@ -17797,6 +17902,19 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "inworld/inworld-stt-1.5",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "inworld/inworld-stt-1.5",
+      "inputPerM": 0,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "inworld/inworld-tts-2",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -20609,9 +20727,9 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "tencent/hy4",
-      "inputPerM": 0.417,
-      "outputPerM": 1.2505,
-      "cacheReadPerM": 0.021,
+      "inputPerM": 0.834,
+      "outputPerM": 2.501,
+      "cacheReadPerM": 0.042,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -20729,6 +20847,32 @@
       "inputPerM": 0.021,
       "outputPerM": 0,
       "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "upstage/solar-mini-4.5",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "upstage/solar-mini-4.5",
+      "inputPerM": 0.03,
+      "outputPerM": 0.12,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "upstage/solar-pro-4",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "upstage/solar-pro-4",
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.03,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,

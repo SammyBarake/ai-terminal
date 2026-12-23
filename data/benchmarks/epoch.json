@@ -1,23 +1,23 @@
 {
   "source": "epoch-benchmarks",
-  "fetchedAt": "2026-12-22T10:21:16.639Z",
+  "fetchedAt": "2026-12-23T10:12:29.302Z",
   "benchmarks": {
-    "gpqa_diamond": 362,
+    "gpqa_diamond": 363,
     "math_level_5": 108,
     "swe_bench_verified": 35,
-    "otis_mock_aime_2024_2025": 342,
+    "otis_mock_aime_2024_2025": 343,
     "frontiermath": 101,
     "frontiermath_tier_4": 72,
-    "frontiermath_tiers_1_3_v2": 145,
-    "frontiermath_tier_4_v2": 100,
-    "ebr_bench": 42,
-    "simpleqa_verified": 126,
-    "chess_puzzles": 189,
-    "precision_chess": 30,
+    "frontiermath_tiers_1_3_v2": 146,
+    "frontiermath_tier_4_v2": 102,
+    "ebr_bench": 43,
+    "simpleqa_verified": 127,
+    "chess_puzzles": 190,
+    "precision_chess": 31,
     "mystery_game_puzzles": 171,
-    "mirrorcode": 58,
+    "mirrorcode": 59,
     "frontiermath_erdos": 23,
-    "furniture_assembly": 57,
+    "furniture_assembly": 58,
     "spireclimb": 20,
     "spireclimb_sts1_a20_heart": 20,
     "spireclimb_sts2_a10": 20,
@@ -36,7 +36,7 @@
     "terminalbench_external": 0,
     "frontierswe_external": 27,
     "frontiercode_external": 0,
-    "cursorbench_external": 58,
+    "cursorbench_external": 69,
     "scicode_external": 245,
     "osworld_2_external": 0,
     "gbaeval_external": 0,
@@ -45,7 +45,7 @@
     "webdev_arena_external": 0,
     "video_mme_external": 0,
     "adversarial_nli_external": 15,
-    "arc_agi_external": 343,
+    "arc_agi_external": 353,
     "arc_ai2_external": 0,
     "bbh_external": 0,
     "bool_q_external": 136,
@@ -67,7 +67,7 @@
     "trivia_qa_external": 0,
     "wino_grande_external": 0,
     "apex_agents_external": 0,
-    "arc_agi_2_external": 322,
+    "arc_agi_2_external": 332,
     "hle_external": 0,
     "exploitbench_external": 0,
     "cl_bench_external": 0,
@@ -97,6 +97,25 @@
     "model_metadata": 0
   },
   "rows": [
+    {
+      "benchmark": "epoch:gpqa_diamond",
+      "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.9362373737373737,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.015879440750666367,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
     {
       "benchmark": "epoch:gpqa_diamond",
       "source": "epoch-benchmarks",
@@ -9720,6 +9739,25 @@
       "scoreUnit": "fraction",
       "scoreDate": "2026-12-21",
       "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:otis_mock_aime_2024_2025",
+      "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 1,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -19480,6 +19518,25 @@
     {
       "benchmark": "epoch:frontiermath_tiers_1_3_v2",
       "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.887719298245614,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.018734030360524248,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:frontiermath_tiers_1_3_v2",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-nano_max",
       "organization": "Mistral AI,Nvidia",
       "score": 0.775438596491228,
@@ -22235,6 +22292,44 @@
     {
       "benchmark": "epoch:frontiermath_tier_4_v2",
       "source": "epoch-benchmarks",
+      "model": "mistral-5-0-nano_max",
+      "organization": "Mistral AI,Nvidia",
+      "score": 0.4634146341463415,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-22",
+      "modelReleaseDate": "2026-12-17",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.07884502378168105,
+        "trainingComputeFlop": 8.44e+23,
+        "country": "United States of America,France",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:frontiermath_tier_4_v2",
+      "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.8780487804878049,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.051739520574625435,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:frontiermath_tier_4_v2",
+      "source": "epoch-benchmarks",
       "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
       "organization": "Meta AI",
       "score": 0.43902439024390244,
@@ -24135,6 +24230,25 @@
     {
       "benchmark": "epoch:ebr_bench",
       "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.6095238095238095,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.05084322977157767,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:ebr_bench",
+      "source": "epoch-benchmarks",
       "model": "mistral-5-0-flash_max",
       "organization": "Mistral AI,Nvidia",
       "score": 0.32380952380952377,
@@ -24962,6 +25076,25 @@
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": 0.014142984975740588,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:simpleqa_verified",
+      "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.727,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.014095022868717515,
         "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,
@@ -27356,6 +27489,25 @@
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": 0.04020151261036849,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:chess_puzzles",
+      "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.76,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.04292346959909278,
         "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,
@@ -30909,6 +31061,25 @@
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": 0.04292346959909278,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:precision_chess",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.38825760968645107,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-22",
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 4.3,
         "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,
@@ -34794,6 +34965,25 @@
     {
       "benchmark": "epoch:mirrorcode",
       "source": "epoch-benchmarks",
+      "model": "claude-opus-4-5-20251101_59K",
+      "organization": "Anthropic",
+      "score": 0.18888888888888888,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-09",
+      "modelReleaseDate": "2025-11-24",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.07946026038592906,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:mirrorcode",
+      "source": "epoch-benchmarks",
       "model": "gpt-ada_max",
       "organization": "OpenAI",
       "score": 0.9111111111111111,
@@ -36305,6 +36495,25 @@
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": 0.042227859173719434,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:furniture_assembly",
+      "source": "epoch-benchmarks",
+      "model": "gemini-helium_xhigh",
+      "organization": "Google DeepMind",
+      "score": 0.7666666666666667,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-21",
+      "modelReleaseDate": "2026-12-18",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.052435953221116854,
         "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,
@@ -40614,6 +40823,215 @@
       "scoreUnit": "fraction",
       "scoreDate": null,
       "modelReleaseDate": "2026-12-11",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.639,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_high",
+      "organization": "Anthropic",
+      "score": 0.61,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_xhigh",
+      "organization": "Anthropic",
+      "score": 0.609,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_low",
+      "organization": "Anthropic",
+      "score": 0.589,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.589,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_medium",
+      "organization": "Anthropic",
+      "score": 0.5860000000000001,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_xhigh",
+      "organization": "Anthropic",
+      "score": 0.5700000000000001,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_high",
+      "organization": "Anthropic",
+      "score": 0.537,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_medium",
+      "organization": "Anthropic",
+      "score": 0.511,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_low",
+      "organization": "Anthropic",
+      "score": 0.485,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://cursor.com/cursorbench",
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:cursorbench_external",
+      "source": "epoch-benchmarks",
+      "model": "Ergo",
+      "organization": "Amazon",
+      "score": 0.466,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-01",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -46042,6 +46460,63 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.985,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_xhigh",
+      "organization": "Anthropic",
+      "score": 0.985,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_low",
+      "organization": "Anthropic",
+      "score": 0.985,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
       "model": "gemini-3.1-pro-preview",
       "organization": "Google DeepMind",
       "score": 0.98,
@@ -46067,6 +46542,25 @@
       "scoreUnit": "fraction",
       "scoreDate": null,
       "modelReleaseDate": "2026-12-11",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_high",
+      "organization": "Anthropic",
+      "score": 0.98,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -46441,6 +46935,63 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_medium",
+      "organization": "Anthropic",
+      "score": 0.975,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_xhigh",
+      "organization": "Anthropic",
+      "score": 0.975,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_high",
+      "organization": "Anthropic",
+      "score": 0.975,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
       "model": "gpt-5.6-sol_high",
       "organization": "OpenAI",
       "score": 0.97,
@@ -46669,6 +47220,44 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.965,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_low",
+      "organization": "Anthropic",
+      "score": 0.965,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
       "model": "gemini-3-deep-think-preview",
       "organization": "Google DeepMind",
       "score": 0.96,
@@ -46694,6 +47283,25 @@
       "scoreUnit": "fraction",
       "scoreDate": null,
       "modelReleaseDate": "2026-09-01",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": "https://arcprize.org/leaderboard",
+        "externalSourceLink": ""
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_medium",
+      "organization": "Anthropic",
+      "score": 0.96,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -54508,7 +55116,7 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 1.5e+22,
-        "country": "United States of America,Germany",
+        "country": "Germany,United States of America",
         "externalSource": "XGen-7B Technical Report",
         "externalSourceLink": "http://arxiv.org/abs/2309.03450"
       }
@@ -58251,7 +58859,7 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 1.5e+22,
-        "country": "United States of America,Germany",
+        "country": "Germany,United States of America",
         "externalSource": "XGen-7B Technical Report",
         "externalSourceLink": "http://arxiv.org/abs/2309.03450"
       }
@@ -59057,6 +59665,25 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.9541666666666667,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
       "model": "gpt-6-astra_max",
       "organization": "OpenAI",
       "score": 0.9500000000000001,
@@ -59068,6 +59695,25 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 9.4e+26,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_low",
+      "organization": "Anthropic",
+      "score": 0.9500000000000001,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,
         "externalSourceLink": null
@@ -59228,6 +59874,25 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_xhigh",
+      "organization": "Anthropic",
+      "score": 0.9375,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
       "model": "gpt-6-astra_xhigh",
       "organization": "OpenAI",
       "score": 0.9333333333333333,
@@ -59291,6 +59956,25 @@
       "scoreUnit": "fraction",
       "scoreDate": null,
       "modelReleaseDate": "2026-12-11",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_high",
+      "organization": "Anthropic",
+      "score": 0.9333333333333333,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -59380,6 +60064,25 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_medium",
+      "organization": "Anthropic",
+      "score": 0.925,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
       "model": "gpt-6-astra_high",
       "organization": "OpenAI",
       "score": 0.9208333333333333,
@@ -59424,6 +60127,25 @@
       "scoreUnit": "fraction",
       "scoreDate": null,
       "modelReleaseDate": "2026-11-10",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_high",
+      "organization": "Anthropic",
+      "score": 0.9208333333333333,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -59519,6 +60241,25 @@
       "scoreUnit": "fraction",
       "scoreDate": null,
       "modelReleaseDate": "2026-10-13",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.9125,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -59785,6 +60526,25 @@
       "scoreUnit": "fraction",
       "scoreDate": null,
       "modelReleaseDate": "2026-11-12",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_xhigh",
+      "organization": "Anthropic",
+      "score": 0.8916666666666667,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -60159,6 +60919,25 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_medium",
+      "organization": "Anthropic",
+      "score": 0.8458333333333333,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
       "model": "gemini-3-deep-think-preview",
       "organization": "Google DeepMind",
       "score": 0.8458,
@@ -60398,6 +61177,25 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 2.13418e+23,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:arc_agi_2_external",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_low",
+      "organization": "Anthropic",
+      "score": 0.7958333333333333,
+      "scoreUnit": "fraction",
+      "scoreDate": null,
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": null,
+        "trainingComputeFlop": null,
         "country": "United States of America",
         "externalSource": null,
         "externalSourceLink": null

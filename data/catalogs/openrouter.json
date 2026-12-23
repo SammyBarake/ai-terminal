@@ -1,6 +1,6 @@
 {
   "source": "openrouter",
-  "fetchedAt": "2026-12-22T10:21:16.457Z",
+  "fetchedAt": "2026-12-23T10:12:28.834Z",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -58,6 +58,34 @@
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.6"
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "creator": "anthropic",
+      "slug": "claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": false,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.6:batch"
+    },
+    {
       "id": "anthropic/claude-sonnet-5.6",
       "creator": "anthropic",
       "slug": "claude-sonnet-5.6",
@@ -84,6 +112,34 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "creator": "anthropic",
+      "slug": "claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-12-21",
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": false,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch"
     },
     {
       "id": "subquadratic/subq-savant-1.5",
@@ -420,32 +476,6 @@
       "sourceUrl": "https://openrouter.ai/juice/juice-1"
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "creator": "scaledown",
-      "slug": "toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "kind": "chat",
-      "hostedBy": [
-        "openrouter"
-      ],
-      "releaseDate": "2026-12-15",
-      "knowledgeCutoff": null,
-      "contextWindow": 100000,
-      "maxOutput": 90000,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": false,
-      "reasoning": false,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://openrouter.ai/scaledown/toolcall-fast:free"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "creator": "deepseek",
       "slug": "deepseek-v4.1-flash-1214",
@@ -457,7 +487,7 @@
       "releaseDate": "2026-12-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 4096,
       "inputModalities": [
         "text",
         "image"
@@ -611,6 +641,34 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3"
+    },
+    {
+      "id": "google/gemini-nano-banana-3:batch",
+      "creator": "google",
+      "slug": "gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "kind": "image",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-12-08",
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "openWeights": false,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3:batch"
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -1985,7 +2043,7 @@
       "releaseDate": "2026-11-09",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 524288,
+      "maxOutput": 943718,
       "inputModalities": [
         "text",
         "image",
@@ -2383,6 +2441,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/particle-ai/particle-1"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "creator": "particle-ai",
+      "slug": "particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-10-28",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": false,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/particle-ai/particle-1:free"
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -3440,7 +3525,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-19",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/fireworks/ember-1"
     },
@@ -4122,7 +4207,7 @@
       "releaseDate": "2026-09-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 4096,
       "inputModalities": [
         "text",
         "image"
@@ -5075,7 +5160,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-07",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/~z-ai/glm-latest:free"
     },
@@ -5205,7 +5290,7 @@
       "openWeights": true,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-07",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3:free"
     },
@@ -5303,7 +5388,7 @@
       "releaseDate": "2026-08-14",
       "knowledgeCutoff": null,
       "contextWindow": 262144,
-      "maxOutput": 65536,
+      "maxOutput": 235929,
       "inputModalities": [
         "text",
         "image",
@@ -5429,7 +5514,7 @@
       "openWeights": true,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-19",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b"
     },
@@ -5921,32 +6006,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5:batch"
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "creator": "inclusionai",
-      "slug": "ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "kind": "chat",
-      "hostedBy": [
-        "openrouter"
-      ],
-      "releaseDate": "2026-07-23",
-      "knowledgeCutoff": null,
-      "contextWindow": 262144,
-      "maxOutput": 32768,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": true,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://openrouter.ai/inclusionai/ling-3.0-flash"
     },
     {
       "id": "google/gemini-3.6-flash",
@@ -9118,7 +9177,7 @@
       "releaseDate": "2026-02-25",
       "knowledgeCutoff": null,
       "contextWindow": 262144,
-      "maxOutput": 131072,
+      "maxOutput": 235929,
       "inputModalities": [
         "text",
         "image",
@@ -9883,32 +9942,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3-flash-preview:batch"
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "creator": "nvidia",
-      "slug": "nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "kind": "chat",
-      "hostedBy": [
-        "openrouter"
-      ],
-      "releaseDate": "2025-12-14",
-      "knowledgeCutoff": null,
-      "contextWindow": 262144,
-      "maxOutput": 235929,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": true,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b"
     },
     {
       "id": "openai/gpt-5.2-chat",
@@ -10986,7 +11019,7 @@
       "releaseDate": "2025-09-11",
       "knowledgeCutoff": "2025-09-30",
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 16384,
       "inputModalities": [
         "text"
       ],
@@ -10999,32 +11032,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct"
-    },
-    {
-      "id": "nousresearch/hermes-4-405b",
-      "creator": "nousresearch",
-      "slug": "hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "kind": "chat",
-      "hostedBy": [
-        "openrouter"
-      ],
-      "releaseDate": "2025-08-26",
-      "knowledgeCutoff": "2024-08-31",
-      "contextWindow": 131072,
-      "maxOutput": 117964,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": true,
-      "reasoning": true,
-      "toolCall": false,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://openrouter.ai/nousresearch/hermes-4-405b"
     },
     {
       "id": "deepseek/deepseek-chat-v3.1",
@@ -13475,6 +13482,19 @@
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.6"
     },
     {
+      "modelId": "anthropic/claude-opus-5.6:batch",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "anthropic/claude-opus-5.6:batch",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.6:batch"
+    },
+    {
       "modelId": "anthropic/claude-sonnet-5.6",
       "source": "openrouter",
       "provider": "openrouter",
@@ -13486,6 +13506,19 @@
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    },
+    {
+      "modelId": "anthropic/claude-sonnet-5.6:batch",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "anthropic/claude-sonnet-5.6:batch",
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": 1.25,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch"
     },
     {
       "modelId": "subquadratic/subq-savant-1.5",
@@ -13644,26 +13677,13 @@
       "sourceUrl": "https://openrouter.ai/juice/juice-1"
     },
     {
-      "modelId": "scaledown/toolcall-fast:free",
-      "source": "openrouter",
-      "provider": "openrouter",
-      "upstreamId": "scaledown/toolcall-fast:free",
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://openrouter.ai/scaledown/toolcall-fast:free"
-    },
-    {
       "modelId": "deepseek/deepseek-v4.1-flash-1214",
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1214",
-      "inputPerM": 0.034,
-      "outputPerM": 0.46,
-      "cacheReadPerM": 0.009,
+      "inputPerM": 0.019,
+      "outputPerM": 0.13,
+      "cacheReadPerM": 0.0006,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -13674,9 +13694,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "inputPerM": 0.045,
-      "outputPerM": 0.194,
-      "cacheReadPerM": 0.002,
+      "inputPerM": 0.03,
+      "outputPerM": 0.114,
+      "cacheReadPerM": 0.001,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -13733,6 +13753,19 @@
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3"
+    },
+    {
+      "modelId": "google/gemini-nano-banana-3:batch",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "google/gemini-nano-banana-3:batch",
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": 0,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3:batch"
     },
     {
       "modelId": "meta/muse-ember-1.1",
@@ -13856,8 +13889,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "amazon/ergo-1.0:batch",
-      "inputPerM": 0.438,
-      "outputPerM": 1.33,
+      "inputPerM": 0.448,
+      "outputPerM": 1.357,
       "cacheReadPerM": 0.015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -13921,9 +13954,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "~moonshotai/kimi-pro-latest",
-      "inputPerM": 0.2298,
-      "outputPerM": 8.991,
-      "cacheReadPerM": 0.17205,
+      "inputPerM": 0.3,
+      "outputPerM": 8,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -14025,9 +14058,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "thinkingmachines/inkling-2-mini",
-      "inputPerM": 0.02475,
-      "outputPerM": 0.099,
-      "cacheReadPerM": 0.01176,
+      "inputPerM": 0.06,
+      "outputPerM": 0.24,
+      "cacheReadPerM": 0.012,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -14379,7 +14412,7 @@
       "inputPerM": 0.1,
       "outputPerM": 0.5,
       "cacheReadPerM": 0.004,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 0.125,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/meta/muse-ember"
@@ -14567,6 +14600,19 @@
       "sourceUrl": "https://openrouter.ai/particle-ai/particle-1"
     },
     {
+      "modelId": "particle-ai/particle-1:free",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "particle-ai/particle-1:free",
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/particle-ai/particle-1:free"
+    },
+    {
       "modelId": "openai/gpt-6.1-terra-pro",
       "source": "openrouter",
       "provider": "openrouter",
@@ -14623,9 +14669,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "moonshotai/kimi-k3.1-pro",
-      "inputPerM": 0.2298,
-      "outputPerM": 8.991,
-      "cacheReadPerM": 0.17205,
+      "inputPerM": 0.3,
+      "outputPerM": 8,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15377,9 +15423,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "~deepseek/deepseek-flash-latest",
-      "inputPerM": 0.034,
-      "outputPerM": 0.46,
-      "cacheReadPerM": 0.009,
+      "inputPerM": 0.019,
+      "outputPerM": 0.13,
+      "cacheReadPerM": 0.0006,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15689,9 +15735,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "~z-ai/glm-flash-latest",
-      "inputPerM": 0.11,
-      "outputPerM": 0.6,
-      "cacheReadPerM": 0.02,
+      "inputPerM": 0.075,
+      "outputPerM": 0.25,
+      "cacheReadPerM": 0.015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15728,9 +15774,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "z-ai/glm-5.3-flash",
-      "inputPerM": 0.11,
-      "outputPerM": 0.6,
-      "cacheReadPerM": 0.02,
+      "inputPerM": 0.075,
+      "outputPerM": 0.25,
+      "cacheReadPerM": 0.015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -16231,19 +16277,6 @@
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5:batch"
     },
     {
-      "modelId": "inclusionai/ling-3.0-flash",
-      "source": "openrouter",
-      "provider": "openrouter",
-      "upstreamId": "inclusionai/ling-3.0-flash",
-      "inputPerM": 0.021,
-      "outputPerM": 0.063,
-      "cacheReadPerM": 0.0042,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://openrouter.ai/inclusionai/ling-3.0-flash"
-    },
-    {
       "modelId": "google/gemini-3.6-flash",
       "source": "openrouter",
       "provider": "openrouter",
@@ -16495,10 +16528,10 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "openai/gpt-5.6-sol",
-      "inputPerM": 5,
-      "outputPerM": 30,
-      "cacheReadPerM": 0.5,
-      "cacheWritePerM": 6.25,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
+      "cacheReadPerM": 0.55,
+      "cacheWritePerM": 6.875,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/openai/gpt-5.6-sol"
@@ -17717,9 +17750,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "qwen/qwen3.5-35b-a3b",
-      "inputPerM": 0.065,
-      "outputPerM": 0.75,
-      "cacheReadPerM": 0.0325,
+      "inputPerM": 0.15,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.05,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -18075,19 +18108,6 @@
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3-flash-preview:batch"
-    },
-    {
-      "modelId": "nvidia/nemotron-3-nano-30b-a3b",
-      "source": "openrouter",
-      "provider": "openrouter",
-      "upstreamId": "nvidia/nemotron-3-nano-30b-a3b",
-      "inputPerM": 0.06,
-      "outputPerM": 0.24,
-      "cacheReadPerM": 0.012,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b"
     },
     {
       "modelId": "openai/gpt-5.2-chat",
@@ -18601,26 +18621,13 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "qwen/qwen3-next-80b-a3b-instruct",
-      "inputPerM": 0.1,
+      "inputPerM": 0.09,
       "outputPerM": 1.1,
-      "cacheReadPerM": 0.07,
+      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct"
-    },
-    {
-      "modelId": "nousresearch/hermes-4-405b",
-      "source": "openrouter",
-      "provider": "openrouter",
-      "upstreamId": "nousresearch/hermes-4-405b",
-      "inputPerM": 1,
-      "outputPerM": 3,
-      "cacheReadPerM": 0.2,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://openrouter.ai/nousresearch/hermes-4-405b"
     },
     {
       "modelId": "deepseek/deepseek-chat-v3.1",
