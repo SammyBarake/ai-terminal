@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "etag": "\"drUZew\"",
+  "etag": "\"pyWc4w\"",
   "hash": "fab16b7bd9841e0ecb53d287d635f7f63507261572a0e97dccb67c9e1881fc3b",
   "bytes": 62141,
-  "fetchedAt": "2026-12-23T02:45:15.572Z",
+  "fetchedAt": "2026-12-23T09:38:47.886Z",
   "lastChangedAt": "2026-12-22T17:26:02.160Z",
   "lastStatus": 200,
   "finalUrl": "https://deepmind.google/blog/rss.xml",
