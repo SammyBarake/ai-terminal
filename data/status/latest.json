@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:39:02.758Z",
+  "generatedAt": "2026-12-23T17:04:19.511Z",
   "pages": [
     {
       "id": "status-claude",
@@ -46,8 +46,8 @@
         }
       ],
       "incidents": [],
-      "updatedAt": "2026-12-23T08:09:57.869Z",
-      "fetchedAt": "2026-12-23T09:38:47.044Z"
+      "updatedAt": "2026-12-23T15:34:35.566Z",
+      "fetchedAt": "2026-12-23T17:03:39.514Z"
     },
     {
       "id": "status-cohere",

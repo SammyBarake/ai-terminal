@@ -676,5 +676,18 @@
       "prices": 17804,
       "priceChanges": 224
     }
+  },
+  {
+    "at": "2026-12-23T17:04:19.514Z",
+    "cadence": "frequent",
+    "ok": 16,
+    "unchanged": 29,
+    "failed": [],
+    "news": {
+      "total": 3194,
+      "added": 113
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]
