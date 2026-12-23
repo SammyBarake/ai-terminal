@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "hash": "6aed00c3b7cc4e42c7ab056a62d8401a1b02173aa55306df782ff885c0521c89",
-  "bytes": 322567,
-  "fetchedAt": "2026-12-22T22:19:30.068Z",
-  "lastChangedAt": "2026-12-22T22:19:30.068Z",
+  "hash": "9925ad1702c5ac9e809b6605eabc1ed87d8bad649f62b7db988ae8f0eec18105",
+  "bytes": 322568,
+  "fetchedAt": "2026-12-23T02:45:16.361Z",
+  "lastChangedAt": "2026-12-23T02:45:16.361Z",
   "lastStatus": 200,
   "finalUrl": "https://platform.claude.com/docs/en/release-notes/feed.xml",
   "staleSince": null,

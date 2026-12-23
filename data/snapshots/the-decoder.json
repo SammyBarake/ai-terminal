@@ -1,14 +1,14 @@
 {
-  "consecutiveFailures": 1,
-  "etag": "\"3d4fefcb9add5c7128284f2832e47944\"",
-  "lastModified": "Tue, 22 Dec 2026 14:59:30 GMT",
-  "hash": "7759f0d5552dfa8ae06a77fae17ced7fa3db3070d0c728900d403c19564a706b",
-  "bytes": 20756,
-  "fetchedAt": "2026-12-22T22:19:31.622Z",
-  "lastChangedAt": "2026-12-22T17:26:04.738Z",
+  "consecutiveFailures": 0,
+  "etag": "\"571daca10dc391ea6d1cc13f426e157a\"",
+  "lastModified": "Tue, 22 Dec 2026 19:34:24 GMT",
+  "hash": "2a9b4b772ea2f82f382597bacec1c9e37dfafb353f9e43920c1f20bc0bcf4ebd",
+  "bytes": 20317,
+  "fetchedAt": "2026-12-23T02:45:18.233Z",
+  "lastChangedAt": "2026-12-23T02:45:18.233Z",
   "lastStatus": 200,
   "finalUrl": "https://the-decoder.com/feed/",
-  "staleSince": "2026-12-22T17:26:04.738Z",
-  "lastError": "fetch failed",
+  "staleSince": null,
+  "lastError": null,
   "lastSummary": "10 items"
 }
