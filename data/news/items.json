@@ -1,7 +1,163 @@
 {
-  "generatedAt": "2026-12-24T17:04:20.032Z",
-  "count": 3605,
+  "generatedAt": "2026-12-24T22:07:53.951Z",
+  "count": 3613,
   "items": [
+    {
+      "id": "2b1ea7e3d131cd17",
+      "title": "v0.40.26",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "publishedAt": "2026-12-24T22:07:36.000Z",
+      "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by…",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:43.057Z"
+    },
+    {
+      "id": "2bdab03f94177ec0",
+      "title": "b13705",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
+      "publishedAt": "2026-12-24T21:09:31.000Z",
+      "summary": "opencl : add F32 POOL_2D support ( #35763 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86512364 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubunt…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "ee5c0b71640fd05c",
+      "title": "rust-v0.181.0-alpha.19",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+      "publishedAt": "2026-12-24T21:06:28.000Z",
+      "summary": "Release 0.181.0-alpha.19",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-24T22:07:43.322Z"
+    },
+    {
+      "id": "e0dea657bf00cf44",
+      "title": "b13704",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
+      "publishedAt": "2026-12-24T20:35:20.000Z",
+      "summary": "ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to match SVE ( #33543 ) The NEON nrc == 2 path used vmlsq_f32/vmlaq_f32. GCC keeps them as separate fmul + fadd/fsub, Clang fuses them, so NEON results depended on the compiler and did not match the fused SVE path. Use explicit vfmaq_f32/vfmsq_f32 in the same order as the SVE path (isum * scale first, then bias * dmin). NEON now gives…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "e21aa8cbf9979760",
+      "title": "b13703",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703",
+      "publishedAt": "2026-12-24T20:18:07.000Z",
+      "summary": "ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and quantize_row_q8_1 ( #35399 ) Switch __riscv_vfncvt_x_f_w_i16m4 to __riscv_vfncvt_x_f_w_i16m4_rm(..., __RISCV_FRM_RMM, vl) so both kernels match the scalar roundf reference regardless of the caller's frm CSR. Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/864993…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "9abd1da8393c2520",
+      "title": "b13702",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702",
+      "publishedAt": "2026-12-24T19:49:39.000Z",
+      "summary": "Build: add Haiku support ( #33168 ) Fix compilation to enable Haiku support. Assisted-by: Claude and GLM Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86491999 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s3…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "5efd52b7388cfb27",
+      "title": "b13701",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701",
+      "publishedAt": "2026-12-24T19:34:48.000Z",
+      "summary": "mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends ( #35380 ) mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends Assisted-by: Claude Opus 5.5 mtmd: phonon - split long text on \"...\" again, test the sentence splitting The list of sentence ends dropped \"...\", which master splits on: a text whose sentences end…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "12a88ffee474ba19",
+      "title": "b13700",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13700",
+      "publishedAt": "2026-12-24T19:19:06.000Z",
+      "summary": "mtmd : use contiguous strides for pixtral im2col dummy kernel ( #35525 ) Assisted-by: Gemini Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86483004 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ub…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "ecd83d7dbe225fdd",
+      "title": "b13699",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+      "publishedAt": "2026-12-24T19:07:42.000Z",
+      "summary": "server: add embeddings pool span api ( #34451 ) server: add embeddings pool span api server: do not split the prompt of a pool_groups request With --pooling last on a causal model, the prompt could be split into several batches. The spans of a batch are cleared by the next decode, so the request failed with a 500 when a group ended before the last batch. Require the prompt to fit in one batch, as…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "d1d0687e7728ebb3",
+      "title": "b13698",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13698",
+      "publishedAt": "2026-12-24T18:53:41.000Z",
+      "summary": "llama : skip startup mmap prefetch when MoE experts are host-resident ( #35518 ) llama : skip startup mmap prefetch when MoE experts are host-resident Skip whole-file startup mmap prefetch when GPU offload is active and MoE routed experts ( exps. ) are host-resident (e.g. -cmoe / -ncmoe / -ot), preventing cold experts from being faulted into the page table before llama_moe_cache initializes. Assi…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "4367f55cbb74feb4",
+      "title": "b13697",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13697",
+      "publishedAt": "2026-12-24T18:33:34.000Z",
+      "summary": "Vulkan: Use device local memory on DGX and RTX Spark ( #35049 ) use device local memory in vk backend on nv uma Assisted-by: Codex vulkan : limit GPU-only memory preference on NVIDIA UMA to Windows Assisted-by: Codex remove exact match Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86469548 macOS/iOS: macOS Apple Silicon (arm64) macO…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
+    {
+      "id": "5ec960cc822f92f0",
+      "title": "0.181.0-alpha.18",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "publishedAt": "2026-12-24T18:17:22.000Z",
+      "summary": "Release 0.181.0-alpha.18",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-24T17:04:09.593Z"
+    },
+    {
+      "id": "f038c99d6f4c557a",
+      "title": "b13696",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13696",
+      "publishedAt": "2026-12-24T18:00:24.000Z",
+      "summary": "vulkan : cap large-head scalar attention on the Qualcomm Android driver ( #34727 ) Limit scalar attention to four rows on the proprietary Android driver when either head dimension exceeds 128. Keep the existing eight-row cap on Windows and Turnip. Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86459938 macOS/iOS: macOS Apple Silicon…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T22:07:42.128Z"
+    },
     {
       "id": "a34a3e1dc60bc575",
       "title": "b13693",
@@ -13,18 +169,6 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-24T17:04:08.822Z"
-    },
-    {
-      "id": "5ec960cc822f92f0",
-      "title": "rust-v0.181.0-alpha.18",
-      "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
-      "publishedAt": "2026-12-24T16:55:44.000Z",
-      "summary": "Release 0.181.0-alpha.18",
-      "publisher": "OpenAI Codex releases",
-      "feedId": "gh-codex",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence Apache-2.0",
-      "fetchedAt": "2026-12-24T17:04:09.593Z"
     },
     {
       "id": "d7ce436aba989475",
@@ -289,18 +433,6 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-24T09:54:42.628Z"
-    },
-    {
-      "id": "e1f2b2691139a057",
-      "title": "v0.40.26",
-      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-      "publishedAt": "2026-12-24T05:32:16.000Z",
-      "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by…",
-      "publisher": "Ollama releases",
-      "feedId": "gh-ollama",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-24T09:54:42.634Z"
     },
     {
       "id": "53f3ceaac9568353",
@@ -3925,6 +4057,18 @@
       "category": "research",
       "licence": "arXiv metadata CC0; abstracts per arXiv ToU; 1 request / 3 s",
       "fetchedAt": "2026-12-24T10:29:01.277Z"
+    },
+    {
+      "id": "e1f2b2691139a057",
+      "title": "v0.40.26-rc1",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "publishedAt": "2026-12-24T04:00:55.000Z",
+      "summary": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 ( #20870 )",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-24T09:54:42.634Z"
     },
     {
       "id": "73cd84009a80710e",
@@ -43213,54 +43357,6 @@
       "category": "status",
       "licence": "Operational feed; display with link",
       "fetchedAt": "2026-12-16T22:37:52.773Z"
-    },
-    {
-      "id": "9e1e7fb26fe4efd6",
-      "title": "Exploring the world's languages with Language Explorer",
-      "link": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
-      "publishedAt": "2026-11-09T20:29:39.000Z",
-      "summary": "Natural Language Processing",
-      "publisher": "Google Research Blog",
-      "feedId": "google-research-blog",
-      "category": "research",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.355Z"
-    },
-    {
-      "id": "22f44f979f6681b8",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "publishedAt": "2026-11-09T19:51:47.000Z",
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "publisher": "Google DeepMind Blog",
-      "feedId": "deepmind-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.171Z"
-    },
-    {
-      "id": "5e4fa601cf46d61e",
-      "title": "Make a Robot Arm Feel Weightless with NVIDIA Holoscan 5",
-      "link": "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5/",
-      "publishedAt": "2026-11-09T19:09:32.000Z",
-      "summary": "Picture guiding a robot arm by hand while its motors supply just enough torque to support its weight and keep the robot upright. This simple interaction, a...",
-      "publisher": "NVIDIA Technical Blog",
-      "feedId": "nvidia-technical-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.784Z"
-    },
-    {
-      "id": "7e4651ec47c1e8f9",
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "publishedAt": "2026-11-09T19:00:00.000Z",
-      "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-      "publisher": "OpenAI News",
-      "feedId": "openai-news",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:29:14.274Z"
     }
   ]
 }

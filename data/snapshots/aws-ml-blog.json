@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "lastModified": "Thu, 24 Dec 2026 16:58:08 GMT",
+  "lastModified": "Thu, 24 Dec 2026 18:23:59 GMT",
   "hash": "7329dccd510581b05a8b0afc18825df7627353749f540d5361ab8bc254e70026",
   "bytes": 628075,
-  "fetchedAt": "2026-12-24T17:04:08.047Z",
+  "fetchedAt": "2026-12-24T22:07:41.398Z",
   "lastChangedAt": "2026-12-24T02:52:20.533Z",
   "lastStatus": 200,
   "finalUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
