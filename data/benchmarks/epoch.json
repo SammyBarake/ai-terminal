@@ -1,6 +1,6 @@
 {
   "source": "epoch-benchmarks",
-  "fetchedAt": "2026-12-23T10:12:29.302Z",
+  "fetchedAt": "2026-12-24T10:29:00.683Z",
   "benchmarks": {
     "gpqa_diamond": 363,
     "math_level_5": 108,
@@ -10,7 +10,7 @@
     "frontiermath_tier_4": 72,
     "frontiermath_tiers_1_3_v2": 146,
     "frontiermath_tier_4_v2": 102,
-    "ebr_bench": 43,
+    "ebr_bench": 45,
     "simpleqa_verified": 127,
     "chess_puzzles": 190,
     "precision_chess": 31,
@@ -19,7 +19,7 @@
     "frontiermath_erdos": 23,
     "furniture_assembly": 58,
     "spireclimb": 20,
-    "spireclimb_sts1_a20_heart": 20,
+    "spireclimb_sts1_a20_heart": 22,
     "spireclimb_sts2_a10": 20,
     "aider_polyglot_external": 0,
     "balrog_external": 0,
@@ -45,7 +45,7 @@
     "webdev_arena_external": 0,
     "video_mme_external": 0,
     "adversarial_nli_external": 15,
-    "arc_agi_external": 353,
+    "arc_agi_external": 352,
     "arc_ai2_external": 0,
     "bbh_external": 0,
     "bool_q_external": 136,
@@ -24230,6 +24230,44 @@
     {
       "benchmark": "epoch:ebr_bench",
       "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_max",
+      "organization": "Anthropic",
+      "score": 1,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-22",
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:ebr_bench",
+      "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.8,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-22",
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.0628138378965377,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:ebr_bench",
+      "source": "epoch-benchmarks",
       "model": "gemini-helium_xhigh",
       "organization": "Google DeepMind",
       "score": 0.6095238095238095,
@@ -37948,6 +37986,44 @@
     {
       "benchmark": "epoch:spireclimb_sts1_a20_heart",
       "source": "epoch-benchmarks",
+      "model": "claude-sonnet-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.08333333333333333,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-22",
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.03598231413236439,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:spireclimb_sts1_a20_heart",
+      "source": "epoch-benchmarks",
+      "model": "claude-opus-5-6_max",
+      "organization": "Anthropic",
+      "score": 0.2,
+      "scoreUnit": "fraction",
+      "scoreDate": "2026-12-22",
+      "modelReleaseDate": "2026-12-21",
+      "licence": "CC BY 4.0",
+      "sourceUrl": "https://epoch.ai/benchmarks",
+      "extra": {
+        "stderr": 0.05207556439232955,
+        "trainingComputeFlop": null,
+        "country": "United States of America",
+        "externalSource": null,
+        "externalSourceLink": null
+      }
+    },
+    {
+      "benchmark": "epoch:spireclimb_sts1_a20_heart",
+      "source": "epoch-benchmarks",
       "model": "gpt-ada_max",
       "organization": "OpenAI",
       "score": 0.7,
@@ -43154,7 +43230,7 @@
     {
       "benchmark": "epoch:scicode_external",
       "source": "epoch-benchmarks",
-      "model": "claude-sonnet-5_high",
+      "model": "claude-sonnet-5",
       "organization": "Anthropic",
       "score": 0.486111111111111,
       "scoreUnit": "fraction",
@@ -47676,7 +47752,7 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_high",
       "organization": "Anthropic",
       "score": 0.9400000000000001,
       "scoreUnit": "fraction",
@@ -47709,25 +47785,6 @@
         "country": "United States of America",
         "externalSource": "https://arcprize.org/leaderboard",
         "externalSourceLink": ""
-      }
-    },
-    {
-      "benchmark": "epoch:arc_agi_external",
-      "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
-      "organization": "Anthropic",
-      "score": 0.94,
-      "scoreUnit": "fraction",
-      "scoreDate": null,
-      "modelReleaseDate": "2026-02-05",
-      "licence": "CC BY 4.0",
-      "sourceUrl": "https://epoch.ai/benchmarks",
-      "extra": {
-        "stderr": null,
-        "trainingComputeFlop": null,
-        "country": "United States of America",
-        "externalSource": "ARC Prize Leaderboard",
-        "externalSourceLink": "https://arcprize.org/leaderboard"
       }
     },
     {
@@ -47847,7 +47904,7 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_max",
       "organization": "Anthropic",
       "score": 0.93,
       "scoreUnit": "fraction",
@@ -48056,7 +48113,7 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_medium",
       "organization": "Anthropic",
       "score": 0.92,
       "scoreUnit": "fraction",
@@ -49082,7 +49139,7 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_low",
       "organization": "Anthropic",
       "score": 0.86,
       "scoreUnit": "fraction",
@@ -50393,7 +50450,7 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-3-flash-preview",
+      "model": "gemini-3-flash-preview_medium",
       "organization": "Google DeepMind",
       "score": 0.5767,
       "scoreUnit": "fraction",
@@ -51514,7 +51571,7 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-3-flash-preview",
+      "model": "gemini-3-flash-preview_low",
       "organization": "Google DeepMind",
       "score": 0.29,
       "scoreUnit": "fraction",
@@ -51780,7 +51837,7 @@
     {
       "benchmark": "epoch:arc_agi_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-3-flash-preview",
+      "model": "gemini-3-flash-preview_minimal",
       "organization": "Google DeepMind",
       "score": 0.215,
       "scoreUnit": "fraction",
@@ -61584,7 +61641,7 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_high",
       "organization": "Anthropic",
       "score": 0.6917,
       "scoreUnit": "fraction",
@@ -61622,7 +61679,7 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_max",
       "organization": "Anthropic",
       "score": 0.6875,
       "scoreUnit": "fraction",
@@ -61831,7 +61888,7 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_medium",
       "organization": "Anthropic",
       "score": 0.6625,
       "scoreUnit": "fraction",
@@ -61926,7 +61983,7 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
-      "model": "claude-opus-4-6_120K",
+      "model": "claude-opus-4-6_low",
       "organization": "Anthropic",
       "score": 0.6458,
       "scoreUnit": "fraction",
@@ -63617,7 +63674,7 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-3-flash-preview",
+      "model": "gemini-3-flash-preview_medium",
       "organization": "Google DeepMind",
       "score": 0.1278,
       "scoreUnit": "fraction",
@@ -64434,7 +64491,7 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-3-flash-preview",
+      "model": "gemini-3-flash-preview_minimal",
       "organization": "Google DeepMind",
       "score": 0.0333,
       "scoreUnit": "fraction",
@@ -65175,7 +65232,7 @@
     {
       "benchmark": "epoch:arc_agi_2_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-3-flash-preview",
+      "model": "gemini-3-flash-preview_low",
       "organization": "Google DeepMind",
       "score": 0.0125,
       "scoreUnit": "fraction",
@@ -70799,17 +70856,17 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "deepseek-chat",
+      "model": "DeepSeek-V3",
       "organization": "DeepSeek",
       "score": 15.24,
       "scoreUnit": "other",
       "scoreDate": null,
-      "modelReleaseDate": "2025-12-01",
+      "modelReleaseDate": "2024-12-26",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
         "stderr": null,
-        "trainingComputeFlop": 4.2e+24,
+        "trainingComputeFlop": 3.3e+24,
         "country": "China",
         "externalSource": "https://conceptualreasoning.ai/lmca",
         "externalSourceLink": null
@@ -70913,12 +70970,12 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "gpt-4-turbo",
+      "model": "gpt-4-turbo-2024-04-09",
       "organization": "OpenAI",
       "score": 9.78,
       "scoreUnit": "other",
       "scoreDate": null,
-      "modelReleaseDate": "2023-11-06",
+      "modelReleaseDate": "2024-04-09",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -71046,12 +71103,12 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "gpt-3.5-turbo-0125",
+      "model": "gpt-3.5-turbo-1106",
       "organization": "OpenAI",
       "score": 9.65,
       "scoreUnit": "other",
       "scoreDate": null,
-      "modelReleaseDate": "2024-01-25",
+      "modelReleaseDate": "2023-11-06",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -71160,12 +71217,12 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "ministral-3b-2410",
+      "model": "ministral-3b-2512",
       "organization": "Mistral AI",
       "score": 5.48,
       "scoreUnit": "other",
       "scoreDate": null,
-      "modelReleaseDate": "2024-10-16",
+      "modelReleaseDate": "2025-12-02",
       "licence": "CC BY 4.0",
       "sourceUrl": "https://epoch.ai/benchmarks",
       "extra": {
@@ -71236,7 +71293,7 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "claude-fable-5-1_unknown",
+      "model": "claude-fable-5-1_max",
       "organization": "Anthropic",
       "score": 65.46,
       "scoreUnit": "other",
@@ -71350,7 +71407,7 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "gpt-6-astra_unknown",
+      "model": "gpt-6-astra_max",
       "organization": "OpenAI",
       "score": 64.11,
       "scoreUnit": "other",
@@ -71692,7 +71749,7 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-3.8-flash_unknown",
+      "model": "gemini-3.8-flash_high",
       "organization": "Google DeepMind",
       "score": 51.55,
       "scoreUnit": "other",
@@ -72661,7 +72718,7 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "claude-fable-5-2_unknown",
+      "model": "claude-fable-5-2_max",
       "organization": "Anthropic",
       "score": 70.08,
       "scoreUnit": "other",
@@ -72775,7 +72832,7 @@
     {
       "benchmark": "epoch:lmca_external",
       "source": "epoch-benchmarks",
-      "model": "gemini-4-carbon_unknown",
+      "model": "gemini-4-carbon_high",
       "organization": "Google DeepMind",
       "score": 64.79,
       "scoreUnit": "other",

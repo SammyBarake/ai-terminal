@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-23T10:12:28.835Z",
+  "fetchedAt": "2026-12-24T10:29:00.491Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -2285,6 +2285,58 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/stt-3.7"
     },
     {
+      "id": "assemblyai/stt-3.7-realtime",
+      "creator": "assemblyai",
+      "slug": "stt-3.7-realtime",
+      "name": "STT-3.7 Realtime",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-22",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/stt-3.7-realtime"
+    },
+    {
+      "id": "assemblyai/stt-3.7-realtime-agent",
+      "creator": "assemblyai",
+      "slug": "stt-3.7-realtime-agent",
+      "name": "STT-3.7 Realtime Agent",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-22",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/stt-3.7-realtime-agent"
+    },
+    {
       "id": "openai/tts-1",
       "creator": "openai",
       "slug": "tts-1",
@@ -2361,6 +2413,32 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/universal-2"
+    },
+    {
+      "id": "assemblyai/universal-3.6-pro-realtime",
+      "creator": "assemblyai",
+      "slug": "universal-3.6-pro-realtime",
+      "name": "Universal-3.6 Pro Realtime",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-22",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/universal-3.6-pro-realtime"
     },
     {
       "id": "google/bison-1",
@@ -13489,7 +13567,7 @@
       ],
       "releaseDate": "2026-11-16",
       "knowledgeCutoff": null,
-      "contextWindow": 1024000,
+      "contextWindow": 262144,
       "maxOutput": 64000,
       "inputModalities": [
         "text",
@@ -13530,6 +13608,34 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/hy4-preview"
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "creator": "tencent",
+      "slug": "hy4.1-flash",
+      "name": "Tencent Hy4.1 Flash",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-23",
+      "knowledgeCutoff": null,
+      "contextWindow": 1024000,
+      "maxOutput": 64000,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/hy4.1-flash"
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -15402,6 +15508,34 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/glm-5v-turbo"
+    },
+    {
+      "id": "vercel/auto",
+      "creator": "vercel",
+      "slug": "auto",
+      "name": "Auto",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 872000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/auto"
     }
   ],
   "prices": [
@@ -17919,7 +18053,7 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "inworld/inworld-tts-2",
-      "inputPerM": 25,
+      "inputPerM": 20,
       "outputPerM": null,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -18881,7 +19015,7 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "nace-ai/drex-max-v2",
-      "inputPerM": 0.04,
+      "inputPerM": 0.035,
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -20756,6 +20890,19 @@
       "inputPerM": 0.834,
       "outputPerM": 2.501,
       "cacheReadPerM": 0.042,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "tencent/hy4.1-flash",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "tencent/hy4.1-flash",
+      "inputPerM": 0.07,
+      "outputPerM": 0.281,
+      "cacheReadPerM": 0.003,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,

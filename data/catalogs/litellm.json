@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-23T10:12:28.834Z",
+  "fetchedAt": "2026-12-24T10:29:00.491Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -347,6 +347,60 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://abliteration.ai/pricing"
+    },
+    {
+      "id": "abliteration/abliterated-model-large-flash-v2",
+      "creator": "abliteration",
+      "slug": "abliterated-model-large-flash-v2",
+      "name": "abliterated-model-large-flash-v2",
+      "kind": "chat",
+      "hostedBy": [
+        "abliteration"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.abliteration.ai/pricing"
+    },
+    {
+      "id": "abliteration/arlen-1",
+      "creator": "abliteration",
+      "slug": "arlen-1",
+      "name": "arlen-1",
+      "kind": "chat",
+      "hostedBy": [
+        "abliteration"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.abliteration.ai/pricing"
     },
     {
       "id": "abliteration/abliterated-model-large-flash",
@@ -21646,8 +21700,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-10-18",
+      "successor": "coralbricks/deepseek-v4.1-flash-fast",
       "sourceUrl": "https://www.coralbricks.ai/pricing"
     },
     {
@@ -21672,8 +21726,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-10-18",
+      "successor": "coralbricks/deepseek-v4.1-flash-fast",
       "sourceUrl": "https://www.coralbricks.ai/pricing"
     },
     {
@@ -21698,8 +21752,8 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-10-18",
+      "successor": "coralbricks/deepseek-v4.1-flash-fast",
       "sourceUrl": "https://www.coralbricks.ai/pricing"
     },
     {
@@ -21714,7 +21768,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 1048576,
+      "maxOutput": 393216,
       "inputModalities": [
         "text",
         "image"
@@ -21741,7 +21795,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 1048576,
+      "maxOutput": 393216,
       "inputModalities": [
         "text",
         "image"
@@ -21768,7 +21822,7 @@
       "releaseDate": null,
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 1048576,
+      "maxOutput": 393216,
       "inputModalities": [
         "text",
         "image"
@@ -21890,6 +21944,243 @@
       "deprecationDate": "2026-07-24",
       "successor": "deepseek-v4-flash",
       "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-flash-0731",
+      "name": "deepseek-v4-flash-0731",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/deepseek-v4-flash-0731"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-pro-0813",
+      "name": "deepseek-v4-pro-0813",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/deepseek-v4-pro-0813"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/deepseek-v4.1-flash"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1017",
+      "name": "deepseek-v4.1-flash-1017",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/deepseek-v4.1-flash-1017"
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "creator": "baidu",
+      "slug": "ernie-5.5-flash-preview",
+      "name": "ernie-5.5-flash-preview",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 1000000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/ernie-5.5-flash-preview"
+    },
+    {
+      "id": "zhipu/glm-5.1",
+      "creator": "zhipu",
+      "slug": "glm-5.1",
+      "name": "glm-5.1",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 200000,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/glm-5.1"
+    },
+    {
+      "id": "zhipu/glm-5.2",
+      "creator": "zhipu",
+      "slug": "glm-5.2",
+      "name": "glm-5.2",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/glm-5.2"
+    },
+    {
+      "id": "zhipu/glm-5.3",
+      "creator": "zhipu",
+      "slug": "glm-5.3",
+      "name": "glm-5.3",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/glm-5.3"
+    },
+    {
+      "id": "zhipu/glm-5.3-flash",
+      "creator": "zhipu",
+      "slug": "glm-5.3-flash",
+      "name": "glm-5.3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "cysuo"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://cysuo.com/model-market/glm-5.3-flash"
     },
     {
       "id": "deepseek/deepseek-v4-flash",
@@ -56931,6 +57222,695 @@
       "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
     },
     {
+      "id": "minimax/minimax-m3",
+      "creator": "minimax",
+      "slug": "minimax-m3",
+      "name": "minimax-m3",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "alibaba/qwen3.6-35b-a3b",
+      "creator": "alibaba",
+      "slug": "qwen3.6-35b-a3b",
+      "name": "qwen3.6-35b-a3b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "alibaba/qwen3.8-27b",
+      "creator": "alibaba",
+      "slug": "qwen3.8-27b",
+      "name": "qwen3.8-27b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "alibaba/qwen4-35b-a3b",
+      "creator": "alibaba",
+      "slug": "qwen4-35b-a3b",
+      "name": "qwen4-35b-a3b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "deepseek/deepseek-v3.1",
+      "creator": "deepseek",
+      "slug": "deepseek-v3.1",
+      "name": "deepseek-v3.1",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 161000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": true,
+      "deprecationDate": "2026-12-21",
+      "successor": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-flash-0731",
+      "name": "deepseek-v4-flash-0731",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-pro-0813",
+      "name": "deepseek-v4-pro-0813",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1017",
+      "name": "deepseek-v4.1-flash-1017",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "creator": "google",
+      "slug": "gemma-4-26b-a4b-it",
+      "name": "gemma-4-26b-a4b-it",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "creator": "google",
+      "slug": "gemma-4-31b-it",
+      "name": "gemma-4-31b-it",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "ibm-granite/granite-4.2-8b",
+      "creator": "ibm-granite",
+      "slug": "granite-4.2-8b",
+      "name": "granite-4.2-8b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "meta/llama-3.1-8b-instruct",
+      "creator": "meta",
+      "slug": "llama-3.1-8b-instruct",
+      "name": "llama-3.1-8b-instruct",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "meta/llama-3.3-70b-instruct",
+      "creator": "meta",
+      "slug": "llama-3.3-70b-instruct",
+      "name": "llama-3.3-70b-instruct",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 128000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "moonshotai/kimi-k2.6",
+      "creator": "moonshotai",
+      "slug": "kimi-k2.6",
+      "name": "kimi-k2.6",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "moonshotai/kimi-k2.7-code",
+      "creator": "moonshotai",
+      "slug": "kimi-k2.7-code",
+      "name": "kimi-k2.7-code",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "nvidia/nvidia-nemotron-3-ultra-550b-a55b",
+      "creator": "nvidia",
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "name": "nvidia-nemotron-3-ultra-550b-a55b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2026-12-21",
+      "successor": "coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "nvidia/nvidia-nemotron-3.5-lightning-30b-a3b",
+      "creator": "nvidia",
+      "slug": "nvidia-nemotron-3.5-lightning-30b-a3b",
+      "name": "nvidia-nemotron-3.5-lightning-30b-a3b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b",
+      "creator": "nvidia",
+      "slug": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+      "name": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "creator": "openai",
+      "slug": "gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "creator": "openai",
+      "slug": "gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "creator": "reflection",
+      "slug": "beam-1.0-501b-a23b",
+      "name": "beam-1.0-501b-a23b",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "zhipu/glm-5.2",
+      "creator": "zhipu",
+      "slug": "glm-5.2",
+      "name": "glm-5.2",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "zhipu/glm-5.3",
+      "creator": "zhipu",
+      "slug": "glm-5.3",
+      "name": "glm-5.3",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
+      "id": "zhipu/glm-5.3-flash",
+      "creator": "zhipu",
+      "slug": "glm-5.3-flash",
+      "name": "glm-5.3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "coreweave"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
+    },
+    {
       "id": "deepseek/deepseek-r1-0528",
       "creator": "deepseek",
       "slug": "deepseek-r1-0528",
@@ -67837,6 +68817,220 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-pro",
+      "name": "deepseek-v4-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4-pro"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro:cloud",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-pro:cloud",
+      "name": "deepseek-v4-pro:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4-pro"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4.1-flash"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash:cloud",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash:cloud",
+      "name": "deepseek-v4.1-flash:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4.1-flash"
+    },
+    {
+      "id": "zhipu/glm-5.3-flash",
+      "creator": "zhipu",
+      "slug": "glm-5.3-flash",
+      "name": "glm-5.3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.3-flash"
+    },
+    {
+      "id": "zhipu/glm-5.3-flash:cloud",
+      "creator": "zhipu",
+      "slug": "glm-5.3-flash:cloud",
+      "name": "glm-5.3-flash:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.3-flash"
+    },
+    {
+      "id": "zhipu/glm-5.4",
+      "creator": "zhipu",
+      "slug": "glm-5.4",
+      "name": "glm-5.4",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.4"
+    },
+    {
+      "id": "zhipu/glm-5.4:cloud",
+      "creator": "zhipu",
+      "slug": "glm-5.4:cloud",
+      "name": "glm-5.4:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.4"
+    },
+    {
       "id": "openai/gpt-oss:120b-cloud",
       "creator": "openai",
       "slug": "gpt-oss:120b-cloud",
@@ -67913,6 +69107,60 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.1-pro",
+      "name": "kimi-k3.1-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/kimi-k3.1-pro"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:cloud",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.1-pro:cloud",
+      "name": "kimi-k3.1-pro:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/kimi-k3.1-pro"
     },
     {
       "id": "meta/llama2",
@@ -68381,6 +69629,274 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-pro",
+      "name": "deepseek-v4-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4-pro"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro:cloud",
+      "creator": "deepseek",
+      "slug": "deepseek-v4-pro:cloud",
+      "name": "deepseek-v4-pro:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4-pro"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4.1-flash"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash:cloud",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash:cloud",
+      "name": "deepseek-v4.1-flash:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/deepseek-v4.1-flash"
+    },
+    {
+      "id": "zhipu/glm-5.3-flash",
+      "creator": "zhipu",
+      "slug": "glm-5.3-flash",
+      "name": "glm-5.3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.3-flash"
+    },
+    {
+      "id": "zhipu/glm-5.3-flash:cloud",
+      "creator": "zhipu",
+      "slug": "glm-5.3-flash:cloud",
+      "name": "glm-5.3-flash:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.3-flash"
+    },
+    {
+      "id": "zhipu/glm-5.4",
+      "creator": "zhipu",
+      "slug": "glm-5.4",
+      "name": "glm-5.4",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.4"
+    },
+    {
+      "id": "zhipu/glm-5.4:cloud",
+      "creator": "zhipu",
+      "slug": "glm-5.4:cloud",
+      "name": "glm-5.4:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/glm-5.4"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.1-pro",
+      "name": "kimi-k3.1-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/kimi-k3.1-pro"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:cloud",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.1-pro:cloud",
+      "name": "kimi-k3.1-pro:cloud",
+      "kind": "chat",
+      "hostedBy": [
+        "ollama_chat"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://ollama.com/library/kimi-k3.1-pro"
     },
     {
       "id": "openai/omni-moderation-2024-09-26",
@@ -88351,7 +89867,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 131000,
+      "contextWindow": 131072,
       "maxOutput": 131072,
       "inputModalities": [
         "text"
@@ -88364,7 +89880,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -88377,7 +89893,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 131000,
+      "contextWindow": 131072,
       "maxOutput": 131072,
       "inputModalities": [
         "text"
@@ -88390,7 +89906,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "moonshotai/kimi-k2.5",
@@ -88430,7 +89946,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 128000,
+      "contextWindow": 131072,
       "maxOutput": 128000,
       "inputModalities": [
         "text"
@@ -88443,7 +89959,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "deepseek/deepseek-v3.1",
@@ -88456,7 +89972,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 128000,
+      "contextWindow": 161000,
       "maxOutput": 128000,
       "inputModalities": [
         "text"
@@ -88469,7 +89985,7 @@
       "toolCall": null,
       "deprecationDate": "2026-12-21",
       "successor": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "meta/llama-3.3-70b-instruct",
@@ -88495,7 +90011,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "ibm/granite-3-8b-instruct",
@@ -110619,7 +112135,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text"
@@ -110632,7 +112148,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "deepseek/deepseek-v4-pro",
@@ -110671,7 +112187,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -110685,7 +112201,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "ibm-granite/granite-4.1-8b",
@@ -110776,7 +112292,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -110790,7 +112306,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "moonshotai/kimi-k2.7-code",
@@ -110803,7 +112319,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -110817,7 +112333,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "moonshotai/kimi-k2.6",
@@ -110830,7 +112346,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -110844,7 +112360,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "nvidia/nvidia-nemotron-3.5-lightning-30b-a3b",
@@ -110857,7 +112373,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text"
@@ -110870,7 +112386,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "nvidia/nvidia-nemotron-3-ultra-550b-a55b",
@@ -110883,7 +112399,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text"
@@ -110896,7 +112412,7 @@
       "toolCall": null,
       "deprecationDate": "2026-12-21",
       "successor": "wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "alibaba/qwen3-14b-instruct",
@@ -110935,7 +112451,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -110949,7 +112465,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "alibaba/qwen3.6-35b-a3b",
@@ -110962,7 +112478,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -110976,7 +112492,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "alibaba/qwen3.6-27b",
@@ -111069,7 +112585,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": null,
       "inputModalities": [
         "text"
@@ -111082,7 +112598,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -111095,7 +112611,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 131000,
+      "contextWindow": 131072,
       "maxOutput": null,
       "inputModalities": [
         "text"
@@ -111108,7 +112624,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "zhipu/glm-5.2",
@@ -111121,7 +112637,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 1048576,
       "maxOutput": 262144,
       "inputModalities": [
         "text"
@@ -111134,7 +112650,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "openai/gpt-oss-120b-turbo",
@@ -125444,7 +126960,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": 1048576,
       "inputModalities": [
         "text",
@@ -125458,7 +126974,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -125471,7 +126987,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 262000,
+      "contextWindow": 262144,
       "maxOutput": 262144,
       "inputModalities": [
         "text",
@@ -125485,7 +127001,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://wandb.ai/site/pricing/tokens/"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "zhipu/glm-5.3-flash",
@@ -125498,7 +127014,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": null,
       "inputModalities": [
         "text",
@@ -125512,7 +127028,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -132220,7 +133736,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": 943718,
       "inputModalities": [
         "text",
@@ -132234,7 +133750,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "reflection/beam-1.0-501b-a23b",
@@ -132780,7 +134296,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": null,
       "inputModalities": [
         "text"
@@ -132793,7 +134309,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "zhipu/glm-5.3",
@@ -132806,7 +134322,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": null,
       "inputModalities": [
         "text"
@@ -132819,7 +134335,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "microsoft/mai-code-1.1-flash",
@@ -134045,6 +135561,194 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "id": "oathbreaker/oathbreaker-glm-5.3",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-glm-5.3",
+      "name": "oathbreaker-glm-5.3",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/docs"
+    },
+    {
+      "id": "oathbreaker/oathbreaker-glm-5.3-flash",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-glm-5.3-flash",
+      "name": "oathbreaker-glm-5.3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated"
+    },
+    {
+      "id": "oathbreaker/oathbreaker-deepseek-v4.1-flash",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-deepseek-v4.1-flash",
+      "name": "oathbreaker-deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+    },
+    {
+      "id": "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-deepseek-v4.1-flash-1214",
+      "name": "oathbreaker-deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated"
+    },
+    {
+      "id": "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-deepseek-v4.1-flash-fast",
+      "name": "oathbreaker-deepseek-v4.1-flash-fast",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/docs"
+    },
+    {
+      "id": "oathbreaker/oathbreaker-kimi-k3.1-pro",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-kimi-k3.1-pro",
+      "name": "oathbreaker-kimi-k3.1-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 24576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated"
+    },
+    {
+      "id": "oathbreaker/oathbreaker-qwen4-35b-a3b",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-qwen4-35b-a3b",
+      "name": "oathbreaker-qwen4-35b-a3b",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 24576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated"
     },
     {
       "id": "zhipu/glm-5.3-abliterated",
@@ -137864,7 +139568,7 @@
       ],
       "openWeights": null,
       "reasoning": null,
-      "toolCall": false,
+      "toolCall": true,
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://docs.fireworks.ai/serverless/pricing.md"
@@ -144887,7 +146591,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": 1048576,
       "inputModalities": [
         "text",
@@ -144901,7 +146605,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+      "sourceUrl": "https://trace.wandb.ai/inference/modelsdev/models"
     },
     {
       "id": "microsoft/cohere-rerank-v5-pro",
@@ -202991,7 +204695,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 1049000,
+      "contextWindow": 1048576,
       "maxOutput": 1048576,
       "inputModalities": [
         "text",
@@ -203108,7 +204812,7 @@
       ],
       "openWeights": null,
       "reasoning": null,
-      "toolCall": false,
+      "toolCall": true,
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://docs.fireworks.ai/serverless/pricing.md"
@@ -204309,6 +206013,243 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://fal.ai/models/comfy-org/tatami/image-to-material"
+    },
+    {
+      "id": "v7.5/text-to-3d",
+      "creator": "v7.5",
+      "slug": "text-to-3d",
+      "name": "text-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meshy/v7.5/text-to-3d"
+    },
+    {
+      "id": "v7.5/image-to-3d",
+      "creator": "v7.5",
+      "slug": "image-to-3d",
+      "name": "image-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meshy/v7.5/image-to-3d"
+    },
+    {
+      "id": "v7.5/multi-image-to-3d",
+      "creator": "v7.5",
+      "slug": "multi-image-to-3d",
+      "name": "multi-image-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meshy/v7.5/multi-image-to-3d"
+    },
+    {
+      "id": "t3-preview/text-to-3d",
+      "creator": "t3-preview",
+      "slug": "text-to-3d",
+      "name": "text-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meshy/t3-preview/text-to-3d"
+    },
+    {
+      "id": "t3-preview/image-to-3d",
+      "creator": "t3-preview",
+      "slug": "image-to-3d",
+      "name": "image-to-3d",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/meshy/t3-preview/image-to-3d"
+    },
+    {
+      "id": "seed3d/v3",
+      "creator": "seed3d",
+      "slug": "v3",
+      "name": "v3",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/bytedance/seed3d/v3"
+    },
+    {
+      "id": "v3/texture",
+      "creator": "v3",
+      "slug": "texture",
+      "name": "texture",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/bytedance/seed3d/v3/texture"
+    },
+    {
+      "id": "google/gemini-helium-cyber-permissive",
+      "creator": "google",
+      "slug": "gemini-helium-cyber-permissive",
+      "name": "gemini-helium-cyber-permissive",
+      "kind": "chat",
+      "hostedBy": [
+        "vertex_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+    },
+    {
+      "id": "v4.5-preview/reference-to-video",
+      "creator": "v4.5-preview",
+      "slug": "reference-to-video",
+      "name": "reference-to-video",
+      "kind": "video",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/kling/v4.5-preview/reference-to-video"
     }
   ],
   "prices": [
@@ -204371,6 +206312,32 @@
       "upstreamId": "abliteration/abliterated-model-large-v2",
       "inputPerM": 3,
       "outputPerM": 5,
+      "cacheReadPerM": 0.3,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "abliteration/abliterated-model-large-flash-v2",
+      "source": "litellm",
+      "provider": "abliteration",
+      "upstreamId": "abliteration/abliterated-model-large-flash-v2",
+      "inputPerM": 1,
+      "outputPerM": 2,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "abliteration/arlen-1",
+      "source": "litellm",
+      "provider": "abliteration",
+      "upstreamId": "abliteration/arlen-1",
+      "inputPerM": 3,
+      "outputPerM": 10,
       "cacheReadPerM": 0.3,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -213105,10 +215072,10 @@
       "source": "litellm",
       "provider": "coralbricks",
       "upstreamId": "coralbricks/deepseek-v4.1-flash-fast",
-      "inputPerM": 0.01,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0.09,
+      "inputPerM": 0.325,
+      "outputPerM": 1.3,
+      "cacheReadPerM": 0.0065,
+      "cacheWritePerM": 0.325,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -213118,10 +215085,10 @@
       "source": "litellm",
       "provider": "coralbricks",
       "upstreamId": "coralbricks/deepseek-v4.1-flash-fast-fp4",
-      "inputPerM": 0.01,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0.09,
+      "inputPerM": 0.325,
+      "outputPerM": 1.3,
+      "cacheReadPerM": 0.0065,
+      "cacheWritePerM": 0.325,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -213131,10 +215098,10 @@
       "source": "litellm",
       "provider": "coralbricks",
       "upstreamId": "coralbricks/deepseek-v4.1-flash",
-      "inputPerM": 0.01,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0.09,
+      "inputPerM": 0.19,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.008,
+      "cacheWritePerM": 0.19,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -213186,6 +215153,123 @@
       "inputPerM": 0.28,
       "outputPerM": 0.42,
       "cacheReadPerM": 0.028,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-flash-0731",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/deepseek-v4-flash-0731",
+      "inputPerM": 0.447414,
+      "outputPerM": 1.34224,
+      "cacheReadPerM": 0.014914,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-pro-0813",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/deepseek-v4-pro-0813",
+      "inputPerM": 1.34224,
+      "outputPerM": 4.02673,
+      "cacheReadPerM": 0.044741,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/deepseek-v4.1-flash",
+      "inputPerM": 0.298276,
+      "outputPerM": 1.1931,
+      "cacheReadPerM": 0.005966,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1017",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/deepseek-v4.1-flash-1017",
+      "inputPerM": 0.298276,
+      "outputPerM": 1.1931,
+      "cacheReadPerM": 0.005966,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "baidu/ernie-5.5-flash-preview",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/ernie-5.5-flash-preview",
+      "inputPerM": 0.149138,
+      "outputPerM": 0.596552,
+      "cacheReadPerM": 0.014914,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.1",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/glm-5.1",
+      "inputPerM": 0.894828,
+      "outputPerM": 3.57931,
+      "cacheReadPerM": 0.089483,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.2",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/glm-5.2",
+      "inputPerM": 1.1931,
+      "outputPerM": 4.17586,
+      "cacheReadPerM": 0.298276,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/glm-5.3",
+      "inputPerM": 1.1931,
+      "outputPerM": 4.17586,
+      "cacheReadPerM": 0.298276,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3-flash",
+      "source": "litellm",
+      "provider": "cysuo",
+      "upstreamId": "cysuo/glm-5.3-flash",
+      "inputPerM": 0.11931,
+      "outputPerM": 0.417586,
+      "cacheReadPerM": 0.034302,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -222578,6 +224662,344 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "minimax/minimax-m3",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/MiniMaxAI/MiniMax-M3",
+      "inputPerM": 0.23,
+      "outputPerM": 0.96,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "alibaba/qwen3.6-35b-a3b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/Qwen/Qwen3.6-35B-A3B",
+      "inputPerM": 0.1,
+      "outputPerM": 0.89,
+      "cacheReadPerM": 0.035,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "alibaba/qwen3.8-27b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/Qwen/Qwen3.8-27B",
+      "inputPerM": 0.2,
+      "outputPerM": 1.25,
+      "cacheReadPerM": 0.15,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "alibaba/qwen4-35b-a3b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/Qwen/Qwen4-35B-A3B",
+      "inputPerM": 0.06,
+      "outputPerM": 0.36,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v3.1",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/deepseek-ai/DeepSeek-V3.1",
+      "inputPerM": 0.5,
+      "outputPerM": 1.5,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-flash-0731",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/deepseek-ai/DeepSeek-V4-Flash-0731",
+      "inputPerM": 0.06,
+      "outputPerM": 0.18,
+      "cacheReadPerM": 0.015,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-pro-0813",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "inputPerM": 1.27,
+      "outputPerM": 3.96,
+      "cacheReadPerM": 0.044,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash",
+      "inputPerM": 0.13,
+      "outputPerM": 0.59,
+      "cacheReadPerM": 0.002,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1017",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "inputPerM": 0.3,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/google/gemma-4-26B-A4B-it",
+      "inputPerM": 0.1,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemma-4-31b-it",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/google/gemma-4-31B-it",
+      "inputPerM": 0.1,
+      "outputPerM": 0.34,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "ibm-granite/granite-4.2-8b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/ibm-granite/granite-4.2-8b",
+      "inputPerM": 0.06,
+      "outputPerM": 0.15,
+      "cacheReadPerM": 0.015,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "meta/llama-3.1-8b-instruct",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/meta-llama/Llama-3.1-8B-Instruct",
+      "inputPerM": 0.22,
+      "outputPerM": 0.22,
+      "cacheReadPerM": 0.22,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "meta/llama-3.3-70b-instruct",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/meta-llama/Llama-3.3-70B-Instruct",
+      "inputPerM": 0.71,
+      "outputPerM": 0.71,
+      "cacheReadPerM": 0.71,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k2.6",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/moonshotai/Kimi-K2.6",
+      "inputPerM": 0.65,
+      "outputPerM": 3.41,
+      "cacheReadPerM": 0.15,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k2.7-code",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/moonshotai/Kimi-K2.7-Code",
+      "inputPerM": 0.6,
+      "outputPerM": 3,
+      "cacheReadPerM": 0.12,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "nvidia/nvidia-nemotron-3-ultra-550b-a55b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+      "inputPerM": 0.5,
+      "outputPerM": 2.15,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "nvidia/nvidia-nemotron-3.5-lightning-30b-a3b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
+      "inputPerM": 0.05,
+      "outputPerM": 0.16,
+      "cacheReadPerM": 0.01,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+      "inputPerM": 0.15,
+      "outputPerM": 0.47,
+      "cacheReadPerM": 0.02,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-oss-120b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/openai/gpt-oss-120b",
+      "inputPerM": 0.03,
+      "outputPerM": 0.17,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-oss-20b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/openai/gpt-oss-20b",
+      "inputPerM": 0.03,
+      "outputPerM": 0.13,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "reflection/beam-1.0-501b-a23b",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/reflection/Beam-1.0-501B-A23B",
+      "inputPerM": 0.26,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.04,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.2",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/zai-org/GLM-5.2",
+      "inputPerM": 0.62,
+      "outputPerM": 2.42,
+      "cacheReadPerM": 0.14,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/zai-org/GLM-5.3",
+      "inputPerM": 0.75,
+      "outputPerM": 3,
+      "cacheReadPerM": 0.19,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3-flash",
+      "source": "litellm",
+      "provider": "coreweave",
+      "upstreamId": "coreweave/zai-org/GLM-5.3-Flash",
+      "inputPerM": 0.12,
+      "outputPerM": 0.38,
+      "cacheReadPerM": 0.02,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "deepseek/deepseek-r1-0528",
       "source": "litellm",
       "provider": "crusoe",
@@ -224534,7 +226956,7 @@
       "upstreamId": "mistral/zai-glm-5-4",
       "inputPerM": 1.4,
       "outputPerM": 4.4,
-      "cacheReadPerM": 0.14,
+      "cacheReadPerM": 0.18,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -227323,6 +229745,110 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "deepseek/deepseek-v4-pro",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/deepseek-v4-pro",
+      "inputPerM": 1.32,
+      "outputPerM": 3.96,
+      "cacheReadPerM": 0.044,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-pro:cloud",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/deepseek-v4-pro:cloud",
+      "inputPerM": 1.32,
+      "outputPerM": 3.96,
+      "cacheReadPerM": 0.044,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/deepseek-v4.1-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash:cloud",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/deepseek-v4.1-flash:cloud",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3-flash",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/glm-5.3-flash",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3-flash:cloud",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/glm-5.3-flash:cloud",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/glm-5.4",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4:cloud",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/glm-5.4:cloud",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "openai/gpt-oss:120b-cloud",
       "source": "litellm",
       "provider": "ollama",
@@ -227356,6 +229882,32 @@
       "inputPerM": 0,
       "outputPerM": 0,
       "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.1-pro",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/kimi-k3.1-pro",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.1-pro:cloud",
+      "source": "litellm",
+      "provider": "ollama",
+      "upstreamId": "ollama/kimi-k3.1-pro:cloud",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -227590,6 +230142,136 @@
       "inputPerM": 0,
       "outputPerM": 0,
       "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-pro",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/deepseek-v4-pro",
+      "inputPerM": 1.32,
+      "outputPerM": 3.96,
+      "cacheReadPerM": 0.044,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-pro:cloud",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/deepseek-v4-pro:cloud",
+      "inputPerM": 1.32,
+      "outputPerM": 3.96,
+      "cacheReadPerM": 0.044,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/deepseek-v4.1-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash:cloud",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/deepseek-v4.1-flash:cloud",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3-flash",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/glm-5.3-flash",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.3-flash:cloud",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/glm-5.3-flash:cloud",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/glm-5.4",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4:cloud",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/glm-5.4:cloud",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.1-pro",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/kimi-k3.1-pro",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.1-pro:cloud",
+      "source": "litellm",
+      "provider": "ollama_chat",
+      "upstreamId": "ollama_chat/kimi-k3.1-pro:cloud",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -234349,7 +237031,7 @@
       "upstreamId": "wandb/openai/gpt-oss-120b",
       "inputPerM": 0.03,
       "outputPerM": 0.17,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.03,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -234362,7 +237044,7 @@
       "upstreamId": "wandb/openai/gpt-oss-20b",
       "inputPerM": 0.03,
       "outputPerM": 0.13,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.03,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -234388,7 +237070,7 @@
       "upstreamId": "wandb/meta-llama/Llama-3.1-8B-Instruct",
       "inputPerM": 0.22,
       "outputPerM": 0.22,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.22,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -234414,7 +237096,7 @@
       "upstreamId": "wandb/meta-llama/Llama-3.3-70B-Instruct",
       "inputPerM": 0.71,
       "outputPerM": 0.71,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.71,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -243993,9 +246675,9 @@
       "source": "litellm",
       "provider": "wandb",
       "upstreamId": "wandb/deepseek-ai/DeepSeek-V4-Flash-0731",
-      "inputPerM": 0.13,
-      "outputPerM": 0.27,
-      "cacheReadPerM": 0.05,
+      "inputPerM": 0.06,
+      "outputPerM": 0.18,
+      "cacheReadPerM": 0.015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -244021,7 +246703,7 @@
       "upstreamId": "wandb/google/gemma-4-31B-it",
       "inputPerM": 0.1,
       "outputPerM": 0.34,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.1,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -244110,9 +246792,9 @@
       "source": "litellm",
       "provider": "wandb",
       "upstreamId": "wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
-      "inputPerM": 0.07,
-      "outputPerM": 0.2,
-      "cacheReadPerM": 0.04,
+      "inputPerM": 0.05,
+      "outputPerM": 0.16,
+      "cacheReadPerM": 0.01,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -244149,8 +246831,8 @@
       "source": "litellm",
       "provider": "wandb",
       "upstreamId": "wandb/Qwen/Qwen3.8-27B",
-      "inputPerM": 0.4,
-      "outputPerM": 3,
+      "inputPerM": 0.2,
+      "outputPerM": 1.25,
       "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -244214,7 +246896,7 @@
       "source": "litellm",
       "provider": "wandb",
       "upstreamId": "wandb/deepseek-ai/DeepSeek-V4-Pro-0813",
-      "inputPerM": 1.31,
+      "inputPerM": 1.27,
       "outputPerM": 3.96,
       "cacheReadPerM": 0.044,
       "cacheWritePerM": null,
@@ -253756,7 +256438,7 @@
       "source": "litellm",
       "provider": "wandb",
       "upstreamId": "wandb/reflection/Beam-1.0-501B-A23B",
-      "inputPerM": 0.3,
+      "inputPerM": 0.26,
       "outputPerM": 1,
       "cacheReadPerM": 0.04,
       "cacheWritePerM": null,
@@ -254306,6 +256988,97 @@
       "outputPerM": 5,
       "cacheReadPerM": 0.05,
       "cacheWritePerM": 1.25,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "oathbreaker/oathbreaker-glm-5.3",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-glm-5.3",
+      "inputPerM": 3,
+      "outputPerM": 4,
+      "cacheReadPerM": 0.3,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "oathbreaker/oathbreaker-glm-5.3-flash",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-glm-5.3-flash",
+      "inputPerM": 0.4,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "oathbreaker/oathbreaker-deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-deepseek-v4.1-flash",
+      "inputPerM": 0.4,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214",
+      "inputPerM": 0.4,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast",
+      "inputPerM": 0.5,
+      "outputPerM": 1.5,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "oathbreaker/oathbreaker-kimi-k3.1-pro",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-kimi-k3.1-pro",
+      "inputPerM": 4.5,
+      "outputPerM": 7,
+      "cacheReadPerM": 0.45,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "oathbreaker/oathbreaker-qwen4-35b-a3b",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-qwen4-35b-a3b",
+      "inputPerM": 0.16,
+      "outputPerM": 0.48,
+      "cacheReadPerM": 0.02,
+      "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -259451,7 +262224,7 @@
       "provider": "wandb",
       "upstreamId": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "inputPerM": 0.3,
-      "outputPerM": 1.2,
+      "outputPerM": 0.6,
       "cacheReadPerM": 0.006,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -273740,6 +276513,19 @@
       "inputPerM": 0.3,
       "outputPerM": 1.2,
       "cacheReadPerM": 0.007,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-helium-cyber-permissive",
+      "source": "litellm",
+      "provider": "vertex_ai",
+      "upstreamId": "vertex_ai/gemini-helium-cyber-permissive",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

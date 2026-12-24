@@ -2,7 +2,7 @@
   "id": "amazon",
   "cik": 1018724,
   "name": "AMAZON COM INC",
-  "fetchedAt": "2026-12-23T10:12:30.070Z",
+  "fetchedAt": "2026-12-24T10:29:01.119Z",
   "concepts": {
     "RevenueFromContractWithCustomerExcludingAssessedTax": {
       "label": "Revenue from Contract with Customer, Excluding Assessed Tax",

@@ -1,8 +1,35 @@
 {
   "source": "openrouter",
-  "fetchedAt": "2026-12-23T10:12:28.834Z",
+  "fetchedAt": "2026-12-24T10:29:00.491Z",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
   "models": [
+    {
+      "id": "tencent/hy4.1-flash",
+      "creator": "tencent",
+      "slug": "hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-12-24",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": true,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash"
+    },
     {
       "id": "openai/gpt-6.2-cyber",
       "creator": "openai",
@@ -476,6 +503,32 @@
       "sourceUrl": "https://openrouter.ai/juice/juice-1"
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "creator": "scaledown",
+      "slug": "toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-12-15",
+      "knowledgeCutoff": null,
+      "contextWindow": 100000,
+      "maxOutput": 90000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": false,
+      "reasoning": false,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/scaledown/toolcall-fast"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "creator": "deepseek",
       "slug": "deepseek-v4.1-flash-1214",
@@ -487,7 +540,7 @@
       "releaseDate": "2026-12-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 4096,
+      "maxOutput": 943718,
       "inputModalities": [
         "text",
         "image"
@@ -541,7 +594,7 @@
       "releaseDate": "2026-12-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 65536,
       "inputModalities": [
         "text",
         "image"
@@ -1679,7 +1732,7 @@
       "releaseDate": "2026-11-16",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 65536,
+      "maxOutput": 471859,
       "inputModalities": [
         "text",
         "image"
@@ -2043,7 +2096,7 @@
       "releaseDate": "2026-11-09",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 524288,
       "inputModalities": [
         "text",
         "image",
@@ -2759,7 +2812,7 @@
       "releaseDate": "2026-10-17",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 65536,
       "inputModalities": [
         "text",
         "image"
@@ -4207,7 +4260,7 @@
       "releaseDate": "2026-09-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 4096,
+      "maxOutput": 943718,
       "inputModalities": [
         "text",
         "image"
@@ -4234,7 +4287,7 @@
       "releaseDate": "2026-09-14",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 65536,
       "inputModalities": [
         "text",
         "image"
@@ -5160,7 +5213,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": "2027-01-07",
+      "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/~z-ai/glm-latest:free"
     },
@@ -5290,7 +5343,7 @@
       "openWeights": true,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": "2027-01-07",
+      "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3:free"
     },
@@ -9177,7 +9230,7 @@
       "releaseDate": "2026-02-25",
       "knowledgeCutoff": null,
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 81920,
       "inputModalities": [
         "text",
         "image",
@@ -12120,7 +12173,7 @@
       "releaseDate": "2025-03-13",
       "knowledgeCutoff": "2024-08-31",
       "contextWindow": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "inputModalities": [
         "text",
         "image"
@@ -12939,7 +12992,7 @@
       "releaseDate": "2024-07-23",
       "knowledgeCutoff": "2023-12-31",
       "contextWindow": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "inputModalities": [
         "text"
       ],
@@ -13456,6 +13509,19 @@
   ],
   "prices": [
     {
+      "modelId": "tencent/hy4.1-flash",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "tencent/hy4.1-flash",
+      "inputPerM": 0.035,
+      "outputPerM": 0.1405,
+      "cacheReadPerM": 0.0015,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash"
+    },
+    {
       "modelId": "openai/gpt-6.2-cyber",
       "source": "openrouter",
       "provider": "openrouter",
@@ -13668,8 +13734,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "juice/juice-1",
-      "inputPerM": 3.2,
-      "outputPerM": 17.6,
+      "inputPerM": 4,
+      "outputPerM": 22,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -13677,13 +13743,26 @@
       "sourceUrl": "https://openrouter.ai/juice/juice-1"
     },
     {
+      "modelId": "scaledown/toolcall-fast",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "scaledown/toolcall-fast",
+      "inputPerM": 0.04,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/scaledown/toolcall-fast"
+    },
+    {
       "modelId": "deepseek/deepseek-v4.1-flash-1214",
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1214",
-      "inputPerM": 0.019,
-      "outputPerM": 0.13,
-      "cacheReadPerM": 0.0006,
+      "inputPerM": 0.02,
+      "outputPerM": 0.1,
+      "cacheReadPerM": 0.018,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -13694,8 +13773,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "inputPerM": 0.03,
-      "outputPerM": 0.114,
+      "inputPerM": 0.035,
+      "outputPerM": 0.133,
       "cacheReadPerM": 0.001,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -13707,9 +13786,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1214:tee",
-      "inputPerM": 0.55,
-      "outputPerM": 1.4,
-      "cacheReadPerM": 0.077,
+      "inputPerM": 0.21,
+      "outputPerM": 1.1,
+      "cacheReadPerM": 0.0021,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -13889,8 +13968,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "amazon/ergo-1.0:batch",
-      "inputPerM": 0.448,
-      "outputPerM": 1.357,
+      "inputPerM": 0.485,
+      "outputPerM": 1.466,
       "cacheReadPerM": 0.015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -14058,9 +14137,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "thinkingmachines/inkling-2-mini",
-      "inputPerM": 0.06,
-      "outputPerM": 0.24,
-      "cacheReadPerM": 0.012,
+      "inputPerM": 0.02475,
+      "outputPerM": 0.099,
+      "cacheReadPerM": 0.01176,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -14240,9 +14319,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "tencent/hy4-flash",
-      "inputPerM": 0.07,
-      "outputPerM": 0.281,
-      "cacheReadPerM": 0.003,
+      "inputPerM": 0.035,
+      "outputPerM": 0.1405,
+      "cacheReadPerM": 0.0015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -14412,7 +14491,7 @@
       "inputPerM": 0.1,
       "outputPerM": 0.5,
       "cacheReadPerM": 0.004,
-      "cacheWritePerM": 0.125,
+      "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/meta/muse-ember"
@@ -14723,7 +14802,7 @@
       "upstreamId": "deepseek/deepseek-v4.1-flash-1017",
       "inputPerM": 0.098,
       "outputPerM": 0.294,
-      "cacheReadPerM": 0.00294,
+      "cacheReadPerM": 0.0029,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -14747,9 +14826,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.006,
+      "inputPerM": 0.21,
+      "outputPerM": 1.1,
+      "cacheReadPerM": 0.0021,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15423,9 +15502,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "~deepseek/deepseek-flash-latest",
-      "inputPerM": 0.019,
-      "outputPerM": 0.13,
-      "cacheReadPerM": 0.0006,
+      "inputPerM": 0.02,
+      "outputPerM": 0.1,
+      "cacheReadPerM": 0.018,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15436,9 +15515,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "~deepseek/deepseek-flash-latest:tee",
-      "inputPerM": 0.55,
-      "outputPerM": 1.4,
-      "cacheReadPerM": 0.077,
+      "inputPerM": 0.21,
+      "outputPerM": 1.1,
+      "cacheReadPerM": 0.0021,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15815,7 +15894,7 @@
       "upstreamId": "deepseek/deepseek-v4-flash-vision-exp",
       "inputPerM": 0.2156,
       "outputPerM": 0.6468,
-      "cacheReadPerM": 0.00686,
+      "cacheReadPerM": 0.0069,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17243,8 +17322,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4-pro",
-      "inputPerM": 0.888188,
-      "outputPerM": 1.5082,
+      "inputPerM": 0.89,
+      "outputPerM": 1.5016,
       "cacheReadPerM": 0.2,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -17750,7 +17829,7 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "qwen/qwen3.5-35b-a3b",
-      "inputPerM": 0.15,
+      "inputPerM": 0.14,
       "outputPerM": 1,
       "cacheReadPerM": 0.05,
       "cacheWritePerM": null,
@@ -19154,9 +19233,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemma-3-4b-it",
-      "inputPerM": 0.04,
-      "outputPerM": 0.05,
-      "cacheReadPerM": 0.02,
+      "inputPerM": 0.05,
+      "outputPerM": 0.1,
+      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -19557,9 +19636,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "meta-llama/llama-3.1-8b-instruct",
-      "inputPerM": 0.05,
-      "outputPerM": 0.08,
-      "cacheReadPerM": 0.025,
+      "inputPerM": 0.02,
+      "outputPerM": 0.04,
+      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
