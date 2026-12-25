@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-24T10:29:00.491Z",
+  "fetchedAt": "2026-12-25T10:40:48.202Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -9043,12 +9043,11 @@
       ],
       "releaseDate": "2026-04-20",
       "knowledgeCutoff": "2025-01-01",
-      "contextWindow": 262000,
-      "maxOutput": 262000,
+      "contextWindow": 262144,
+      "maxOutput": 262144,
       "inputModalities": [
         "text",
-        "image",
-        "video"
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -9059,64 +9058,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/kimi-k2.6"
-    },
-    {
-      "id": "moonshotai/kimi-k2.7-code",
-      "creator": "moonshotai",
-      "slug": "kimi-k2.7-code",
-      "name": "Kimi K2.7 Code",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-06-12",
-      "knowledgeCutoff": "2025-01-01",
-      "contextWindow": 256000,
-      "maxOutput": 32768,
-      "inputModalities": [
-        "text",
-        "image",
-        "pdf",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/kimi-k2.7-code"
-    },
-    {
-      "id": "moonshotai/kimi-k2.7-code-highspeed",
-      "creator": "moonshotai",
-      "slug": "kimi-k2.7-code-highspeed",
-      "name": "Kimi K2.7 Code High Speed",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-06-15",
-      "knowledgeCutoff": "2025-01-01",
-      "contextWindow": 262144,
-      "maxOutput": 32768,
-      "inputModalities": [
-        "text",
-        "image",
-        "pdf",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/kimi-k2.7-code-highspeed"
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -18900,33 +18841,7 @@
       "upstreamId": "moonshotai/kimi-k2.6",
       "inputPerM": 0.95,
       "outputPerM": 4,
-      "cacheReadPerM": 0.16,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "moonshotai/kimi-k2.7-code",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "moonshotai/kimi-k2.7-code",
-      "inputPerM": 0.95,
-      "outputPerM": 4,
       "cacheReadPerM": 0.19,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "moonshotai/kimi-k2.7-code-highspeed",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "moonshotai/kimi-k2.7-code-highspeed",
-      "inputPerM": 1.9,
-      "outputPerM": 8,
-      "cacheReadPerM": 0.38,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
