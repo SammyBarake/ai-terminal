@@ -822,5 +822,20 @@
       "prices": 18042,
       "priceChanges": 287
     }
+  },
+  {
+    "at": "2026-12-25T17:09:43.112Z",
+    "cadence": "frequent",
+    "ok": 12,
+    "unchanged": 32,
+    "failed": [
+      "anthropic-news"
+    ],
+    "news": {
+      "total": 3968,
+      "added": 13
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]
