@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2026-12-26T19:57:26.687Z",
+  "generatedAt": "2026-12-26T23:30:16.878Z",
   "count": 4000,
   "items": [
+    {
+      "id": "c16e06c1d1c7d1fe",
+      "title": "b13724",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13724",
+      "publishedAt": "2026-12-26T23:03:29.000Z",
+      "summary": "sycl: use DPAS for F16 KV decode on Xe2 at head size 128 ( #35447 )",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-26T23:29:36.353Z"
+    },
+    {
+      "id": "df3154d939825af9",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T23:29:37.397Z"
+    },
     {
       "id": "30516e5dd478467b",
       "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
@@ -47977,30 +48001,6 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:53.132Z"
-    },
-    {
-      "id": "443cc89610924cdb",
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "link": "https://huggingface.co/blog/3d-lora-finetuning",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "summary": null,
-      "publisher": "Hugging Face Blog",
-      "feedId": "huggingface-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.432Z"
-    },
-    {
-      "id": "9d7729d461cfec39",
-      "title": "Claude Platform release notes — November 12, 2026",
-      "link": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-managed-agents",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "summary": "We’ve launched self-hosted Claude Managed Agents . You run the whole Managed Agents service, not only self-hosted sandboxes , on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default. To request access, contact your Anthropic account team.",
-      "publisher": "Claude Platform release notes",
-      "feedId": "claude-platform-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.192Z"
     }
   ]
 }

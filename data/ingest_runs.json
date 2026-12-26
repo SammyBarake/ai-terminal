@@ -925,5 +925,20 @@
     },
     "statusPages": 5,
     "merge": null
+  },
+  {
+    "at": "2026-12-26T23:30:16.916Z",
+    "cadence": "frequent",
+    "ok": 9,
+    "unchanged": 35,
+    "failed": [
+      "hn-ai"
+    ],
+    "news": {
+      "total": 4000,
+      "added": 4
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]
