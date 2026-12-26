@@ -1,18 +1,114 @@
 {
-  "generatedAt": "2026-12-26T10:08:19.033Z",
-  "count": 3987,
+  "generatedAt": "2026-12-26T15:51:35.981Z",
+  "count": 3991,
   "items": [
+    {
+      "id": "d83acec25e9f409c",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "link": "https://spectrum.ieee.org/analog-ai-chips",
+      "publishedAt": "2026-12-26T15:00:02.000Z",
+      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consum…",
+      "publisher": "IEEE Spectrum AI",
+      "feedId": "ieee-spectrum-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T15:51:08.751Z"
+    },
+    {
+      "id": "c985f427c07c2d7b",
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "publishedAt": "2026-12-26T13:36:24.000Z",
+      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T15:51:08.758Z"
+    },
+    {
+      "id": "a75f74b82b5f1cda",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "publishedAt": "2026-12-26T11:32:50.000Z",
+      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review mi…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T15:51:08.758Z"
+    },
+    {
+      "id": "f7aec79dc6022dc5",
+      "title": "0.181.0-alpha.23",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "publishedAt": "2026-12-26T11:32:45.000Z",
+      "summary": "Release 0.181.0-alpha.23",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-26T15:51:08.422Z"
+    },
+    {
+      "id": "b59f0151e0318b48",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "publishedAt": "2026-12-26T10:19:36.000Z",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#039;s voice, accent and all appeared first on The Decoder .",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T15:51:08.758Z"
+    },
     {
       "id": "abf92da4eea4c9b9",
       "title": "b13721",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
-      "publishedAt": "2026-12-26T09:03:03.000Z",
-      "summary": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake ( #35073 )",
+      "publishedAt": "2026-12-26T10:05:56.000Z",
+      "summary": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake ( #35073 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87056632 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (…",
       "publisher": "llama.cpp releases",
       "feedId": "gh-llama-cpp",
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-26T09:29:12.755Z"
+    },
+    {
+      "id": "1d497d95d90966b0",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "publishedAt": "2026-12-26T09:48:43.000Z",
+      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T15:51:08.758Z"
+    },
+    {
+      "id": "58b880787bcffc83",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "publishedAt": "2026-12-26T09:34:32.000Z",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on T…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T15:51:08.758Z"
+    },
+    {
+      "id": "24f505fa389e45ec",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "publishedAt": "2026-12-26T09:34:13.000Z",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T15:51:08.758Z"
     },
     {
       "id": "a7528c4d20848d93",
@@ -47797,54 +47893,6 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:53.784Z"
-    },
-    {
-      "id": "3dc9865b0abe2274",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "publishedAt": "2026-11-11T15:00:15.000Z",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "publisher": "Google DeepMind Blog",
-      "feedId": "deepmind-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.171Z"
-    },
-    {
-      "id": "f9185bfefc991440",
-      "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
-      "link": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
-      "publishedAt": "2026-11-11T14:21:42.000Z",
-      "summary": "Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon",
-      "publisher": "Last Week in AI",
-      "feedId": "last-week-in-ai",
-      "category": "news",
-      "licence": "Newsletter; headline + link",
-      "fetchedAt": "2026-12-16T22:37:58.071Z"
-    },
-    {
-      "id": "eea3fd754e71c542",
-      "title": "When Does It Actually Make Sense to Put AI Into Products?",
-      "link": "https://spectrum.ieee.org/human-centered-ai-product-design",
-      "publishedAt": "2026-11-11T14:00:02.000Z",
-      "summary": "Over the past few years, the tech industry has rushed to plug a new microchip into every device on the assumption that if you can add AI, you should. Smart-vision toothbrushes , mood-reading household robots , and a host of physical products are invading consumers’ daily lives, reliant on artificial intelligence to learn, predict, and adjust our behavior. But as anyone who’s struggled to update t…",
-      "publisher": "IEEE Spectrum AI",
-      "feedId": "ieee-spectrum-ai",
-      "category": "news",
-      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
-      "fetchedAt": "2026-12-16T22:37:57.023Z"
-    },
-    {
-      "id": "95f23de309084295",
-      "title": "NSF’s X-Labs Program Draws Support From Charities and Investors",
-      "link": "https://spectrum.ieee.org/national-science-foundation-x-labs",
-      "publishedAt": "2026-11-11T13:00:03.000Z",
-      "summary": "When the U.S. National Science Foundation began its X-Labs program in May, the agency said the higher-risk, higher-funded awards would create new kinds of partnerships that would confront urgent scientific and technological challenges. Now the NSF is doubling down on the idea, with an announcement in October that charities, companies, and investment funds would provide X-Lab winners practical sup…",
-      "publisher": "IEEE Spectrum AI",
-      "feedId": "ieee-spectrum-ai",
-      "category": "news",
-      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
-      "fetchedAt": "2026-12-16T22:37:57.023Z"
     }
   ]
 }

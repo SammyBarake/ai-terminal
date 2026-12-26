@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "hash": "b7b2ca1ab5ee14bdef9123fa52b284b2fc3a0c56ae343ea9e30cdcab6839fd39",
+  "hash": "9bc5156cd1405d48debf4cf4af63d03792c2a55d290b9aa2d9286d830362d4a8",
   "bytes": 918604,
-  "fetchedAt": "2026-12-26T09:29:11.265Z",
-  "lastChangedAt": "2026-12-26T09:29:11.265Z",
+  "fetchedAt": "2026-12-26T15:51:06.410Z",
+  "lastChangedAt": "2026-12-26T15:51:06.410Z",
   "lastStatus": 200,
   "finalUrl": "https://openai.com/news/rss.xml",
   "staleSince": null,
