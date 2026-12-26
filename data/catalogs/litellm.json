@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-25T10:40:48.202Z",
+  "fetchedAt": "2026-12-26T10:08:06.396Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -103308,7 +103308,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html"
+      "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
     },
     {
       "id": "openai/gpt-5.6-luna",
@@ -103416,7 +103416,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html"
+      "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
     },
     {
       "id": "openai/gpt-daybreak-blue-5.6-sol",
@@ -103443,7 +103443,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html"
+      "sourceUrl": "https://aws.amazon.com/bedrock/pricing/"
     },
     {
       "id": "openai/gpt-daybreak-blue-6-sol",
@@ -199012,6 +199012,33 @@
       "sourceUrl": "https://support.huaweicloud.com/intl/en-us/price-maas/price-maas-0002.html"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "huawei_maas"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://support.huaweicloud.com/intl/en-us/price-maas/price-maas-0002.html"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash",
       "creator": "deepseek",
       "slug": "deepseek-v4.1-flash",
@@ -210220,6 +210247,33 @@
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
       "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "models/hy4p1-flash",
+      "creator": "models",
+      "slug": "hy4p1-flash",
+      "name": "hy4p1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": null,
       "inputModalities": [
         "text",
         "image"
@@ -247148,10 +247202,10 @@
       "source": "litellm",
       "provider": "bedrock_mantle",
       "upstreamId": "bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol",
-      "inputPerM": 4.4,
-      "outputPerM": 22,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 5.5,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
+      "cacheReadPerM": 0.55,
+      "cacheWritePerM": 6.875,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -247200,10 +247254,10 @@
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "us.openai.gpt-daybreak-blue-5.6-sol",
-      "inputPerM": 4.4,
-      "outputPerM": 22,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 5.5,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
+      "cacheReadPerM": 0.55,
+      "cacheWritePerM": 6.875,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -247213,10 +247267,10 @@
       "source": "litellm",
       "provider": "bedrock_converse",
       "upstreamId": "global.openai.gpt-daybreak-blue-5.6-sol",
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 5,
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -248034,6 +248088,97 @@
       "upstreamId": "snowflake/snowflake-arctic-embed-m-v2.0",
       "inputPerM": 0.07,
       "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "soniox/stt-rt-v5",
+      "source": "litellm",
+      "provider": "soniox",
+      "upstreamId": "soniox/stt-rt-v5",
+      "inputPerM": 4,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "soniox/stt-rt-v6",
+      "source": "litellm",
+      "provider": "soniox",
+      "upstreamId": "soniox/stt-rt-v6",
+      "inputPerM": 4,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "soniox/stt-rt-preview",
+      "source": "litellm",
+      "provider": "soniox",
+      "upstreamId": "soniox/stt-rt-preview",
+      "inputPerM": 4,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "soniox/stt-rt-preview-v2",
+      "source": "litellm",
+      "provider": "soniox",
+      "upstreamId": "soniox/stt-rt-preview-v2",
+      "inputPerM": 4,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "soniox/stt-rt-v3",
+      "source": "litellm",
+      "provider": "soniox",
+      "upstreamId": "soniox/stt-rt-v3",
+      "inputPerM": 4,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "soniox/stt-rt-v3-preview",
+      "source": "litellm",
+      "provider": "soniox",
+      "upstreamId": "soniox/stt-rt-v3-preview",
+      "inputPerM": 4,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "soniox/stt-rt-v4",
+      "source": "litellm",
+      "provider": "soniox",
+      "upstreamId": "soniox/stt-rt-v4",
+      "inputPerM": 4,
+      "outputPerM": null,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -278045,6 +278190,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "huawei_maas",
+      "upstreamId": "huawei_maas/deepseek-v4.1-flash-1214",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "deepseek/deepseek-v4.1-flash",
       "source": "litellm",
       "provider": "huawei_maas",
@@ -282160,6 +282318,19 @@
       "inputPerM": 1.4,
       "outputPerM": 4.4,
       "cacheReadPerM": 0.26,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "models/hy4p1-flash",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/models/hy4p1-flash",
+      "inputPerM": 0.07,
+      "outputPerM": 0.281,
+      "cacheReadPerM": 0.003,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

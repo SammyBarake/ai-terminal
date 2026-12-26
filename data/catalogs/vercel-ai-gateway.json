@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-25T10:40:48.202Z",
+  "fetchedAt": "2026-12-26T10:08:06.396Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -9169,6 +9169,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/kimi-k3.1-pro-highspeed"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-25",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/kimi-k3.2-flash"
     },
     {
       "id": "morph/morph-v3-fast",
@@ -18895,6 +18922,19 @@
       "outputPerM": 20,
       "cacheReadPerM": 0.2,
       "cacheWritePerM": 5,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "moonshotai/kimi-k3.2-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0.3,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"

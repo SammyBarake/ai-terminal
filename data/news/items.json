@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:29:26.355Z",
-  "count": 3981,
+  "generatedAt": "2026-12-26T10:08:19.033Z",
+  "count": 3987,
   "items": [
     {
       "id": "abf92da4eea4c9b9",
@@ -8883,6 +8883,42 @@
       "fetchedAt": "2026-12-25T10:40:49.686Z"
     },
     {
+      "id": "21ff3a9ccbd6720a",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "link": "https://huggingface.co/papers/2612.41052",
+      "publishedAt": "2026-12-23T19:00:00.000Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtr…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-26T10:08:07.508Z"
+    },
+    {
+      "id": "fe7dc7749014d3a2",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "link": "https://huggingface.co/papers/2507.14503",
+      "publishedAt": "2026-12-23T19:00:00.000Z",
+      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the condit…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-26T10:08:07.508Z"
+    },
+    {
+      "id": "751b9474dbaf56f4",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "link": "https://huggingface.co/papers/2612.41450",
+      "publishedAt": "2026-12-23T19:00:00.000Z",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks?…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-26T10:08:07.508Z"
+    },
+    {
       "id": "ed43f991d3278e44",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -14053,6 +14089,18 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2026-12-25T10:40:49.686Z"
+    },
+    {
+      "id": "8cfa332a293d12b7",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "link": "https://huggingface.co/papers/2612.38130",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate obje…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-26T10:08:07.508Z"
     },
     {
       "id": "50cebffa056c42a6",
@@ -20893,6 +20941,30 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2026-12-25T10:40:49.686Z"
+    },
+    {
+      "id": "0766966970b9ff8e",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "link": "https://huggingface.co/papers/2612.34295",
+      "publishedAt": "2026-12-20T19:00:00.000Z",
+      "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought mo…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-26T10:08:07.508Z"
+    },
+    {
+      "id": "c3ebc8acae44f7d7",
+      "title": "Language Models as Observers of Their Own Bias",
+      "link": "https://huggingface.co/papers/2612.34280",
+      "publishedAt": "2026-12-20T19:00:00.000Z",
+      "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 4…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2026-12-26T10:08:07.508Z"
     },
     {
       "id": "45fbfa45c752a4dc",

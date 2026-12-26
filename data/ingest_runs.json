@@ -878,5 +878,24 @@
     },
     "statusPages": 5,
     "merge": null
+  },
+  {
+    "at": "2026-12-26T10:08:19.437Z",
+    "cadence": "daily",
+    "ok": 12,
+    "unchanged": 4,
+    "failed": [
+      "import-ai"
+    ],
+    "news": {
+      "total": 3987,
+      "added": 32
+    },
+    "statusPages": null,
+    "merge": {
+      "models": 6209,
+      "prices": 18086,
+      "priceChanges": 201
+    }
   }
 ]

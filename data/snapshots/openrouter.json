@@ -1,12 +1,12 @@
 {
   "consecutiveFailures": 0,
-  "hash": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
-  "bytes": 983211,
-  "fetchedAt": "2026-12-25T10:40:48.202Z",
-  "lastChangedAt": "2026-12-25T10:40:48.202Z",
+  "hash": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
+  "bytes": 987449,
+  "fetchedAt": "2026-12-26T10:08:06.396Z",
+  "lastChangedAt": "2026-12-26T10:08:06.396Z",
   "lastStatus": 200,
   "finalUrl": "https://openrouter.ai/api/v1/models",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "489 models, 489 prices"
+  "lastSummary": "491 models, 491 prices"
 }

@@ -1,6 +1,6 @@
 {
   "source": "plans-watchlist",
-  "fetchedAt": "2026-12-25T10:40:49.242Z",
+  "fetchedAt": "2026-12-26T10:08:07.046Z",
   "entries": [
     {
       "id": "claude-pricing",
@@ -9,7 +9,7 @@
       "mode": "jsonld-faq",
       "hash": "44769ddea561692f27958a5c184b86bc71d3b864a6cec7e66164ffc00bf38965",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-25T10:40:49.242Z",
+      "lastCheckedAt": "2026-12-26T10:08:07.046Z",
       "lastChangedAt": "2026-12-16T22:37:50.406Z",
       "status": "ok",
       "finalUrl": "https://claude.com/pricing"
@@ -21,7 +21,7 @@
       "mode": "text-hash",
       "hash": "c2b7bef204376ac498470fef321a4910716d2b73dffd777d7aa897535fb953ab",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-25T10:40:49.242Z",
+      "lastCheckedAt": "2026-12-26T10:08:07.046Z",
       "lastChangedAt": "2026-12-19T09:18:58.439Z",
       "status": "ok",
       "finalUrl": "https://chatgpt.com/pricing/"
@@ -33,7 +33,7 @@
       "mode": "jsonld-faq",
       "hash": "f4b72cda5a63f0bca88303a56a0aad984d57bcf023ac8b7ae3a904478ebd8a6c",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-25T10:40:49.242Z",
+      "lastCheckedAt": "2026-12-26T10:08:07.046Z",
       "lastChangedAt": "2026-12-23T10:12:30.089Z",
       "status": "ok",
       "finalUrl": "https://gemini.google/subscriptions/"
@@ -45,7 +45,7 @@
       "mode": "jsonld-faq",
       "hash": "9c49a18dd7f235dff2add50b9fbe25922a20a74a1038e2eb784970df08253aa9",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-25T10:40:49.242Z",
+      "lastCheckedAt": "2026-12-26T10:08:07.046Z",
       "lastChangedAt": "2026-12-16T22:37:50.406Z",
       "status": "ok",
       "finalUrl": "https://github.com/features/copilot/plans"
@@ -57,7 +57,7 @@
       "mode": "text-hash",
       "hash": "0a629f027e3ba1c121a18dc2e2dd4cea2596313e83137d47f0e79a8e9a04a4f2",
       "lastmod": null,
-      "lastCheckedAt": "2026-12-25T10:40:49.242Z",
+      "lastCheckedAt": "2026-12-26T10:08:07.046Z",
       "lastChangedAt": "2026-12-23T10:12:30.089Z",
       "status": "ok",
       "finalUrl": "https://mistral.ai/pricing/"
