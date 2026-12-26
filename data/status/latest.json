@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:31:23.571Z",
+  "generatedAt": "2026-12-26T09:29:26.396Z",
   "pages": [
     {
       "id": "status-claude",
@@ -46,8 +46,8 @@
         }
       ],
       "incidents": [],
-      "updatedAt": "2026-12-26T00:49:31.384Z",
-      "fetchedAt": "2026-12-26T02:31:07.181Z"
+      "updatedAt": "2026-12-26T05:39:22.325Z",
+      "fetchedAt": "2026-12-26T09:29:10.827Z"
     },
     {
       "id": "status-cohere",
@@ -264,15 +264,15 @@
       "incidents": [
         {
           "name": "Mistral Services Impacted",
-          "status": "investigating",
+          "status": "identified",
           "impact": "critical",
           "createdAt": "2026-12-25T16:57:06-08:00",
-          "updatedAt": "2026-12-25T17:41:27-08:00",
+          "updatedAt": "2026-12-25T21:27:21-08:00",
           "url": "https://status.mistral.ai/incidents/2ec0fb3d-a4ea-4184-9d28-85d82cf1f413"
         }
       ],
       "updatedAt": "2026-10-15T11:30:27-07:00",
-      "fetchedAt": "2026-12-26T02:31:07.181Z"
+      "fetchedAt": "2026-12-26T09:29:10.827Z"
     },
     {
       "id": "status-openai",

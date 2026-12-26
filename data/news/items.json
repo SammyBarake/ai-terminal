@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-26T02:31:23.542Z",
-  "count": 3978,
+  "generatedAt": "2026-12-26T09:29:26.355Z",
+  "count": 3981,
   "items": [
+    {
+      "id": "abf92da4eea4c9b9",
+      "title": "b13721",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "publishedAt": "2026-12-26T09:03:03.000Z",
+      "summary": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake ( #35073 )",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-26T09:29:12.755Z"
+    },
+    {
+      "id": "a7528c4d20848d93",
+      "title": "b13720",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13720",
+      "publishedAt": "2026-12-26T08:51:51.000Z",
+      "summary": "sycl: remove the buffer reset hook ( #35122 )",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-26T09:29:12.755Z"
+    },
+    {
+      "id": "5ce172babdfd75a7",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "publishedAt": "2026-12-26T08:12:33.000Z",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T09:29:14.051Z"
+    },
+    {
+      "id": "aef907a3694ed48a",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "publishedAt": "2026-12-26T08:00:06.000Z",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them lo…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-26T09:29:14.051Z"
+    },
+    {
+      "id": "7c0b23f18374a766",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-co…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-26T09:29:14.185Z"
+    },
+    {
+      "id": "38a3ab118c488c3d",
+      "title": "Handwritten Digit Recognition",
+      "link": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+      "publishedAt": "2026-12-26T04:51:38.000Z",
+      "summary": "Comments",
+      "publisher": "Lobsters: ai tag",
+      "feedId": "lobsters-ai",
+      "category": "news",
+      "licence": "Community site; headline + link",
+      "fetchedAt": "2026-12-26T09:29:13.689Z"
+    },
     {
       "id": "7a12a6cce668c8c9",
       "title": "b13719",
@@ -32883,6 +32955,18 @@
       "fetchedAt": "2026-12-18T18:17:36.568Z"
     },
     {
+      "id": "a4e84cf2c970cc33",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "publishedAt": "2026-12-16T23:54:15.000Z",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2026-12-17T04:53:42.613Z"
+    },
+    {
       "id": "b5bf50b2b1854a33",
       "title": "v2.1.351",
       "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
@@ -32905,18 +32989,6 @@
       "category": "news",
       "licence": "HN API MIT; hnrss MIT",
       "fetchedAt": "2026-12-17T04:53:41.948Z"
-    },
-    {
-      "id": "a4e84cf2c970cc33",
-      "title": "datasette-enrichments 0.7a0",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "publishedAt": "2026-12-16T22:37:40.000Z",
-      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update a…",
-      "publisher": "Simon Willison's Weblog",
-      "feedId": "simon-willison",
-      "category": "news",
-      "licence": "Author blog; headline + link",
-      "fetchedAt": "2026-12-17T04:53:42.613Z"
     },
     {
       "id": "5c10f2884401cd89",
@@ -47701,42 +47773,6 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-16T22:37:57.023Z"
-    },
-    {
-      "id": "16070bf57a994ecc",
-      "title": "ChatGPT Plus for veterans and servicemembers",
-      "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-      "publisher": "OpenAI News",
-      "feedId": "openai-news",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:29:14.274Z"
-    },
-    {
-      "id": "202e2010bf9030db",
-      "title": "November 11, 2026",
-      "link": "https://docs.cloud.google.com/gemini/docs/release-notes#November_11_2026",
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "summary": "Other Bug fixes in IntelliJ Various bug fixes and minor product enhancements.",
-      "publisher": "Gemini (Google Cloud) release notes",
-      "feedId": "gemini-cloud-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.344Z"
-    },
-    {
-      "id": "39dc337e7c030aab",
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "link": "https://huggingface.co/blog/qvac/botpsy",
-      "publishedAt": "2026-11-11T05:01:16.000Z",
-      "summary": null,
-      "publisher": "Hugging Face Blog",
-      "feedId": "huggingface-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.432Z"
     }
   ]
 }
