@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"48ea4b71da553ea1de2abc62c2d12eac\"",
-  "hash": "48ea4b71da553ea1de2abc62c2d12eacba9fa78f48f4f12557f8d4c7613575d0",
-  "bytes": 8042,
-  "fetchedAt": "2026-12-26T23:29:34.212Z",
-  "lastChangedAt": "2026-12-26T23:29:34.212Z",
+  "etag": "W/\"a6a5bba9b85c163e15be75c60eaf7c1b\"",
+  "hash": "a6a5bba9b85c163e15be75c60eaf7c1b68d9a7386dc687f471cd7a8784f3d6c5",
+  "bytes": 5759,
+  "fetchedAt": "2026-12-27T02:47:09.366Z",
+  "lastChangedAt": "2026-12-27T02:47:09.366Z",
   "lastStatus": 200,
   "finalUrl": "https://status.mistral.ai/api/v2/summary.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "Degraded Performance; 16 components, 2 open incidents"
+  "lastSummary": "Minor service outage; 16 components, 1 open incidents"
 }

@@ -940,5 +940,18 @@
     },
     "statusPages": 5,
     "merge": null
+  },
+  {
+    "at": "2026-12-27T02:47:28.157Z",
+    "cadence": "frequent",
+    "ok": 11,
+    "unchanged": 34,
+    "failed": [],
+    "news": {
+      "total": 3998,
+      "added": 7
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]

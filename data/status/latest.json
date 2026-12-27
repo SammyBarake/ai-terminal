@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:30:16.914Z",
+  "generatedAt": "2026-12-27T02:47:28.154Z",
   "pages": [
     {
       "id": "status-claude",
@@ -46,8 +46,8 @@
         }
       ],
       "incidents": [],
-      "updatedAt": "2026-12-26T20:49:26.763Z",
-      "fetchedAt": "2026-12-26T23:29:34.211Z"
+      "updatedAt": "2026-12-27T00:39:37.223Z",
+      "fetchedAt": "2026-12-27T02:47:09.366Z"
     },
     {
       "id": "status-cohere",
@@ -193,16 +193,16 @@
       "id": "status-mistral",
       "name": "Mistral",
       "url": "https://status.mistral.ai",
-      "indicator": "critical",
-      "description": "Degraded Performance",
+      "indicator": "minor",
+      "description": "Minor service outage",
       "components": [
         {
           "name": "Completion API",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Embedding API",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "OCR API",
@@ -210,11 +210,11 @@
         },
         {
           "name": "Agents API",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Conversations API",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Fine-Tuning API",
@@ -222,7 +222,7 @@
         },
         {
           "name": "Audio API",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Integrations API",
@@ -250,7 +250,7 @@
         },
         {
           "name": "Responses API",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Skills API",
@@ -269,18 +269,10 @@
           "createdAt": "2026-12-26T12:49:02-08:00",
           "updatedAt": "2026-12-26T13:01:04-08:00",
           "url": "https://status.mistral.ai/incidents/36fc1095-8a41-451f-8c84-c7712612414f"
-        },
-        {
-          "name": "Mistral Services Impacted",
-          "status": "identified",
-          "impact": "critical",
-          "createdAt": "2026-12-25T16:57:06-08:00",
-          "updatedAt": "2026-12-25T21:27:21-08:00",
-          "url": "https://status.mistral.ai/incidents/2ec0fb3d-a4ea-4184-9d28-85d82cf1f413"
         }
       ],
       "updatedAt": "2026-10-15T11:30:27-07:00",
-      "fetchedAt": "2026-12-26T23:29:34.212Z"
+      "fetchedAt": "2026-12-27T02:47:09.366Z"
     },
     {
       "id": "status-openai",
