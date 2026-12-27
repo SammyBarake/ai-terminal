@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-26T10:08:06.396Z",
+  "fetchedAt": "2026-12-27T10:23:16.312Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -1725,34 +1725,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/claude-opus-4.8"
-    },
-    {
-      "id": "anthropic/claude-opus-4.8-fast",
-      "creator": "anthropic",
-      "slug": "claude-opus-4.8-fast",
-      "name": "Claude Opus 4.8 (Fast)",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-05-28",
-      "knowledgeCutoff": "2026-01-01",
-      "contextWindow": 1000000,
-      "maxOutput": 128000,
-      "inputModalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/claude-opus-4.8-fast"
     },
     {
       "id": "anthropic/claude-opus-4.8-batch",
@@ -5746,8 +5718,8 @@
       ],
       "releaseDate": "2026-11-18",
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
-      "maxOutput": 1000000,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
       "inputModalities": [
         "text",
         "image",
@@ -5775,8 +5747,8 @@
       ],
       "releaseDate": "2026-11-18",
       "knowledgeCutoff": null,
-      "contextWindow": 1000000,
-      "maxOutput": 1000000,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
       "inputModalities": [
         "text",
         "image",
@@ -9275,6 +9247,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/drex-max-v2"
+    },
+    {
+      "id": "nace-ai/drex-max-v2.5",
+      "creator": "nace-ai",
+      "slug": "drex-max-v2.5",
+      "name": "Drex Max v2.5",
+      "kind": "other",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-24",
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/drex-max-v2.5"
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -13588,8 +13587,8 @@
       ],
       "releaseDate": "2026-12-23",
       "knowledgeCutoff": null,
-      "contextWindow": 1024000,
-      "maxOutput": 64000,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "inputModalities": [
         "text",
         "image",
@@ -15300,7 +15299,7 @@
       "releaseDate": "2026-08-18",
       "knowledgeCutoff": null,
       "contextWindow": 1000000,
-      "maxOutput": 1000000,
+      "maxOutput": 131072,
       "inputModalities": [
         "text"
       ],
@@ -16166,19 +16165,6 @@
       "outputPerM": 25,
       "cacheReadPerM": 0.5,
       "cacheWritePerM": 6.25,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "anthropic/claude-opus-4.8-fast",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "anthropic/claude-opus-4.8-fast",
-      "inputPerM": 10,
-      "outputPerM": 50,
-      "cacheReadPerM": 1,
-      "cacheWritePerM": 12.5,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
@@ -18979,6 +18965,19 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "nace-ai/drex-max-v2.5",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "nace-ai/drex-max-v2.5",
+      "inputPerM": 0.035,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "nvidia/nemotron-3-super-120b-a12b",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -20855,9 +20854,9 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "tencent/hy4.1-flash",
-      "inputPerM": 0.07,
-      "outputPerM": 0.281,
-      "cacheReadPerM": 0.003,
+      "inputPerM": 0.056,
+      "outputPerM": 0.2248,
+      "cacheReadPerM": 0.0024,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,

@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-26T10:08:06.396Z",
+  "fetchedAt": "2026-12-27T10:23:16.312Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -63172,7 +63172,7 @@
         "text"
       ],
       "openWeights": null,
-      "reasoning": null,
+      "reasoning": true,
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
@@ -67630,8 +67630,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -67656,8 +67656,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -67682,8 +67682,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -67708,8 +67708,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -67734,8 +67734,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -68189,8 +68189,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -68215,8 +68215,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -68397,8 +68397,8 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
+      "deprecationDate": "2026-08-15",
+      "successor": "oci/xai.grok-4.3",
       "sourceUrl": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/pricing"
     },
     {
@@ -135222,7 +135222,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 524288,
+      "contextWindow": 1048576,
       "maxOutput": 32768,
       "inputModalities": [
         "text",
@@ -135249,7 +135249,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 524288,
+      "contextWindow": 1048576,
       "maxOutput": 32768,
       "inputModalities": [
         "text",
@@ -135276,7 +135276,7 @@
       ],
       "releaseDate": null,
       "knowledgeCutoff": null,
-      "contextWindow": 524288,
+      "contextWindow": 1048576,
       "maxOutput": 32768,
       "inputModalities": [
         "text",
@@ -199064,6 +199064,33 @@
       "deprecationDate": "2026-11-30",
       "successor": "huawei_maas/deepseek-v4.1-flash-1017",
       "sourceUrl": "https://support.huaweicloud.com/intl/en-us/price-maas/price-maas-0002.html"
+    },
+    {
+      "id": "zhipu/glm-5.4",
+      "creator": "zhipu",
+      "slug": "glm-5.4",
+      "name": "glm-5.4",
+      "kind": "chat",
+      "hostedBy": [
+        "lyceum"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://lyceum.technology/models/"
     },
     {
       "id": "zhipu/glm-5.3",
@@ -263090,7 +263117,7 @@
       "upstreamId": "empiriolabs/glm-5-2",
       "inputPerM": 1.4,
       "outputPerM": 4.4,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.26,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -263142,7 +263169,7 @@
       "upstreamId": "empiriolabs/glm-5-3-flash",
       "inputPerM": 0.075,
       "outputPerM": 0.25,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.0675,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -263181,7 +263208,7 @@
       "upstreamId": "empiriolabs/kimi-k2-7-code",
       "inputPerM": 0.95,
       "outputPerM": 4,
-      "cacheReadPerM": 0.22,
+      "cacheReadPerM": 0.19,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -278210,6 +278237,19 @@
       "inputPerM": 0.3,
       "outputPerM": 1.2,
       "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5.4",
+      "source": "litellm",
+      "provider": "lyceum",
+      "upstreamId": "lyceum/z-ai/glm-5.4",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.3,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

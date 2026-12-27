@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:53:37.729Z",
+  "generatedAt": "2026-12-27T10:23:29.318Z",
   "count": 4000,
   "items": [
     {
@@ -169,6 +169,18 @@
       "category": "releases",
       "licence": "GitHub Atom feed; project licence MIT",
       "fetchedAt": "2026-12-27T02:47:11.457Z"
+    },
+    {
+      "id": "f966475ed55f7e64",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "link": "https://latent.space/p/goodfire-2/",
+      "publishedAt": "2026-12-26T23:44:20.000Z",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "publisher": "Latent Space",
+      "feedId": "latent-space",
+      "category": "news",
+      "licence": "Substack newsletter; headline + link",
+      "fetchedAt": "2026-12-27T10:23:17.469Z"
     },
     {
       "id": "c16e06c1d1c7d1fe",
@@ -47989,18 +48001,6 @@
       "category": "releases",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:54.192Z"
-    },
-    {
-      "id": "0dc56aa412588977",
-      "title": "[Grok Bot] Elevated errors for some requests",
-      "link": "https://status.x.ai/grok-bot/ps_94275750e294382d",
-      "publishedAt": "2026-11-12T20:08:15.000Z",
-      "summary": "Status: RESOLVED Severity: disruption Resolved: Thu, 12 Nov 2026 21:39:26 GMT Updates: Thu, 12 Nov 2026 21:39:26 GMT Resolved This incident has been resolved. Thu, 12 Nov 2026 20:43:56 GMT Monitoring A fix has been implemented and we are monitoring for service restoration. Thu, 12 Nov 2026 20:33:19 GMT Investigating We've identified the cause and are rolling out a fix. We'll share another update…",
-      "publisher": "xAI status",
-      "feedId": "status-xai",
-      "category": "status",
-      "licence": "Operational feed; display with link",
-      "fetchedAt": "2026-12-16T22:37:52.773Z"
     }
   ]
 }
