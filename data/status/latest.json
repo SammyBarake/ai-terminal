@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:47:28.154Z",
+  "generatedAt": "2026-12-27T09:53:37.773Z",
   "pages": [
     {
       "id": "status-claude",
@@ -46,8 +46,8 @@
         }
       ],
       "incidents": [],
-      "updatedAt": "2026-12-27T00:39:37.223Z",
-      "fetchedAt": "2026-12-27T02:47:09.366Z"
+      "updatedAt": "2026-12-27T09:09:47.438Z",
+      "fetchedAt": "2026-12-27T09:53:19.139Z"
     },
     {
       "id": "status-cohere",
@@ -193,8 +193,8 @@
       "id": "status-mistral",
       "name": "Mistral",
       "url": "https://status.mistral.ai",
-      "indicator": "minor",
-      "description": "Minor service outage",
+      "indicator": "none",
+      "description": "All Systems Operational",
       "components": [
         {
           "name": "Completion API",
@@ -238,7 +238,7 @@
         },
         {
           "name": "Workflows API",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Console",
@@ -261,18 +261,9 @@
           "status": "operational"
         }
       ],
-      "incidents": [
-        {
-          "name": "Investigating issue with Workflows Managed Deployments",
-          "status": "identified",
-          "impact": "minor",
-          "createdAt": "2026-12-26T12:49:02-08:00",
-          "updatedAt": "2026-12-26T13:01:04-08:00",
-          "url": "https://status.mistral.ai/incidents/36fc1095-8a41-451f-8c84-c7712612414f"
-        }
-      ],
+      "incidents": [],
       "updatedAt": "2026-10-15T11:30:27-07:00",
-      "fetchedAt": "2026-12-27T02:47:09.366Z"
+      "fetchedAt": "2026-12-27T09:53:19.139Z"
     },
     {
       "id": "status-openai",
