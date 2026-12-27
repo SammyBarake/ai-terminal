@@ -1,18 +1,90 @@
 {
-  "generatedAt": "2026-12-27T16:49:43.049Z",
+  "generatedAt": "2026-12-27T21:16:27.938Z",
   "count": 4000,
   "items": [
     {
+      "id": "408f7e205f29775d",
+      "title": "0.181.0-alpha.32",
+      "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+      "publishedAt": "2026-12-27T20:29:53.000Z",
+      "summary": "Release 0.181.0-alpha.32",
+      "publisher": "OpenAI Codex releases",
+      "feedId": "gh-codex",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence Apache-2.0",
+      "fetchedAt": "2026-12-27T21:16:02.055Z"
+    },
+    {
+      "id": "29e34979eed55906",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-27T21:16:02.369Z"
+    },
+    {
       "id": "b6e8f21e7bcb6619",
-      "title": "rust-v0.181.0-alpha.31",
+      "title": "0.181.0-alpha.31",
       "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
-      "publishedAt": "2026-12-27T16:13:47.000Z",
+      "publishedAt": "2026-12-27T18:48:35.000Z",
       "summary": "Release 0.181.0-alpha.31",
       "publisher": "OpenAI Codex releases",
       "feedId": "gh-codex",
       "category": "releases",
       "licence": "GitHub Atom feed; project licence Apache-2.0",
       "fetchedAt": "2026-12-27T16:49:42.287Z"
+    },
+    {
+      "id": "f3c4d060f129080f",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "publishedAt": "2026-12-27T18:35:03.000Z",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break enc…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-27T21:16:02.597Z"
+    },
+    {
+      "id": "fbce35d8f6529adb",
+      "title": "b13735",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+      "publishedAt": "2026-12-27T18:07:07.000Z",
+      "summary": "sampling: take top-k candidates straight from the logits when possible ( #32458 ) sampling: take top-k candidates straight from the logits when possible sampling: pass k to set_logits at both call sites sampling: keep tied logits on the top-k fast path gemma-3-270m logits rounded to f16, k = 40: 486 -> 105 us per position, 283 us without the fast path Website: https://llama.app Attestations: http…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-27T21:16:01.460Z"
+    },
+    {
+      "id": "2f990b01c131d59e",
+      "title": "b13734",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+      "publishedAt": "2026-12-27T17:45:11.000Z",
+      "summary": "CUDA: workaround for unroll bug in nvcc <= 12.6 ( #36042 ) On CUDA <= 12.6 (fixed in CUDA 12.8), cudafe++ drops #pragma unroll on a loop when it immediately follows a discarded last branch of an if constexpr. Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-27T16:49:41.591Z"
+    },
+    {
+      "id": "74544e0a32254b45",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "publisher": "TechCrunch AI",
+      "feedId": "techcrunch-ai",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-27T21:16:02.369Z"
     },
     {
       "id": "1a87c6507e32fe7b",
@@ -97,18 +169,6 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-27T16:49:42.578Z"
-    },
-    {
-      "id": "2f990b01c131d59e",
-      "title": "b13734: CUDA: workaround for unroll bug in nvcc <= 12.6 (#36042)",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
-      "publishedAt": "2026-12-27T13:49:43.000Z",
-      "summary": "On CUDA <= 12.6 (fixed in CUDA 12.8), cudafe++ drops #pragma unroll on a loop when it immediately follows a discarded last branch of an if constexpr. Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda.",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-27T16:49:41.591Z"
     },
     {
       "id": "3ccf3e0aa6550c74",
@@ -47941,66 +48001,6 @@
       "category": "news",
       "licence": "Publisher copyright; headline + link display only",
       "fetchedAt": "2026-12-16T22:37:53.432Z"
-    },
-    {
-      "id": "98af3a49dd79da24",
-      "title": "Claude Platform release notes — November 16, 2026",
-      "link": "https://platform.claude.com/docs/en/release-notes/overview#text-watermark-claude-opus-4-6-and-4-5-models",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "summary": "Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic’s text watermark on supported platforms. How Claude marks AI-generated content lists those platforms. If a request to one of these models sets temperature , top_p , or top_k to a non-default value, the text might not carry the watermark. See Text watermark .",
-      "publisher": "Claude Platform release notes",
-      "feedId": "claude-platform-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.192Z"
-    },
-    {
-      "id": "9dc6cd6f9777f0ab",
-      "title": "Claude Platform release notes — November 16, 2026",
-      "link": "https://platform.claude.com/docs/en/release-notes/overview#encryption-key-webhook-events",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "summary": "We’ve added two event types to organization webhooks , which are in beta. We send external_key.failed when your key management service keeps refusing a customer-managed encryption key, and external_key.recovered when the key works again.",
-      "publisher": "Claude Platform release notes",
-      "feedId": "claude-platform-release-notes",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.192Z"
-    },
-    {
-      "id": "f6d65800d033bec4",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "link": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "publishedAt": "2026-11-15T22:00:01.000Z",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "publisher": "OpenAI News",
-      "feedId": "openai-news",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:29:14.274Z"
-    },
-    {
-      "id": "d7ec16f610127af0",
-      "title": "Our new blog for science",
-      "link": "https://openai.com/index/our-new-blog-for-science",
-      "publishedAt": "2026-11-15T22:00:00.000Z",
-      "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "publisher": "OpenAI News",
-      "feedId": "openai-news",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:29:14.274Z"
-    },
-    {
-      "id": "9a415f27a7aaadca",
-      "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
-      "link": "https://huggingface.co/papers/2612.27680",
-      "publishedAt": "2026-11-14T19:00:00.000Z",
-      "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant…",
-      "publisher": "Hugging Face Daily Papers",
-      "feedId": "hf-daily-papers",
-      "category": "research",
-      "licence": "Undocumented public JSON; paper metadata only",
-      "fetchedAt": "2026-12-21T10:42:37.327Z"
     }
   ]
 }

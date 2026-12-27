@@ -1,10 +1,10 @@
 {
   "consecutiveFailures": 0,
-  "etag": "\"dnvo3lveohkd-du5-gzip\"",
-  "lastModified": "Sun, 27 Dec 2026 16:49:02 GMT",
+  "etag": "\"dnvtrua1tjdo-du5-gzip\"",
+  "lastModified": "Sun, 27 Dec 2026 21:15:46 GMT",
   "hash": "03f0abcee826a27b00bf588d0c82e6fa197028687b2534d954e0374f6b5b6ab8",
   "bytes": 17933,
-  "fetchedAt": "2026-12-27T16:49:42.318Z",
+  "fetchedAt": "2026-12-27T21:16:02.181Z",
   "lastChangedAt": "2026-12-27T16:49:42.318Z",
   "lastStatus": 200,
   "finalUrl": "https://lobste.rs/t/ai.rss",
