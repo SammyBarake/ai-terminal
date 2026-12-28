@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-27T10:23:16.312Z",
+  "fetchedAt": "2026-12-28T11:39:07.881Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -6420,32 +6420,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/ampersand-v0.1"
-    },
-    {
-      "id": "inception/mercury-3",
-      "creator": "inception",
-      "slug": "mercury-3",
-      "name": "Mercury 3",
-      "kind": "chat",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-10-19",
-      "knowledgeCutoff": null,
-      "contextWindow": 1000000,
-      "maxOutput": 131072,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": true,
-      "toolCall": true,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/mercury-3"
     },
     {
       "id": "inclusionai/ling-3.0-flash",
@@ -17841,19 +17815,6 @@
       "inputPerM": 1,
       "outputPerM": 5.2,
       "cacheReadPerM": 0.2,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "inception/mercury-3",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "inception/mercury-3",
-      "inputPerM": 0.1,
-      "outputPerM": 0.35,
-      "cacheReadPerM": 0.01,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,

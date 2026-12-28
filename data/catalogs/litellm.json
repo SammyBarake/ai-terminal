@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-27T10:23:16.312Z",
+  "fetchedAt": "2026-12-28T11:39:07.881Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -35392,7 +35392,7 @@
       "toolCall": null,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      "sourceUrl": "https://web.archive.org/web/20241101/https://cohere.com/pricing"
     },
     {
       "id": "amazon/nova-lite-v1:0",
@@ -35820,7 +35820,8 @@
       "contextWindow": 128000,
       "maxOutput": 16384,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -60881,7 +60882,8 @@
       "contextWindow": 1000000,
       "maxOutput": 8192,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -60907,7 +60909,8 @@
       "contextWindow": 10000000,
       "maxOutput": 8192,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -83117,7 +83120,8 @@
       "contextWindow": 1000000,
       "maxOutput": 8192,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -83143,7 +83147,8 @@
       "contextWindow": 10000000,
       "maxOutput": 8192,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -83169,7 +83174,8 @@
       "contextWindow": 128000,
       "maxOutput": 16384,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -120923,6 +120929,32 @@
       "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models"
     },
     {
+      "id": "perplexity/hydra-1-flash",
+      "creator": "perplexity",
+      "slug": "hydra-1-flash",
+      "name": "hydra-1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "perplexity"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models"
+    },
+    {
       "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "creator": "nvidia",
       "slug": "nemotron-3.5-lightning-30b-a3b",
@@ -129195,7 +129227,8 @@
       "contextWindow": 128000,
       "maxOutput": 16384,
       "inputModalities": [
-        "text"
+        "text",
+        "image"
       ],
       "outputModalities": [
         "text"
@@ -129694,6 +129727,32 @@
       "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models"
     },
     {
+      "id": "anthropic/claude-opus-5-6",
+      "creator": "anthropic",
+      "slug": "claude-opus-5-6",
+      "name": "claude-opus-5-6",
+      "kind": "chat",
+      "hostedBy": [
+        "perplexity"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models"
+    },
+    {
       "id": "openai/gpt-6.1-terra",
       "creator": "openai",
       "slug": "gpt-6.1-terra",
@@ -129724,6 +129783,32 @@
       "creator": "openai",
       "slug": "gpt-6.2-astra",
       "name": "gpt-6.2-astra",
+      "kind": "chat",
+      "hostedBy": [
+        "perplexity"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models"
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "creator": "openai",
+      "slug": "gpt-6.3-astra",
+      "name": "gpt-6.3-astra",
       "kind": "chat",
       "hostedBy": [
         "perplexity"
@@ -129926,6 +130011,32 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models#google"
+    },
+    {
+      "id": "google/gemini-helium",
+      "creator": "google",
+      "slug": "gemini-helium",
+      "name": "gemini-helium",
+      "kind": "chat",
+      "hostedBy": [
+        "perplexity"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.perplexity.ai/docs/agent-api/models"
     },
     {
       "id": "xai/grok-4.7",
@@ -198417,6 +198528,58 @@
       "sourceUrl": "https://docs.perplexity.ai/docs/decisions/decisions"
     },
     {
+      "id": "perplexity/guardian-1-decider",
+      "creator": "perplexity",
+      "slug": "guardian-1-decider",
+      "name": "guardian-1-decider",
+      "kind": "other",
+      "hostedBy": [
+        "perplexity"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.perplexity.ai/docs/decisions/guardian"
+    },
+    {
+      "id": "perplexity/guardian-decider-latest",
+      "creator": "perplexity",
+      "slug": "guardian-decider-latest",
+      "name": "guardian-decider-latest",
+      "kind": "chat",
+      "hostedBy": [
+        "unknown"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "id": "perplexity/pplx-decider-flash-v1.3",
       "creator": "perplexity",
       "slug": "pplx-decider-flash-v1.3",
@@ -210314,6 +210477,199 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "google/gemini-decision-1",
+      "creator": "google",
+      "slug": "gemini-decision-1",
+      "name": "gemini-decision-1",
+      "kind": "other",
+      "hostedBy": [
+        "opencode"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://opencode.ai/inference/v1/models"
+    },
+    {
+      "id": "google/gemini-decision-2",
+      "creator": "google",
+      "slug": "gemini-decision-2",
+      "name": "gemini-decision-2",
+      "kind": "other",
+      "hostedBy": [
+        "opencode"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://opencode.ai/inference/v1/models"
+    },
+    {
+      "id": "openai/gpt-6-luna-decision",
+      "creator": "openai",
+      "slug": "gpt-6-luna-decision",
+      "name": "gpt-6-luna-decision",
+      "kind": "other",
+      "hostedBy": [
+        "opencode"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://opencode.ai/inference/v1/models"
+    },
+    {
+      "id": "opencode/jev-1.13",
+      "creator": "opencode",
+      "slug": "jev-1.13",
+      "name": "jev-1.13",
+      "kind": "other",
+      "hostedBy": [
+        "opencode"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 64000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://opencode.ai/inference/v1/models"
+    },
+    {
+      "id": "opencode/jev-1.13-free",
+      "creator": "opencode",
+      "slug": "jev-1.13-free",
+      "name": "jev-1.13-free",
+      "kind": "other",
+      "hostedBy": [
+        "opencode"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 64000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://opencode.ai/inference/v1/models"
+    },
+    {
+      "id": "opencode/jev-1.14",
+      "creator": "opencode",
+      "slug": "jev-1.14",
+      "name": "jev-1.14",
+      "kind": "other",
+      "hostedBy": [
+        "opencode"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 64000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://opencode.ai/inference/v1/models"
+    },
+    {
+      "id": "opencode/jev-1.16",
+      "creator": "opencode",
+      "slug": "jev-1.16",
+      "name": "jev-1.16",
+      "kind": "other",
+      "hostedBy": [
+        "opencode"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 64000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://opencode.ai/inference/v1/models"
     }
   ],
   "prices": [
@@ -222958,7 +223314,7 @@
       "source": "litellm",
       "provider": "cohere",
       "upstreamId": "embed-multilingual-light-v3.0",
-      "inputPerM": 100,
+      "inputPerM": 0.1,
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -235064,7 +235420,7 @@
       "inputPerM": 5,
       "outputPerM": 25,
       "cacheReadPerM": 0.5,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -235077,7 +235433,7 @@
       "inputPerM": 5,
       "outputPerM": 25,
       "cacheReadPerM": 0.5,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -235090,7 +235446,7 @@
       "inputPerM": 5,
       "outputPerM": 25,
       "cacheReadPerM": 0.5,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -235103,7 +235459,7 @@
       "inputPerM": 3,
       "outputPerM": 15,
       "cacheReadPerM": 0.3,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 3.75,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -235116,7 +235472,7 @@
       "inputPerM": 1,
       "outputPerM": 5,
       "cacheReadPerM": 0.1,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 1.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -254213,7 +254569,7 @@
       "inputPerM": 5,
       "outputPerM": 25,
       "cacheReadPerM": 0.5,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -254226,7 +254582,7 @@
       "inputPerM": 5,
       "outputPerM": 25,
       "cacheReadPerM": 0.5,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -254239,7 +254595,7 @@
       "inputPerM": 2,
       "outputPerM": 10,
       "cacheReadPerM": 0.2,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 2.5,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -254252,7 +254608,7 @@
       "inputPerM": 3,
       "outputPerM": 15,
       "cacheReadPerM": 0.3,
-      "cacheWritePerM": null,
+      "cacheWritePerM": 3.75,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -254600,6 +254956,19 @@
       "source": "litellm",
       "provider": "perplexity",
       "upstreamId": "perplexity/perplexity/glm-5.3-flash",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "perplexity/hydra-1-flash",
+      "source": "litellm",
+      "provider": "perplexity",
+      "upstreamId": "perplexity/perplexity/hydra-1-flash",
       "inputPerM": 0.15,
       "outputPerM": 0.5,
       "cacheReadPerM": 0.03,
@@ -258613,6 +258982,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "anthropic/claude-opus-5-6",
+      "source": "litellm",
+      "provider": "perplexity",
+      "upstreamId": "perplexity/anthropic/claude-opus-5-6",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 5,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "openai/gpt-6.1-terra",
       "source": "litellm",
       "provider": "perplexity",
@@ -258630,6 +259012,19 @@
       "source": "litellm",
       "provider": "perplexity",
       "upstreamId": "perplexity/openai/gpt-6.2-astra",
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "cacheReadPerM": 0.4,
+      "cacheWritePerM": 10,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-6.3-astra",
+      "source": "litellm",
+      "provider": "perplexity",
+      "upstreamId": "perplexity/openai/gpt-6.3-astra",
       "inputPerM": 8,
       "outputPerM": 40,
       "cacheReadPerM": 0.4,
@@ -258724,6 +259119,19 @@
       "inputPerM": 3,
       "outputPerM": 15,
       "cacheReadPerM": 0.15,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-helium",
+      "source": "litellm",
+      "provider": "perplexity",
+      "upstreamId": "perplexity/google/gemini-helium",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -277996,6 +278404,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "perplexity/guardian-1-decider",
+      "source": "litellm",
+      "provider": "perplexity",
+      "upstreamId": "perplexity/guardian-1-decider",
+      "inputPerM": 0.02,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "perplexity/pplx-decider-flash-v1.3",
       "source": "litellm",
       "provider": "perplexity",
@@ -279794,9 +280215,9 @@
       "source": "litellm",
       "provider": "together_ai",
       "upstreamId": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
-      "inputPerM": 0.06,
-      "outputPerM": 0.24,
-      "cacheReadPerM": 0.0012,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.0015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -282371,6 +282792,97 @@
       "inputPerM": 0.07,
       "outputPerM": 0.281,
       "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-decision-1",
+      "source": "litellm",
+      "provider": "opencode",
+      "upstreamId": "opencode/gemini-decision-1",
+      "inputPerM": 0.1,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "google/gemini-decision-2",
+      "source": "litellm",
+      "provider": "opencode",
+      "upstreamId": "opencode/gemini-decision-2",
+      "inputPerM": 0.1,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "openai/gpt-6-luna-decision",
+      "source": "litellm",
+      "provider": "opencode",
+      "upstreamId": "opencode/gpt-6-luna-decision",
+      "inputPerM": 0.1,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.01,
+      "cacheWritePerM": 0.125,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "opencode/jev-1.13",
+      "source": "litellm",
+      "provider": "opencode",
+      "upstreamId": "opencode/jev-1.13",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "opencode/jev-1.13-free",
+      "source": "litellm",
+      "provider": "opencode",
+      "upstreamId": "opencode/jev-1.13-free",
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "opencode/jev-1.14",
+      "source": "litellm",
+      "provider": "opencode",
+      "upstreamId": "opencode/jev-1.14",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "opencode/jev-1.16",
+      "source": "litellm",
+      "provider": "opencode",
+      "upstreamId": "opencode/jev-1.16",
+      "inputPerM": 0.021,
+      "outputPerM": 0,
+      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

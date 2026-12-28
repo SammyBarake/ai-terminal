@@ -1,9 +1,9 @@
 {
-  "consecutiveFailures": 3,
+  "consecutiveFailures": 4,
   "etag": "W/\"689e9-MBV2dHkmC5msuXQ7O6zDZ3a0grw\"",
   "hash": "9c8b3d645d7880d9861ae2b81ba90a662d51f3afd998f6f501a435c252c8279f",
   "bytes": 428521,
-  "fetchedAt": "2026-12-27T10:23:17.423Z",
+  "fetchedAt": "2026-12-28T11:39:09.086Z",
   "lastChangedAt": "2026-12-24T10:29:01.526Z",
   "lastStatus": 200,
   "finalUrl": "https://importai.substack.com/feed",
