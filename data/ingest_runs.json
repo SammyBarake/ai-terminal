@@ -1058,5 +1058,20 @@
       "prices": 18126,
       "priceChanges": 234
     }
+  },
+  {
+    "at": "2026-12-28T19:50:19.529Z",
+    "cadence": "frequent",
+    "ok": 17,
+    "unchanged": 27,
+    "failed": [
+      "hn-ai"
+    ],
+    "news": {
+      "total": 4000,
+      "added": 63
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]
