@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-28T11:39:07.881Z",
+  "fetchedAt": "2026-12-29T11:07:46.807Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -4575,6 +4575,58 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/scribe-v2-realtime"
+    },
+    {
+      "id": "elevenlabs/scribe-v3",
+      "creator": "elevenlabs",
+      "slug": "scribe-v3",
+      "name": "Scribe v3",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-11-11",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/scribe-v3"
+    },
+    {
+      "id": "elevenlabs/scribe-v3-live",
+      "creator": "elevenlabs",
+      "slug": "scribe-v3-live",
+      "name": "Scribe v3 Live",
+      "kind": "audio",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-11-11",
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/scribe-v3-live"
     },
     {
       "id": "elevenlabs/sound-effects-v2",
@@ -12299,33 +12351,6 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/particle-1"
     },
     {
-      "id": "perplexity/pplx-decider-flash-v1.2",
-      "creator": "perplexity",
-      "slug": "pplx-decider-flash-v1.2",
-      "name": "Decider Flash V1.2 4B",
-      "kind": "other",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-10-16",
-      "knowledgeCutoff": null,
-      "contextWindow": 262144,
-      "maxOutput": null,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": null,
-      "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/pplx-decider-flash-v1.2"
-    },
-    {
       "id": "perplexity/pplx-decider-flash-v1.3",
       "creator": "perplexity",
       "slug": "pplx-decider-flash-v1.3",
@@ -17015,6 +17040,19 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
+      "modelId": "elevenlabs/scribe-v3",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "elevenlabs/scribe-v3",
+      "inputPerM": 0,
+      "outputPerM": null,
+      "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
       "modelId": "elorian/glimpse",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -20324,19 +20362,6 @@
       "inputPerM": 0.07,
       "outputPerM": 0.5,
       "cacheReadPerM": 0.03,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "perplexity/pplx-decider-flash-v1.2",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "perplexity/pplx-decider-flash-v1.2",
-      "inputPerM": 0.01,
-      "outputPerM": 0,
-      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,

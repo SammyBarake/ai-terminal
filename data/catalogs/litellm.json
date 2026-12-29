@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-28T11:39:07.881Z",
+  "fetchedAt": "2026-12-29T11:07:46.807Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -51989,7 +51989,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": "2027-01-20",
+      "deprecationDate": "2026-05-07",
       "successor": "gpt-realtime-2.1-mini",
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
@@ -55416,6 +55416,32 @@
       "creator": "gradium",
       "slug": "gradium-tts-beta",
       "name": "gradium-tts-beta",
+      "kind": "audio",
+      "hostedBy": [
+        "gradium"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://gradium.ai/pricing"
+    },
+    {
+      "id": "gradium/stt-translate",
+      "creator": "gradium",
+      "slug": "stt-translate",
+      "name": "stt-translate",
       "kind": "audio",
       "hostedBy": [
         "gradium"
@@ -88973,7 +88999,7 @@
       "openWeights": null,
       "reasoning": null,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2026-08-20",
       "successor": null,
       "sourceUrl": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
     },
@@ -89000,7 +89026,7 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2026-08-20",
       "successor": null,
       "sourceUrl": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
     },
@@ -210670,6 +210696,195 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://opencode.ai/inference/v1/models"
+    },
+    {
+      "id": "zhipu/glm-5p4-spot",
+      "creator": "zhipu",
+      "slug": "glm-5p4-spot",
+      "name": "glm-5p4-spot",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "creator": "thinkingmachines",
+      "slug": "inkling-2-small",
+      "name": "inkling-2-small",
+      "kind": "chat",
+      "hostedBy": [
+        "wandb"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+    },
+    {
+      "id": "system/ai.claude-fable-5-1-pre-efs-zdr",
+      "creator": "system",
+      "slug": "ai.claude-fable-5-1-pre-efs-zdr",
+      "name": "ai.claude-fable-5-1-pre-efs-zdr",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.claude-fable-5-2-pre-efs-zdr",
+      "creator": "system",
+      "slug": "ai.claude-fable-5-2-pre-efs-zdr",
+      "name": "ai.claude-fable-5-2-pre-efs-zdr",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "large/image-to-image",
+      "creator": "large",
+      "slug": "image-to-image",
+      "name": "image-to-image",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/krea/v2/large/image-to-image"
+    },
+    {
+      "id": "medium/image-to-image",
+      "creator": "medium",
+      "slug": "image-to-image",
+      "name": "image-to-image",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/krea/v2/medium/image-to-image"
+    },
+    {
+      "id": "turbo/image-to-image",
+      "creator": "turbo",
+      "slug": "image-to-image",
+      "name": "image-to-image",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/krea/v2/medium/turbo/image-to-image"
     }
   ],
   "prices": [
@@ -282884,6 +283099,58 @@
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "zhipu/glm-5p4-spot",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/glm-5p4-spot",
+      "inputPerM": 0.7,
+      "outputPerM": 2.2,
+      "cacheReadPerM": 0.13,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "thinkingmachines/inkling-2-small",
+      "source": "litellm",
+      "provider": "wandb",
+      "upstreamId": "wandb/thinkingmachines/Inkling-2-Small",
+      "inputPerM": 0.3,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.029,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-fable-5-1-pre-efs-zdr",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-fable-5-1-pre-efs-zdr",
+      "inputPerM": 9.99999,
+      "outputPerM": 50.00002,
+      "cacheReadPerM": 0.24997,
+      "cacheWritePerM": 12.49997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-fable-5-2-pre-efs-zdr",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-fable-5-2-pre-efs-zdr",
+      "inputPerM": 8.00002,
+      "outputPerM": 40.00003,
+      "cacheReadPerM": 0.19999,
+      "cacheWritePerM": 9.99999,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"

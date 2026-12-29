@@ -1,12 +1,12 @@
 {
   "consecutiveFailures": 0,
-  "hash": "df8acbe0ddfe4423390fda4266465324c94a702e55bd6884cb174a79d6ae0480",
-  "bytes": 681578,
-  "fetchedAt": "2026-12-28T11:39:07.881Z",
-  "lastChangedAt": "2026-12-28T11:39:07.881Z",
+  "hash": "3f7ddc722c696476f7bb26b692519c09ee8b7e35c54106fab6c833d6acb79747",
+  "bytes": 682109,
+  "fetchedAt": "2026-12-29T11:07:46.807Z",
+  "lastChangedAt": "2026-12-29T11:07:46.807Z",
   "lastStatus": 200,
   "finalUrl": "https://ai-gateway.vercel.sh/v1/models",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "573 models, 472 prices"
+  "lastSummary": "574 models, 472 prices"
 }
