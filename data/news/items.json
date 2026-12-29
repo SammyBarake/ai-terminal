@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-29T02:48:53.712Z",
+  "generatedAt": "2026-12-29T10:30:40.723Z",
   "count": 4000,
   "items": [
+    {
+      "id": "7033298d907037e7",
+      "title": "b13795",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13795",
+      "publishedAt": "2026-12-29T10:23:16.000Z",
+      "summary": "model : bitnet : support Microsoft BitNet b1.58 2B4T ( #36177 ) Assisted-by: Claude Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88307682 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.0…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-29T10:30:29.946Z"
+    },
+    {
+      "id": "33412f5bbcafd784",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "publishedAt": "2026-12-29T10:16:13.000Z",
+      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-29T10:30:31.307Z"
+    },
+    {
+      "id": "6dc1c56c5e79e3a4",
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "publishedAt": "2026-12-29T10:01:39.000Z",
+      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon&#039;s Health AI points out potential security flaws in its own code appeared first on The Decoder .",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-29T10:30:31.307Z"
+    },
+    {
+      "id": "5cc4930b01f0d6fc",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "publishedAt": "2026-12-29T09:35:14.000Z",
+      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI&#039;s Codex Cloud brings live previews of iPhone and iPad apps to your b…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2026-12-29T10:30:31.307Z"
+    },
+    {
+      "id": "094b24e141cc2e36",
+      "title": "b13793",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793",
+      "publishedAt": "2026-12-29T07:33:43.000Z",
+      "summary": "CUDA: 16-byte vector paths for the DSV4_HC_PRE and DSV4_HC_POST prompt kernels ( #36036 ) The scalar kernels give each thread one element, with 64-bit index math per element. For BF16 streams that is a 2-byte load per thread. Add vector kernels in which each thread handles 16 bytes of a row: 8 BF16 or 4 F32 values. They cover the identity comb of DSV4_HC_POST and the plain and gated DSV4_HC_PRE,…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-29T10:30:29.946Z"
+    },
     {
       "id": "f0a0e37898bfdf7f",
       "title": "b13792",
@@ -47941,66 +48001,6 @@
       "category": "news",
       "licence": "Newsletter; headline + link",
       "fetchedAt": "2026-12-16T22:37:58.071Z"
-    },
-    {
-      "id": "0a11e8389abbfd9a",
-      "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-      "link": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-      "publishedAt": "2026-11-20T23:30:30.000Z",
-      "summary": "Generative AI",
-      "publisher": "Google Research Blog",
-      "feedId": "google-research-blog",
-      "category": "research",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:53.355Z"
-    },
-    {
-      "id": "84bdc18695bb2266",
-      "title": "2.1.330",
-      "link": "https://code.claude.com/docs/en/changelog#2-1-330",
-      "publishedAt": "2026-11-20T22:38:51.000Z",
-      "summary": "Added Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login , Claude Code applies the organization's settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in /config A…",
-      "publisher": "Claude Code changelog",
-      "feedId": "claude-code-changelog",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.225Z"
-    },
-    {
-      "id": "ba81fe425e3f4435",
-      "title": "November 20, 2026",
-      "link": "https://openrouter.ai/docs/changelog#november-20-2026",
-      "publishedAt": "2026-11-20T22:19:54.000Z",
-      "summary": "Breaking changes Workspace : required default_image_model property removedAction required * [`GET /workspaces`](/api/api-reference/workspaces/list-workspaces) * [`GET /workspaces/{id}`](/api/api-reference/workspaces/get-a-workspace) * [`PATCH /workspaces/{id}`](/api/api-reference/workspaces/update-a-workspace) * [`POST /workspaces`](/api/api-reference/workspaces/create-a-workspace) Workspace : re…",
-      "publisher": "OpenRouter changelog",
-      "feedId": "openrouter-changelog",
-      "category": "releases",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:37:54.559Z"
-    },
-    {
-      "id": "33d0d2a83a9cd6bd",
-      "title": "[Grok Build: Agent SDK] Degraded Performance Agent SDK",
-      "link": "https://status.x.ai/agent-sdk/ps_9bc5a5e59f3188cf",
-      "publishedAt": "2026-11-20T19:26:13.000Z",
-      "summary": "Status: RESOLVED Severity: disruption Resolved: Fri, 20 Nov 2026 20:06:07 GMT Updates: Fri, 20 Nov 2026 20:06:07 GMT Resolved This incident has been resolved. Fri, 20 Nov 2026 19:26:13 GMT Investigating We are investigating degraded performance affecting the Agent SDK.",
-      "publisher": "xAI status",
-      "feedId": "status-xai",
-      "category": "status",
-      "licence": "Operational feed; display with link",
-      "fetchedAt": "2026-12-16T22:37:52.773Z"
-    },
-    {
-      "id": "64930b3e6667de86",
-      "title": "Combatting adversarial distillation",
-      "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "publishedAt": "2026-11-20T10:00:00.000Z",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "publisher": "OpenAI News",
-      "feedId": "openai-news",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-16T22:29:14.274Z"
     }
   ]
 }
