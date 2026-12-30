@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-29T11:07:46.807Z",
+  "fetchedAt": "2026-12-30T10:51:02.405Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -9180,7 +9180,7 @@
       "releaseDate": "2026-12-25",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 1048576,
+      "maxOutput": 943718,
       "inputModalities": [
         "text",
         "image"
@@ -18919,7 +18919,7 @@
       "inputPerM": 0.3,
       "outputPerM": 1.2,
       "cacheReadPerM": 0.006,
-      "cacheWritePerM": 0.3,
+      "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"

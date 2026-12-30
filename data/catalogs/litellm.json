@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-29T11:07:46.807Z",
+  "fetchedAt": "2026-12-30T10:51:02.405Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -34899,6 +34899,32 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "id": "gnani/evon-v3.5",
+      "creator": "gnani",
+      "slug": "evon-v3.5",
+      "name": "evon-v3.5",
+      "kind": "chat",
+      "hostedBy": [
+        "gnani"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 63488,
+      "maxOutput": 16384,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.gnani.ai/api/LLM/chat-completions"
     },
     {
       "id": "gnani/prisma-v2.5",
@@ -135484,6 +135510,32 @@
       "sourceUrl": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated"
     },
     {
+      "id": "oathbreaker/oathbreaker-hy4.1-flash",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-hy4.1-flash",
+      "name": "oathbreaker-hy4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 356882,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/models/hy4-1-flash-abliterated"
+    },
+    {
       "id": "zhipu/glm-5.3-abliterated",
       "creator": "zhipu",
       "slug": "glm-5.3-abliterated",
@@ -135612,6 +135664,32 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://refuseless.com/pricing"
+    },
+    {
+      "id": "models/drex",
+      "creator": "models",
+      "slug": "drex",
+      "name": "drex",
+      "kind": "other",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fireworks.ai/models/fireworks/drex"
     },
     {
       "id": "models/rune",
@@ -210885,6 +210963,111 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://fal.ai/models/krea/v2/medium/turbo/image-to-image"
+    },
+    {
+      "id": "ideogram-ai/ideogram-v4-turbo",
+      "creator": "ideogram-ai",
+      "slug": "ideogram-v4-turbo",
+      "name": "ideogram-v4-turbo",
+      "kind": "image",
+      "hostedBy": [
+        "replicate"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://replicate.com/ideogram-ai/ideogram-v4-turbo"
+    },
+    {
+      "id": "recraft-ai/recraft-v4-styles",
+      "creator": "recraft-ai",
+      "slug": "recraft-v4-styles",
+      "name": "recraft-v4-styles",
+      "kind": "image",
+      "hostedBy": [
+        "replicate"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://replicate.com/recraft-ai/recraft-v4-styles"
+    },
+    {
+      "id": "recraft-ai/recraft-v4-styles-svg",
+      "creator": "recraft-ai",
+      "slug": "recraft-v4-styles-svg",
+      "name": "recraft-v4-styles-svg",
+      "kind": "image",
+      "hostedBy": [
+        "replicate"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://replicate.com/recraft-ai/recraft-v4-styles-svg"
+    },
+    {
+      "id": "routers/muse-spark-open-ultrafast",
+      "creator": "routers",
+      "slug": "muse-spark-open-ultrafast",
+      "name": "muse-spark-open-ultrafast",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
     }
   ],
   "prices": [
@@ -223480,6 +223663,19 @@
       "inputPerM": 0.05,
       "outputPerM": 0.4,
       "cacheReadPerM": 0.02,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "gnani/evon-v3.5",
+      "source": "litellm",
+      "provider": "gnani",
+      "upstreamId": "gnani/evon-v3.5",
+      "inputPerM": 0.150555,
+      "outputPerM": 0.591467,
+      "cacheReadPerM": 0.043016,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -261602,6 +261798,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "oathbreaker/oathbreaker-hy4.1-flash",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-hy4.1-flash",
+      "inputPerM": 0.16,
+      "outputPerM": 0.48,
+      "cacheReadPerM": 0.02,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "zhipu/glm-5.3-abliterated",
       "source": "litellm",
       "provider": "refuseless",
@@ -261661,6 +261870,19 @@
       "inputPerM": 0.05,
       "outputPerM": 0.25,
       "cacheReadPerM": 0.002,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "models/drex",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/models/drex",
+      "inputPerM": 0.035,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.007,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -283151,6 +283373,19 @@
       "outputPerM": 40.00003,
       "cacheReadPerM": 0.19999,
       "cacheWritePerM": 9.99999,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "routers/muse-spark-open-ultrafast",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+      "inputPerM": 3.125,
+      "outputPerM": 10.625,
+      "cacheReadPerM": 0.375,
+      "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"

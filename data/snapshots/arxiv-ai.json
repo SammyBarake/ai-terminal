@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "3da6cc8f99c4ac00f788d43b2179ff8bbb38b3ee7b0a788ce25f8b6a27d50f8a",
-  "hash": "3da6cc8f99c4ac00f788d43b2179ff8bbb38b3ee7b0a788ce25f8b6a27d50f8a",
-  "bytes": 3712958,
-  "fetchedAt": "2026-12-29T11:07:47.870Z",
-  "lastChangedAt": "2026-12-29T11:07:47.870Z",
+  "etag": "82c1ef345430d5bef7de57399efb0c571dcc241a01ccc594265a5aaea598e638",
+  "hash": "82c1ef345430d5bef7de57399efb0c571dcc241a01ccc594265a5aaea598e638",
+  "bytes": 1524670,
+  "fetchedAt": "2026-12-30T10:51:03.493Z",
+  "lastChangedAt": "2026-12-30T10:51:03.493Z",
   "lastStatus": 200,
   "finalUrl": "https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.LG",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "300 items (capped from 1738)"
+  "lastSummary": "300 items (capped from 717)"
 }

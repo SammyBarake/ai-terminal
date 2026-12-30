@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"4797150656d9459436a2da0263f65047\"",
-  "hash": "4797150656d9459436a2da0263f650471269e855cac4c4eac77ceb7f95dd3c8a",
-  "bytes": 7524100,
-  "fetchedAt": "2026-12-29T11:07:46.806Z",
-  "lastChangedAt": "2026-12-29T11:07:46.806Z",
+  "etag": "W/\"45fec648dc2789f43541863a3c0b5486\"",
+  "hash": "45fec648dc2789f43541863a3c0b54861d50e73743fa67a3ad42e5b4f6e758a1",
+  "bytes": 7530821,
+  "fetchedAt": "2026-12-30T10:51:02.405Z",
+  "lastChangedAt": "2026-12-30T10:51:02.405Z",
   "lastStatus": 200,
   "finalUrl": "https://models.dev/api.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "10883 models, 10431 prices"
+  "lastSummary": "10888 models, 10436 prices"
 }

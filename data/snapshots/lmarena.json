@@ -1,9 +1,9 @@
 {
   "consecutiveFailures": 0,
-  "fetchedAt": "2026-12-29T11:07:47.157Z",
-  "lastChangedAt": "2026-12-29T11:07:47.157Z",
+  "fetchedAt": "2026-12-30T10:51:02.666Z",
+  "lastChangedAt": "2026-12-30T10:51:02.666Z",
   "lastStatus": 200,
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "4029 arena rows across 3 config(s), publish date 2026-12-28"
+  "lastSummary": "4033 arena rows across 3 config(s), publish date 2026-12-29"
 }
