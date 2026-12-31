@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-30T10:51:02.405Z",
+  "fetchedAt": "2026-12-31T11:04:47.261Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -15462,7 +15462,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -15488,7 +15488,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -15828,7 +15828,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -15854,7 +15854,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -16297,7 +16297,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -16323,7 +16323,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -16427,7 +16427,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -16453,7 +16453,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -16766,7 +16766,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -16792,7 +16792,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -17209,7 +17209,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -17235,7 +17235,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -18161,7 +18161,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-05-09",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -18188,7 +18188,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-05-09",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -18214,7 +18214,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -18240,7 +18240,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -19179,7 +19179,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-02-26",
-      "successor": "gpt-live-transcribe",
+      "successor": "gpt-transcribe",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing"
     },
     {
@@ -52098,7 +52098,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-02-26",
-      "successor": "gpt-live-transcribe",
+      "successor": "gpt-transcribe",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing"
     },
     {
@@ -52232,7 +52232,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-02-26",
-      "successor": "gpt-live-transcribe",
+      "successor": "gpt-transcribe",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing"
     },
     {
@@ -60707,7 +60707,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
@@ -60733,7 +60733,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
@@ -60865,7 +60865,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
@@ -60891,7 +60891,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
     },
     {
@@ -60917,7 +60917,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md"
     },
     {
@@ -82997,7 +82997,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
@@ -83023,7 +83023,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-13b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
@@ -83155,7 +83155,7 @@
       "reasoning": null,
       "toolCall": true,
       "deprecationDate": "2027-03-30",
-      "successor": "meta.llama2-70b-chat-v1",
+      "successor": null,
       "sourceUrl": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
     },
     {
@@ -91039,7 +91039,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-02-26",
-      "successor": "gpt-live-transcribe",
+      "successor": "gpt-transcribe",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing"
     },
     {
@@ -102333,7 +102333,7 @@
       "reasoning": null,
       "toolCall": null,
       "deprecationDate": "2027-02-26",
-      "successor": "gpt-live-transcribe",
+      "successor": "gpt-transcribe",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing"
     },
     {
@@ -135536,6 +135536,33 @@
       "sourceUrl": "https://oathbreaker.ai/models/hy4-1-flash-abliterated"
     },
     {
+      "id": "oathbreaker/oathbreaker-muse-glimmer-1.5",
+      "creator": "oathbreaker",
+      "slug": "oathbreaker-muse-glimmer-1.5",
+      "name": "oathbreaker-muse-glimmer-1.5",
+      "kind": "chat",
+      "hostedBy": [
+        "oathbreaker"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": 20480,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://oathbreaker.ai/models/muse-glimmer-1-5-abliterated"
+    },
+    {
       "id": "zhipu/glm-5.3-abliterated",
       "creator": "zhipu",
       "slug": "glm-5.3-abliterated",
@@ -139548,6 +139575,33 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "nebius"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://tokenfactory.nebius.com/api/public/models_info"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -211068,6 +211122,274 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "models/ultramarine-1p5-flash",
+      "creator": "models",
+      "slug": "ultramarine-1p5-flash",
+      "name": "ultramarine-1p5-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.fireworks.ai/serverless/pricing.md"
+    },
+    {
+      "id": "moonshotai/kimi-k3p2-flash",
+      "creator": "moonshotai",
+      "slug": "kimi-k3p2-flash",
+      "name": "kimi-k3p2-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "nvidia/nemotron-3p5-super-vl",
+      "creator": "nvidia",
+      "slug": "nemotron-3p5-super-vl",
+      "name": "nemotron-3p5-super-vl",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "moonshotai/kimi-k3p2-flash-us",
+      "creator": "moonshotai",
+      "slug": "kimi-k3p2-flash-us",
+      "name": "kimi-k3p2-flash-us",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "qwen-image-3.5/text-to-image",
+      "creator": "qwen-image-3.5",
+      "slug": "text-to-image",
+      "name": "text-to-image",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/alibaba/qwen-image-3.5/text-to-image"
+    },
+    {
+      "id": "qwen-image-3.5/edit",
+      "creator": "qwen-image-3.5",
+      "slug": "edit",
+      "name": "edit",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/alibaba/qwen-image-3.5/edit"
+    },
+    {
+      "id": "speridlabs/mundus-pro",
+      "creator": "speridlabs",
+      "slug": "mundus-pro",
+      "name": "mundus-pro",
+      "kind": "image",
+      "hostedBy": [
+        "fal_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://fal.ai/models/speridlabs/mundus-pro"
+    },
+    {
+      "id": "moonshotai/kimi-k3p1-pro-flex",
+      "creator": "moonshotai",
+      "slug": "kimi-k3p1-pro-flex",
+      "name": "kimi-k3p1-pro-flex",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "moonshotai/kimi-k3p2-flash-flex",
+      "creator": "moonshotai",
+      "slug": "kimi-k3p2-flash-flex",
+      "name": "kimi-k3p2-flash-flex",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "moonshotai/kimi-k3p2-flash-spot",
+      "creator": "moonshotai",
+      "slug": "kimi-k3p2-flash-spot",
+      "name": "kimi-k3p2-flash-spot",
+      "kind": "chat",
+      "hostedBy": [
+        "fireworks_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
     }
   ],
   "prices": [
@@ -261811,6 +262133,19 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "oathbreaker/oathbreaker-muse-glimmer-1.5",
+      "source": "litellm",
+      "provider": "oathbreaker",
+      "upstreamId": "oathbreaker/oathbreaker-muse-glimmer-1.5",
+      "inputPerM": 0.16,
+      "outputPerM": 0.48,
+      "cacheReadPerM": 0.02,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "zhipu/glm-5.3-abliterated",
       "source": "litellm",
       "provider": "refuseless",
@@ -263612,6 +263947,19 @@
       "inputPerM": 10,
       "outputPerM": 50,
       "cacheReadPerM": 1,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "nebius",
+      "upstreamId": "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -283385,6 +283733,97 @@
       "inputPerM": 3.125,
       "outputPerM": 10.625,
       "cacheReadPerM": 0.375,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "models/ultramarine-1p5-flash",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3p2-flash",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "nvidia/nemotron-3p5-super-vl",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl",
+      "inputPerM": 0.2,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.04,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3p2-flash-us",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us",
+      "inputPerM": 0.375,
+      "outputPerM": 1.5,
+      "cacheReadPerM": 0.0075,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3p1-pro-flex",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-flex",
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3p2-flash-flex",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex",
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3p2-flash-spot",
+      "source": "litellm",
+      "provider": "fireworks_ai",
+      "upstreamId": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot",
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.003,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

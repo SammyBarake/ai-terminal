@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"f4c60e56c7cf5523953caed3bd92d8eaec7b424ee71097f61bd5ef7af0c40189\"",
-  "hash": "83cd949a9582f4dd68b0a07148cd86ff0eae6a05b0f2d2298a8f3717baf89d2d",
-  "bytes": 4091442,
-  "fetchedAt": "2026-12-30T10:51:02.864Z",
-  "lastChangedAt": "2026-12-16T22:29:13.968Z",
-  "lastStatus": 304,
+  "etag": "W/\"7f81955dc19388a56e1f2c3f605a5fed70d4273dddd8e9a2f724bb3560c3ae75\"",
+  "hash": "f18d59ffe8f26e2986fd9ef047cd3f3d88f0691a12465b41f58e4ccb418784f9",
+  "bytes": 4279043,
+  "fetchedAt": "2026-12-31T11:04:47.695Z",
+  "lastChangedAt": "2026-12-31T11:04:47.695Z",
+  "lastStatus": 200,
   "finalUrl": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "323 rows across 5 leaderboards"
+  "lastSummary": "321 rows across 5 leaderboards"
 }

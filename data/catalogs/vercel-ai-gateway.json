@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2026-12-30T10:51:02.405Z",
+  "fetchedAt": "2026-12-31T11:04:47.261Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -4736,32 +4736,6 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/drama-3"
     },
     {
-      "id": "fish-audio/s1",
-      "creator": "fish-audio",
-      "slug": "s1",
-      "name": "S1",
-      "kind": "audio",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2025-10-20",
-      "knowledgeCutoff": null,
-      "contextWindow": null,
-      "maxOutput": null,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "audio"
-      ],
-      "openWeights": null,
-      "reasoning": null,
-      "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/s1"
-    },
-    {
       "id": "fish-audio/s2-pro",
       "creator": "fish-audio",
       "slug": "s2-pro",
@@ -4864,32 +4838,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://vercel.com/ai-gateway/models/s3-pro-free"
-    },
-    {
-      "id": "fish-audio/transcribe-1",
-      "creator": "fish-audio",
-      "slug": "transcribe-1",
-      "name": "Transcribe-1",
-      "kind": "audio",
-      "hostedBy": [
-        "vercel-ai-gateway"
-      ],
-      "releaseDate": "2026-03-01",
-      "knowledgeCutoff": null,
-      "contextWindow": null,
-      "maxOutput": null,
-      "inputModalities": [
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": null,
-      "reasoning": null,
-      "toolCall": null,
-      "deprecationDate": null,
-      "successor": null,
-      "sourceUrl": "https://vercel.com/ai-gateway/models/transcribe-1"
     },
     {
       "id": "fish-audio/transcribe-2-pro",
@@ -17092,19 +17040,6 @@
       "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
     },
     {
-      "modelId": "fish-audio/s1",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "fish-audio/s1",
-      "inputPerM": 15,
-      "outputPerM": null,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
       "modelId": "fish-audio/s2-pro",
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
@@ -17149,19 +17084,6 @@
       "provider": "vercel-ai-gateway",
       "upstreamId": "fish-audio/s3-pro-free",
       "inputPerM": 0,
-      "outputPerM": null,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
-    },
-    {
-      "modelId": "fish-audio/transcribe-1",
-      "source": "vercel-ai-gateway",
-      "provider": "vercel-ai-gateway",
-      "upstreamId": "fish-audio/transcribe-1",
-      "inputPerM": 0.0001,
       "outputPerM": null,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -20645,7 +20567,7 @@
       "source": "vercel-ai-gateway",
       "provider": "vercel-ai-gateway",
       "upstreamId": "scaledown/toolcall",
-      "inputPerM": 0,
+      "inputPerM": 0.05,
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,

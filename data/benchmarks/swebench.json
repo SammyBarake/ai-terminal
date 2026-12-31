@@ -1,13 +1,13 @@
 {
   "source": "swebench",
-  "fetchedAt": "2026-12-16T22:29:13.968Z",
+  "fetchedAt": "2026-12-31T11:04:47.695Z",
   "rows": [
     {
       "benchmark": "swe-bench:Multilingual",
       "source": "swebench",
       "model": "Gemini 3 Flash",
       "organization": "Google DeepMind",
-      "score": 72.7,
+      "score": 72.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2025-12-17",
@@ -49,7 +49,7 @@
       "source": "swebench",
       "model": "Claude 4.5 Opus",
       "organization": "Anthropic",
-      "score": 70.7,
+      "score": 70.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2025-11-24",
@@ -70,7 +70,7 @@
       "source": "swebench",
       "model": "GLM 5",
       "organization": "Z.ai",
-      "score": 69.7,
+      "score": 69.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2026-02-11",
@@ -91,7 +91,7 @@
       "source": "swebench",
       "model": "Gemini 3 Pro",
       "organization": "Google DeepMind",
-      "score": 68.7,
+      "score": 68.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2025-11-18",
@@ -112,7 +112,7 @@
       "source": "swebench",
       "model": "MiniMax M2.5",
       "organization": "Minimax",
-      "score": 68.3,
+      "score": 67.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-16",
       "modelReleaseDate": "2026-02-12",
@@ -122,8 +122,8 @@
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
         "checked": true,
-        "totalCostUsd": 30.05951837,
-        "perInstanceCostUsd": 0.10121049956228956,
+        "totalCostUsd": 30.01084058,
+        "perInstanceCostUsd": 0.10003613526666667,
         "openModel": true,
         "openSystem": true
       }
@@ -133,7 +133,7 @@
       "source": "swebench",
       "model": "Kimi K2.5",
       "organization": "Moonshot AI",
-      "score": 67.3,
+      "score": 67.33,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2026-01-27",
@@ -173,9 +173,30 @@
     {
       "benchmark": "swe-bench:Multilingual",
       "source": "swebench",
+      "model": "Gemini 3.5 Flash",
+      "organization": "Google DeepMind",
+      "score": 67,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-09-02",
+      "modelReleaseDate": "2026-05-19",
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "mini-SWE-agent",
+        "agentOrg": "SWE-agent",
+        "checked": false,
+        "totalCostUsd": 188.113743,
+        "perInstanceCostUsd": 0.62704581,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Multilingual",
+      "source": "swebench",
       "model": "GPT 5.2",
       "organization": "OpenAI",
-      "score": 66.7,
+      "score": 66.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2025-12-11",
@@ -196,7 +217,7 @@
       "source": "swebench",
       "model": "GPT 5.2 Codex",
       "organization": "OpenAI",
-      "score": 66.3,
+      "score": 66.33,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-20",
       "modelReleaseDate": "2025-12-11",
@@ -205,7 +226,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 198.65146735,
         "perInstanceCostUsd": 0.6621715578333333,
         "openModel": false,
@@ -217,7 +238,7 @@
       "source": "swebench",
       "model": "Claude 4.5 Haiku",
       "organization": "Anthropic",
-      "score": 64.7,
+      "score": 64.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2025-10-15",
@@ -259,7 +280,7 @@
       "source": "swebench",
       "model": "GPT 5 mini",
       "organization": "OpenAI",
-      "score": 39.7,
+      "score": 39.67,
       "scoreUnit": "percent",
       "scoreDate": "2026-02-13",
       "modelReleaseDate": "2025-08-07",
@@ -448,27 +469,6 @@
       "source": "swebench",
       "model": "Undisclosed",
       "organization": null,
-      "score": 22.06,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-08-20",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Honeycomb",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Test",
-      "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
       "score": 19.75,
       "scoreUnit": "percent",
       "scoreDate": "2024-07-21",
@@ -478,27 +478,6 @@
       "extra": {
         "agent": "Amazon Q Developer Agent",
         "agentOrg": "AWS",
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Test",
-      "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
-      "score": 19.27,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-06-17",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Factory Code Droid",
-        "agentOrg": null,
         "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
@@ -637,7 +616,7 @@
       "source": "swebench",
       "model": "Claude 3 Opus",
       "organization": "Anthropic",
-      "score": 10.51,
+      "score": 9.29,
       "scoreUnit": "percent",
       "scoreDate": "2024-04-02",
       "modelReleaseDate": null,
@@ -782,6 +761,48 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
+      "model": "MiniMax-M2.5",
+      "organization": "MiniMax",
+      "score": 81.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-03-27",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "Lingxi",
+        "agentOrg": "Huawei",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": true,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "Claude 4.5 Sonnet",
+      "organization": "Anthropic",
+      "score": 79.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-10-29",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "InfCode",
+        "agentOrg": "Tokfinity",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
       "model": "Claude 4.5 Opus",
       "organization": "Anthropic",
       "score": 79.2,
@@ -845,6 +866,27 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
+      "model": "Claude Opus 4.5",
+      "organization": "Anthropic",
+      "score": 77.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-11-27",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "OpenHands",
+        "agentOrg": "OpenHands",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
       "model": "Gemini 3 Pro Preview",
       "organization": "Google DeepMind",
       "score": 77.4,
@@ -856,7 +898,7 @@
       "extra": {
         "agent": "live-SWE-agent",
         "agentOrg": "UIUC",
-        "checked": "false (See README.md for info on how to get your results verified)",
+        "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
         "openModel": false,
@@ -919,7 +961,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 376.9539985,
         "perInstanceCostUsd": 0.753907997,
         "openModel": false,
@@ -950,6 +992,27 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
+      "model": "KAT-Coder",
+      "organization": "Kwaipilot",
+      "score": 76.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-09-16",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "SWE-agent",
+        "agentOrg": "SWE-agent",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": false
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
       "model": "Gemini 3 Flash",
       "organization": "Google DeepMind",
       "score": 75.8,
@@ -961,7 +1024,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 177.98206539999998,
         "perInstanceCostUsd": 0.35596413079999994,
         "openModel": false,
@@ -982,7 +1045,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 36.644993922,
         "perInstanceCostUsd": 0.073289987844,
         "openModel": true,
@@ -1024,7 +1087,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 275.76132225,
         "perInstanceCostUsd": 0.5515226445,
         "openModel": false,
@@ -1297,7 +1360,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 267.19456811,
         "perInstanceCostUsd": 0.53438913622,
         "openModel": true,
@@ -1318,7 +1381,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 236.78350885,
         "perInstanceCostUsd": 0.4735670177,
         "openModel": false,
@@ -1339,7 +1402,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 224.71194935,
         "perInstanceCostUsd": 0.4494238987,
         "openModel": false,
@@ -1391,20 +1454,20 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "GPT 5.2",
-      "organization": "OpenAI",
+      "model": "Gemini 3.5 Flash",
+      "organization": "Google DeepMind",
       "score": 71.8,
       "scoreUnit": "percent",
-      "scoreDate": "2025-12-11",
-      "modelReleaseDate": "2025-12-11",
+      "scoreDate": "2026-09-01",
+      "modelReleaseDate": "2026-05-19",
       "licence": "CC BY-NC 4.0 (non-commercial only)",
       "sourceUrl": "https://www.swebench.com/",
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
-        "totalCostUsd": 260.1295018,
-        "perInstanceCostUsd": 0.5202590036,
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
         "openModel": false,
         "openSystem": true
       }
@@ -1423,7 +1486,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 328.9482492,
         "perInstanceCostUsd": 0.6578964984000001,
         "openModel": false,
@@ -1570,7 +1633,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 73.276870372,
         "perInstanceCostUsd": 0.14655374074400002,
         "openModel": true,
@@ -1615,6 +1678,27 @@
         "checked": true,
         "totalCostUsd": 279.16737045,
         "perInstanceCostUsd": 0.5583347409,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "Gemini 3 Pro",
+      "organization": "Google DeepMind",
+      "score": 70.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-02-26",
+      "modelReleaseDate": "2025-11-18",
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "mini-SWE-agent",
+        "agentOrg": "SWE-agent",
+        "checked": false,
+        "totalCostUsd": 480.0099282,
+        "perInstanceCostUsd": 0.9600198564,
         "openModel": false,
         "openSystem": true
       }
@@ -1738,7 +1822,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 223.92324825,
         "perInstanceCostUsd": 0.4478464965,
         "openModel": true,
@@ -1769,27 +1853,6 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "Gemini 3 Pro",
-      "organization": "Google DeepMind",
-      "score": 69.6,
-      "scoreUnit": "percent",
-      "scoreDate": "2026-02-26",
-      "modelReleaseDate": "2025-11-18",
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "mini-SWE-agent",
-        "agentOrg": "SWE-agent",
-        "checked": null,
-        "totalCostUsd": 480.0099282,
-        "perInstanceCostUsd": 0.9600198564,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
       "model": "GPT 5.2",
       "organization": "OpenAI",
       "score": 69,
@@ -1801,10 +1864,31 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 134.8337487,
         "perInstanceCostUsd": 0.2696674974,
         "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "Qwen3-Coder-Next",
+      "organization": "Qwen",
+      "score": 68.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-02-06",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "mini-SWE-agent",
+        "agentOrg": "SWE-agent",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": true,
         "openSystem": true
       }
     },
@@ -1906,7 +1990,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 165.46221805000002,
         "perInstanceCostUsd": 0.33092443610000005,
         "openModel": false,
@@ -1948,7 +2032,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 153.07773625000002,
         "perInstanceCostUsd": 0.3061554725,
         "openModel": false,
@@ -1969,11 +2053,32 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 294.44117500000004,
         "perInstanceCostUsd": 0.5888823500000001,
         "openModel": false,
         "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "Qwen3.5-27B",
+      "organization": "Qwen",
+      "score": 66,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-03-26",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "Kozuchi mini-swe-agent",
+        "agentOrg": "Fujitsu Research",
+        "checked": false,
+        "totalCostUsd": 0,
+        "perInstanceCostUsd": 0,
+        "openModel": true,
+        "openSystem": false
       }
     },
     {
@@ -2086,7 +2191,7 @@
       "source": "swebench",
       "model": "Claude 4 Sonnet",
       "organization": "Anthropic",
-      "score": 64.93,
+      "score": 64.8,
       "scoreUnit": "percent",
       "scoreDate": "2025-07-26",
       "modelReleaseDate": "2025-05-22",
@@ -2252,27 +2357,6 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "Claude 3.5 Sonnet",
-      "organization": "Anthropic",
-      "score": 62.8,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-02-28",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "EPAM AI/Run Developer Agent",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
       "model": "Claude 3.7 Sonnet w/ Review Heavy",
       "organization": "Anthropic",
       "score": 62.4,
@@ -2289,27 +2373,6 @@
         "perInstanceCostUsd": null,
         "openModel": false,
         "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "swe-search",
-      "organization": "Anthropic",
-      "score": 62.2,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-12-21",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "CodeStory Midwit Agent",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
       }
     },
     {
@@ -2357,6 +2420,27 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
+      "model": "Qwen-Plus",
+      "organization": "Qwen",
+      "score": 60.8,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-09-30",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "Tingly",
+        "agentOrg": "Tingly Team",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": false
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
       "model": "Qwen3-Coder-30B-A3B-Instruct",
       "organization": "Qwen",
       "score": 60.4,
@@ -2368,9 +2452,30 @@
       "extra": {
         "agent": "EntroPO + R2E",
         "agentOrg": "42-b3yond-6ug",
-        "checked": "false (See README.md for info on how to get your results verified)",
+        "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
+        "openModel": true,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "gpt-oss-20b",
+      "organization": "OpenAI",
+      "score": 60.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-03-31",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "harmony-agent",
+        "agentOrg": "harmony-agent",
+        "checked": false,
+        "totalCostUsd": 0,
+        "perInstanceCostUsd": 0,
         "openModel": true,
         "openSystem": true
       }
@@ -2567,27 +2672,6 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "Claude Sonnet 4",
-      "organization": "Anthropic",
-      "score": 57,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-09-24",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Artemis Agent v2",
-        "agentOrg": "Turintech",
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
       "model": "Undisclosed",
       "organization": null,
       "score": 56.6,
@@ -2621,8 +2705,8 @@
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
         "checked": true,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
+        "totalCostUsd": 119.0151655,
+        "perInstanceCostUsd": 0.23803033099999998,
         "openModel": true,
         "openSystem": true
       }
@@ -2641,7 +2725,7 @@
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
-        "checked": null,
+        "checked": false,
         "totalCostUsd": 23.600609549999998,
         "perInstanceCostUsd": 0.0472012191,
         "openModel": false,
@@ -2789,30 +2873,9 @@
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
         "checked": true,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
+        "totalCostUsd": 338.0035648,
+        "perInstanceCostUsd": 0.6760071296,
         "openModel": true,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "Frogboss 32B 2510",
-      "organization": null,
-      "score": 53.6,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-11-10",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "FrogBoss-32B-2510",
-        "agentOrg": "Microsoft",
-        "checked": "false (See README.md for info on how to get your results verified)",
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
         "openSystem": true
       }
     },
@@ -2833,6 +2896,27 @@
         "checked": true,
         "totalCostUsd": 144.18604781250002,
         "perInstanceCostUsd": 0.28837209562500005,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "Frogboss 32B 2510",
+      "organization": null,
+      "score": 53.6,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-11-10",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "FrogBoss-32B-2510",
+        "agentOrg": "Microsoft",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
         "openModel": false,
         "openSystem": true
       }
@@ -2861,22 +2945,22 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
+      "model": "gpt-oss-20b",
+      "organization": "OpenAI",
       "score": 53.2,
       "scoreUnit": "percent",
-      "scoreDate": "2025-01-20",
+      "scoreDate": "2026-03-31",
       "modelReleaseDate": null,
       "licence": "CC BY-NC 4.0 (non-commercial only)",
       "sourceUrl": "https://www.swebench.com/",
       "extra": {
-        "agent": "Bracket.sh",
-        "agentOrg": null,
+        "agent": "harmony-agent",
+        "agentOrg": "harmony-agent",
         "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
+        "totalCostUsd": 0,
+        "perInstanceCostUsd": 0,
+        "openModel": true,
+        "openSystem": true
       }
     },
     {
@@ -2896,27 +2980,6 @@
         "checked": true,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "Claude 3.7 Sonnet",
-      "organization": "Anthropic",
-      "score": 52.8,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-07-20",
-      "modelReleaseDate": "2025-02-24",
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "mini-SWE-agent",
-        "agentOrg": "SWE-agent",
-        "checked": true,
-        "totalCostUsd": 177.3077241,
-        "perInstanceCostUsd": 0.3546154482,
         "openModel": false,
         "openSystem": true
       }
@@ -2956,7 +3019,7 @@
       "extra": {
         "agent": "EntroPO + R2E",
         "agentOrg": "42-b3yond-6ug",
-        "checked": "false (See README.md for info on how to get your results verified)",
+        "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
         "openModel": true,
@@ -3082,27 +3145,6 @@
       "extra": {
         "agent": "Bytedance MarsCode Agent",
         "agentOrg": "Bytedance",
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "Multiple",
-      "organization": "Anthropic",
-      "score": 49.2,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-11-05",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "nFactorial",
-        "agentOrg": null,
         "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
@@ -3323,27 +3365,6 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "Frogmini 14B 2510",
-      "organization": null,
-      "score": 45,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-11-10",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "FrogMini-14B-2510",
-        "agentOrg": "Microsoft",
-        "checked": "false (See README.md for info on how to get your results verified)",
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
       "model": "o4-mini",
       "organization": "OpenAI",
       "score": 45,
@@ -3358,6 +3379,27 @@
         "checked": true,
         "totalCostUsd": 104.9866664,
         "perInstanceCostUsd": 0.2099733328,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "Frogmini 14B 2510",
+      "organization": null,
+      "score": 45,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-11-10",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "FrogMini-14B-2510",
+        "agentOrg": "Microsoft",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
         "openModel": false,
         "openSystem": true
       }
@@ -3502,7 +3544,7 @@
       "extra": {
         "agent": "SWE-Exp",
         "agentOrg": "SWE-Exp",
-        "checked": "false (See README.md for info on how to get your results verified)",
+        "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
         "openModel": true,
@@ -3522,27 +3564,6 @@
       "sourceUrl": "https://www.swebench.com/",
       "extra": {
         "agent": "nFactorial",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
-      "score": 41.6,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-01-12",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "ugaiforge",
         "agentOrg": null,
         "checked": false,
         "totalCostUsd": null,
@@ -3701,27 +3722,6 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "GPT 4.1",
-      "organization": "OpenAI",
-      "score": 39.58,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-07-26",
-      "modelReleaseDate": "2025-04-14",
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "mini-SWE-agent",
-        "agentOrg": "SWE-agent",
-        "checked": true,
-        "totalCostUsd": 73.156562,
-        "perInstanceCostUsd": 0.146313124,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
       "model": "Undisclosed",
       "organization": null,
       "score": 38.8,
@@ -3785,6 +3785,27 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
+      "model": "GPT 4.1",
+      "organization": "OpenAI",
+      "score": 38.4,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-07-26",
+      "modelReleaseDate": "2025-04-14",
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "mini-SWE-agent",
+        "agentOrg": "SWE-agent",
+        "checked": true,
+        "totalCostUsd": 73.156562,
+        "perInstanceCostUsd": 0.146313124,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
       "model": "Qwen2.5 Coder 32B Instruct",
       "organization": "Qwen",
       "score": 38,
@@ -3822,27 +3843,6 @@
         "perInstanceCostUsd": null,
         "openModel": true,
         "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
-      "score": 37,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-06-17",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Factory Code Droid",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
       }
     },
     {
@@ -3934,27 +3934,6 @@
       "source": "swebench",
       "model": "Undisclosed",
       "organization": null,
-      "score": 32,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-11-20",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Artemis Agent v1",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
       "score": 31.6,
       "scoreUnit": "percent",
       "scoreDate": "2024-10-07",
@@ -4011,48 +3990,6 @@
         "perInstanceCostUsd": null,
         "openModel": false,
         "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "Gemini 2.5 Flash",
-      "organization": "Google DeepMind",
-      "score": 28.73,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-07-26",
-      "modelReleaseDate": "2025-04-17",
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "mini-SWE-agent",
-        "agentOrg": "SWE-agent",
-        "checked": true,
-        "totalCostUsd": 66.942859175,
-        "perInstanceCostUsd": 0.13388571835,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "GPT-4o",
-      "organization": "OpenAI",
-      "score": 27,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-10-16",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "EPAM AI/Run Developer Agent",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
       }
     },
     {
@@ -4163,41 +4100,20 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "GPT-4o",
-      "organization": "OpenAI",
-      "score": 24,
+      "model": "Gemini 2.5 Flash",
+      "organization": "Google DeepMind",
+      "score": 24.6,
       "scoreUnit": "percent",
-      "scoreDate": "2024-08-20",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "EPAM AI/Run Developer Agent",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
-      "model": "GPT 4.1 mini",
-      "organization": "OpenAI",
-      "score": 23.94,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-07-20",
-      "modelReleaseDate": "2025-04-14",
+      "scoreDate": "2025-07-26",
+      "modelReleaseDate": "2025-04-17",
       "licence": "CC BY-NC 4.0 (non-commercial only)",
       "sourceUrl": "https://www.swebench.com/",
       "extra": {
         "agent": "mini-SWE-agent",
         "agentOrg": "SWE-agent",
         "checked": true,
-        "totalCostUsd": 217.57707639999998,
-        "perInstanceCostUsd": 0.43515415279999997,
+        "totalCostUsd": 66.942859175,
+        "perInstanceCostUsd": 0.13388571835,
         "openModel": false,
         "openSystem": true
       }
@@ -4247,6 +4163,27 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
+      "model": "GPT 4o",
+      "organization": "OpenAI",
+      "score": 23.2,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-07-20",
+      "modelReleaseDate": "2024-11-20",
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "mini-SWE-agent",
+        "agentOrg": "SWE-agent",
+        "checked": true,
+        "totalCostUsd": 765.5740625000001,
+        "perInstanceCostUsd": 1.531148125,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
       "model": "GPT-4 (1106)",
       "organization": "OpenAI",
       "score": 22.4,
@@ -4268,30 +4205,9 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "GPT 4o",
-      "organization": "OpenAI",
-      "score": 21.62,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-07-20",
-      "modelReleaseDate": "2024-11-20",
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "mini-SWE-agent",
-        "agentOrg": "SWE-agent",
-        "checked": true,
-        "totalCostUsd": 765.5740625000001,
-        "perInstanceCostUsd": 1.531148125,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
       "model": "Llama 4 Maverick Instruct",
       "organization": "Meta",
-      "score": 21.04,
+      "score": 21,
       "scoreUnit": "percent",
       "scoreDate": "2025-07-20",
       "modelReleaseDate": "2025-04-05",
@@ -4354,7 +4270,7 @@
       "source": "swebench",
       "model": "Gemini 2.0 Flash",
       "organization": "Google DeepMind",
-      "score": 13.52,
+      "score": 13.2,
       "scoreUnit": "percent",
       "scoreDate": "2025-07-26",
       "modelReleaseDate": "2025-02-05",
@@ -4394,27 +4310,6 @@
     {
       "benchmark": "swe-bench:Verified",
       "source": "swebench",
-      "model": "Llama 4 Scout Instruct",
-      "organization": "Meta",
-      "score": 9.06,
-      "scoreUnit": "percent",
-      "scoreDate": "2025-07-20",
-      "modelReleaseDate": "2025-04-05",
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "mini-SWE-agent",
-        "agentOrg": "SWE-agent",
-        "checked": true,
-        "totalCostUsd": 57.8157615,
-        "perInstanceCostUsd": 0.115631523,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Verified",
-      "source": "swebench",
       "model": "Qwen2.5-Coder 32B Instruct",
       "organization": "Qwen",
       "score": 9,
@@ -4430,6 +4325,27 @@
         "totalCostUsd": 34.05807032999999,
         "perInstanceCostUsd": 0.06811614065999999,
         "openModel": true,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Verified",
+      "source": "swebench",
+      "model": "Llama 4 Scout Instruct",
+      "organization": "Meta",
+      "score": 8,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-07-20",
+      "modelReleaseDate": "2025-04-05",
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "mini-SWE-agent",
+        "agentOrg": "SWE-agent",
+        "checked": true,
+        "totalCostUsd": 57.8157615,
+        "perInstanceCostUsd": 0.115631523,
+        "openModel": false,
         "openSystem": true
       }
     },
@@ -4562,6 +4478,195 @@
     {
       "benchmark": "swe-bench:Lite",
       "source": "swebench",
+      "model": "Claude Fable 5.1",
+      "organization": "Anthropic",
+      "score": 88.67,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-09-02",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "大兮智脑 Daxy Brain",
+        "agentOrg": "大兮科技 Daxy Tech",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": false
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "Kimi K3",
+      "organization": "Moonshot AI",
+      "score": 88.67,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-09-13",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "harness9",
+        "agentOrg": "harness9",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": true,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "Claude Opus 4.8",
+      "organization": "Anthropic",
+      "score": 74.33,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-09-08",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "AiWork.Code",
+        "agentOrg": "Ant Digital Technologies",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": false
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "Multiple",
+      "organization": "Google DeepMind",
+      "score": 73,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-12-23",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "Solvin",
+        "agentOrg": "Solvin AI",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": false
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "DeepSeek V4.1 Flash",
+      "organization": "DeepSeek",
+      "score": 72,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-10-20",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "Yuki",
+        "agentOrg": "Institute of Agent Life",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": true,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "GLM-5.3-Flash",
+      "organization": "Z.ai",
+      "score": 65.33,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-11-26",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "RepoAgent",
+        "agentOrg": "Artoria",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "Multiple",
+      "organization": null,
+      "score": 62.33,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-09-14",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "CoreThink Agent",
+        "agentOrg": "CoreThink",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": false
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "Multiple",
+      "organization": "Anthropic",
+      "score": 61.67,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-12-04",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "CodeFuse-Agent",
+        "agentOrg": "CodeFuse",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "Claude 4 Sonnet",
+      "organization": "Anthropic",
+      "score": 60.67,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-09-29",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "Siada CLI",
+        "agentOrg": "Li Auto",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
       "model": "Claude 4 Sonnet",
       "organization": "Anthropic",
       "score": 60.33,
@@ -4625,6 +4730,27 @@
     {
       "benchmark": "swe-bench:Lite",
       "source": "swebench",
+      "model": "DeepSeek V4 Flash",
+      "organization": "DeepSeek",
+      "score": 57.67,
+      "scoreUnit": "percent",
+      "scoreDate": "2026-09-23",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "Daemon",
+        "agentOrg": "Kerwin",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": true,
+        "openSystem": true
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
       "model": "Claude 4 Sonnet",
       "organization": "Anthropic",
       "score": 56.67,
@@ -4646,22 +4772,22 @@
     {
       "benchmark": "swe-bench:Lite",
       "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
-      "score": 55,
+      "model": "Multiple",
+      "organization": "OpenAI",
+      "score": 56.67,
       "scoreUnit": "percent",
-      "scoreDate": "2025-01-14",
+      "scoreDate": "2026-09-29",
       "modelReleaseDate": null,
       "licence": "CC BY-NC 4.0 (non-commercial only)",
       "sourceUrl": "https://www.swebench.com/",
       "extra": {
-        "agent": "Isoform",
-        "agentOrg": null,
+        "agent": "Sortie-dogs",
+        "agentOrg": "zufall-upon",
         "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
         "openModel": false,
-        "openSystem": false
+        "openSystem": true
       }
     },
     {
@@ -4678,6 +4804,27 @@
       "extra": {
         "agent": "SemAgent_Multi-v1.0",
         "agentOrg": "Columbia",
+        "checked": false,
+        "totalCostUsd": null,
+        "perInstanceCostUsd": null,
+        "openModel": false,
+        "openSystem": false
+      }
+    },
+    {
+      "benchmark": "swe-bench:Lite",
+      "source": "swebench",
+      "model": "Claude 4.5 Sonnet",
+      "organization": "Anthropic",
+      "score": 51.67,
+      "scoreUnit": "percent",
+      "scoreDate": "2025-10-09",
+      "modelReleaseDate": null,
+      "licence": "CC BY-NC 4.0 (non-commercial only)",
+      "sourceUrl": "https://www.swebench.com/",
+      "extra": {
+        "agent": "MAYA",
+        "agentOrg": "Adya",
         "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
@@ -4720,7 +4867,7 @@
       "extra": {
         "agent": "EntroPO + R2E",
         "agentOrg": "42-b3yond-6ug",
-        "checked": "false (See README.md for info on how to get your results verified)",
+        "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
         "openModel": true,
@@ -4782,27 +4929,6 @@
       "sourceUrl": "https://www.swebench.com/",
       "extra": {
         "agent": "Gru",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
-      "score": 48.33,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-11-27",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Globant Code Fixer Agent",
         "agentOrg": null,
         "checked": false,
         "totalCostUsd": null,
@@ -4930,32 +5056,11 @@
       "extra": {
         "agent": "EntroPO + R2E",
         "agentOrg": "42-b3yond-6ug",
-        "checked": "false (See README.md for info on how to get your results verified)",
+        "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
         "openModel": true,
         "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
-      "model": "Claude 3.5 Sonnet",
-      "organization": "Anthropic",
-      "score": 44.67,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-12-07",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Kodu-v1",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
       }
     },
     {
@@ -4977,27 +5082,6 @@
         "perInstanceCostUsd": null,
         "openModel": true,
         "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
-      "model": "Mixed Models",
-      "organization": null,
-      "score": 43,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-07-02",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "CodeStory Aide",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
       }
     },
     {
@@ -5213,27 +5297,6 @@
     {
       "benchmark": "swe-bench:Lite",
       "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
-      "score": 38.33,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-08-20",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Honeycomb",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
       "model": "Claude 3.5 Sonnet",
       "organization": "Anthropic",
       "score": 38.33,
@@ -5250,27 +5313,6 @@
         "perInstanceCostUsd": null,
         "openModel": false,
         "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
-      "model": "GPT-4o",
-      "organization": "OpenAI",
-      "score": 38,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-06-27",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "AbanteAI MentatBot",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
       }
     },
     {
@@ -5507,27 +5549,6 @@
     {
       "benchmark": "swe-bench:Lite",
       "source": "swebench",
-      "model": "Undisclosed",
-      "organization": null,
-      "score": 31.33,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-06-17",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Factory Code Droid",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
       "model": "GPT-4o",
       "organization": "OpenAI",
       "score": 31.33,
@@ -5633,27 +5654,6 @@
     {
       "benchmark": "swe-bench:Lite",
       "source": "swebench",
-      "model": "claude-3-5-sonnet-20241022",
-      "organization": "Anthropic",
-      "score": 30,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-12-03",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "Kortix AI",
-        "agentOrg": null,
-        "checked": true,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
       "model": "Undisclosed",
       "organization": null,
       "score": 29.67,
@@ -5686,27 +5686,6 @@
       "extra": {
         "agent": "Agentless + RepoGraph",
         "agentOrg": "Agentless",
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
-      "model": "GPT-4 (1106)",
-      "organization": "OpenAI",
-      "score": 28.33,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-06-04",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "CodeR",
-        "agentOrg": null,
         "checked": false,
         "totalCostUsd": null,
         "perInstanceCostUsd": null,
@@ -5943,27 +5922,6 @@
         "perInstanceCostUsd": null,
         "openModel": true,
         "openSystem": true
-      }
-    },
-    {
-      "benchmark": "swe-bench:Lite",
-      "source": "swebench",
-      "model": "GPT-4 (0613)",
-      "organization": "OpenAI",
-      "score": 23.67,
-      "scoreUnit": "percent",
-      "scoreDate": "2024-05-24",
-      "modelReleaseDate": null,
-      "licence": "CC BY-NC 4.0 (non-commercial only)",
-      "sourceUrl": "https://www.swebench.com/",
-      "extra": {
-        "agent": "OpenCSG StarShip CodeGenAgent",
-        "agentOrg": null,
-        "checked": false,
-        "totalCostUsd": null,
-        "perInstanceCostUsd": null,
-        "openModel": false,
-        "openSystem": false
       }
     },
     {
