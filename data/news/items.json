@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2026-12-30T23:23:42.892Z",
+  "generatedAt": "2026-12-31T01:15:24.000Z",
   "count": 4000,
   "items": [
+    {
+      "id": "93547dceeeefd86c",
+      "title": "b13844",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13844",
+      "publishedAt": "2026-12-31T00:18:19.000Z",
+      "summary": "mtmd: add core support for Granite Docling V2 (part 1) ( #33607 ) Feature Request: Add Support for Granite Docling V2 2B in llama.cpp Assisted-by: GPT-6 Luna fix structure Assisted-by: GPT-6 Luna granite-docling-v2: add 500M coarse/fine support and address review feedback conversion/granite.py: read deepstack indexes from vision_config, add a forward-compat set_vocab for the transformers 4.57 pin…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2026-12-31T01:15:12.542Z"
+    },
+    {
+      "id": "a55cb6e89512bb19",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "publishedAt": "2026-12-30T23:30:18.000Z",
+      "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "publisher": "AWS Machine Learning Blog",
+      "feedId": "aws-ml-blog",
+      "category": "news",
+      "licence": "Publisher copyright; headline + link display only",
+      "fetchedAt": "2026-12-31T01:15:11.873Z"
+    },
     {
       "id": "210d55b1697f0c75",
       "title": "b13843",
@@ -47972,30 +47996,6 @@
       "link": "https://arxiv.org/abs/2612.24476",
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.24476v1 Announce Type: new Abstract: Maximal ancestral graphs (MAGs) characterize causal relations in the presence of latent and selection variables, and a partial ancestral graph (PAG) represents a Markov equivalence class of MAGs identifiable from observational data. Background knowledge (BK) can further resolve causal uncertainty by fixing additional marks (tails or arrowheads) in a…",
-      "publisher": "arXiv cs.AI + cs.CL + cs.LG",
-      "feedId": "arxiv-ai",
-      "category": "research",
-      "licence": "arXiv metadata CC0; abstracts per arXiv ToU; 1 request / 3 s",
-      "fetchedAt": "2026-12-16T22:37:56.478Z"
-    },
-    {
-      "id": "28d3114bcb65168c",
-      "title": "Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation",
-      "link": "https://arxiv.org/abs/2612.24493",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "summary": "arXiv:2612.24493v1 Announce Type: new Abstract: Hypergraph few-shot learning has attracted increasing attention for its ability to exploit higher-order relational structures under limited labeled data. Despite recent advances in hypergraph neural networks, several challenges remain. Existing approaches often rely on message passing in two stages without explicitly modeling propagation risks at th…",
-      "publisher": "arXiv cs.AI + cs.CL + cs.LG",
-      "feedId": "arxiv-ai",
-      "category": "research",
-      "licence": "arXiv metadata CC0; abstracts per arXiv ToU; 1 request / 3 s",
-      "fetchedAt": "2026-12-16T22:37:56.478Z"
-    },
-    {
-      "id": "0393646d80ffb311",
-      "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
-      "link": "https://arxiv.org/abs/2612.24497",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "summary": "arXiv:2612.24497v1 Announce Type: new Abstract: Looped Transformers scale effective depth by repeatedly applying a weight-shared stack. Even with Attention Residuals, uniform looping suffers diminishing returns after a few passes, with abrupt readout shifts at shared exits while completed blocks remain static once written. Inserting linear recurrent mixers inside shared layers lowers loss, but ca…",
       "publisher": "arXiv cs.AI + cs.CL + cs.LG",
       "feedId": "arxiv-ai",
       "category": "research",

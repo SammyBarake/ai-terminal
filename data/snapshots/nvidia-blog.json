@@ -1,10 +1,10 @@
 {
   "consecutiveFailures": 0,
-  "etag": "\"f410a834dcfc337badece59bfe93a305-gzip\"",
-  "lastModified": "Wed, 30 Dec 2026 17:58:35 GMT",
+  "etag": "\"20e01cd95a3e1972a363b99e09d53474-gzip\"",
+  "lastModified": "Thu, 31 Dec 2026 00:25:24 GMT",
   "hash": "116d6162db71a422a7eb187396a60585c26eb8ed9a5d8f1192116f2b40a58244",
   "bytes": 279230,
-  "fetchedAt": "2026-12-30T23:23:19.263Z",
+  "fetchedAt": "2026-12-31T01:15:11.664Z",
   "lastChangedAt": "2026-12-30T23:23:19.263Z",
   "lastStatus": 200,
   "finalUrl": "https://blogs.nvidia.com/feed/",
