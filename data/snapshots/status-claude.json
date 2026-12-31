@@ -1,13 +1,13 @@
 {
   "consecutiveFailures": 0,
-  "etag": "W/\"b14994ea703d2cfc4b4285176cf1493a\"",
-  "hash": "b14994ea703d2cfc4b4285176cf1493ae4c946b62ca2ec0d20b33df04c57ef96",
-  "bytes": 3787,
-  "fetchedAt": "2026-12-31T16:39:37.459Z",
-  "lastChangedAt": "2026-12-31T16:39:37.459Z",
+  "etag": "W/\"e7f675f7c269805df1a1d72f64e2c87c\"",
+  "hash": "e7f675f7c269805df1a1d72f64e2c87c6f69e22c66e0ac3a6660facea634f2d6",
+  "bytes": 6747,
+  "fetchedAt": "2026-12-31T22:29:44.113Z",
+  "lastChangedAt": "2026-12-31T22:29:44.113Z",
   "lastStatus": 200,
   "finalUrl": "https://status.claude.com/api/v2/summary.json",
   "staleSince": null,
   "lastError": null,
-  "lastSummary": "All Systems Operational; 9 components, 0 open incidents"
+  "lastSummary": "Partially Degraded Service; 9 components, 1 open incidents"
 }

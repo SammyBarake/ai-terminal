@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-31T16:39:51.692Z",
+  "generatedAt": "2026-12-31T22:30:55.978Z",
   "pages": [
     {
       "id": "status-claude",
       "name": "Claude",
       "url": "https://status.claude.com",
-      "indicator": "none",
-      "description": "All Systems Operational",
+      "indicator": "minor",
+      "description": "Partially Degraded Service",
       "components": [
         {
           "name": "claude.ai",
-          "status": "operational"
+          "status": "degraded_performance"
         },
         {
           "name": "Claude Platform on AWS",
@@ -45,9 +45,18 @@
           "status": "operational"
         }
       ],
-      "incidents": [],
-      "updatedAt": "2026-12-31T15:14:36.428Z",
-      "fetchedAt": "2026-12-31T16:39:37.459Z"
+      "incidents": [
+        {
+          "name": "Some purchases in the Claude iOS app failed or were delayed",
+          "status": "monitoring",
+          "impact": "minor",
+          "createdAt": "2026-12-31T17:31:41.659Z",
+          "updatedAt": "2026-12-31T19:32:16.830Z",
+          "url": "https://stspg.io/zl2sv0ql20c3"
+        }
+      ],
+      "updatedAt": "2026-12-31T22:22:29.225Z",
+      "fetchedAt": "2026-12-31T22:29:44.113Z"
     },
     {
       "id": "status-cohere",
