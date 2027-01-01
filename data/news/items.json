@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2027-01-01T11:13:03.806Z",
+  "generatedAt": "2027-01-01T11:40:59.549Z",
   "count": 4000,
   "items": [
+    {
+      "id": "307218eaf4398e60",
+      "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+      "publishedAt": "2027-01-01T10:59:28.000Z",
+      "summary": "Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.",
+      "publisher": "Ollama releases",
+      "feedId": "gh-ollama",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2027-01-01T11:40:42.536Z"
+    },
+    {
+      "id": "29c46d856937959b",
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "publishedAt": "2027-01-01T09:01:47.000Z",
+      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI&#039;s desktop app kept se…",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2027-01-01T11:40:43.861Z"
+    },
+    {
+      "id": "920333867b84dd39",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "publishedAt": "2027-01-01T08:01:11.000Z",
+      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder .",
+      "publisher": "The Decoder",
+      "feedId": "the-decoder",
+      "category": "news",
+      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
+      "fetchedAt": "2027-01-01T11:40:43.861Z"
+    },
     {
       "id": "ecf623c589d15a8f",
       "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
@@ -3603,11 +3639,23 @@
       "fetchedAt": "2027-01-01T11:12:51.843Z"
     },
     {
-      "id": "04cc64b2cd7f7a53",
-      "title": "b13877",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
-      "publishedAt": "2027-01-01T02:56:30.000Z",
-      "summary": "opencl : speed up flash attention decode for GQA 2 at head size 128 ( #36408 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89641773 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s39…",
+      "id": "101d5ee6e48589b0",
+      "title": "b13880",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "publishedAt": "2027-01-01T04:22:57.000Z",
+      "summary": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2027-01-01T11:40:42.417Z"
+    },
+    {
+      "id": "ede69bea1ca38b48",
+      "title": "b13879",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+      "publishedAt": "2027-01-01T03:16:01.000Z",
+      "summary": "llama : graph arenas per topology, with schedulers that share the compute buffers ( #31156 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89646699 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ub…",
       "publisher": "llama.cpp releases",
       "feedId": "gh-llama-cpp",
       "category": "releases",
@@ -3615,11 +3663,11 @@
       "fetchedAt": "2027-01-01T03:08:28.828Z"
     },
     {
-      "id": "ede69bea1ca38b48",
-      "title": "b13879",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
-      "publishedAt": "2027-01-01T02:30:33.000Z",
-      "summary": "llama : graph arenas per topology, with schedulers that share the com…",
+      "id": "04cc64b2cd7f7a53",
+      "title": "b13877",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
+      "publishedAt": "2027-01-01T02:56:30.000Z",
+      "summary": "opencl : speed up flash attention decode for GQA 2 at head size 128 ( #36408 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89641773 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s39…",
       "publisher": "llama.cpp releases",
       "feedId": "gh-llama-cpp",
       "category": "releases",
@@ -47953,54 +48001,6 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-17T17:19:47.525Z"
-    },
-    {
-      "id": "4610f13601929ef2",
-      "title": "[Grok Bot] Bot not loading",
-      "link": "https://status.x.ai/grok-bot/ps_fa55151fa9a8ac4f",
-      "publishedAt": "2026-12-17T16:21:00.000Z",
-      "summary": "Status: RESOLVED Severity: outage Resolved: Thu, 17 Dec 2026 16:42:00 GMT Updates: Thu, 17 Dec 2026 16:57:14 GMT Resolved Thank you for your patience. This incident has been resolved. Thu, 17 Dec 2026 16:44:20 GMT Monitoring A fix has been implemented and we are monitoring for service restoration. Thu, 17 Dec 2026 16:34:40 GMT Investigating We are investigating a service degradation affecting Gro…",
-      "publisher": "xAI status",
-      "feedId": "status-xai",
-      "category": "status",
-      "licence": "Operational feed; display with link",
-      "fetchedAt": "2026-12-17T17:19:43.475Z"
-    },
-    {
-      "id": "1310acd12fd45744",
-      "title": "b13438",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438",
-      "publishedAt": "2026-12-17T16:16:24.000Z",
-      "summary": "server: realtime text deltas hold back an incomplete UTF-8 character …",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-17T21:26:32.712Z"
-    },
-    {
-      "id": "5c623d3c4475e284",
-      "title": "b13437",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13437",
-      "publishedAt": "2026-12-17T16:13:37.000Z",
-      "summary": "model: merge qkv_gate and ssm_beta_alpha for qwen35moe as well ( #35001 )",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-17T21:26:32.712Z"
-    },
-    {
-      "id": "2c1ab16fd2e002d1",
-      "title": "Where to split large models across GPU nodes, Part 1: Training",
-      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-      "publishedAt": "2026-12-17T16:07:20.000Z",
-      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
-      "publisher": "AWS Machine Learning Blog",
-      "feedId": "aws-ml-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-17T17:19:44.669Z"
     }
   ]
 }

@@ -1315,5 +1315,18 @@
       "prices": 18277,
       "priceChanges": 491
     }
+  },
+  {
+    "at": "2027-01-01T11:40:59.616Z",
+    "cadence": "frequent",
+    "ok": 11,
+    "unchanged": 34,
+    "failed": [],
+    "news": {
+      "total": 4000,
+      "added": 158
+    },
+    "statusPages": 5,
+    "merge": null
   }
 ]
