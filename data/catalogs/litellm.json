@@ -1,6 +1,6 @@
 {
   "source": "litellm",
-  "fetchedAt": "2026-12-31T11:04:47.261Z",
+  "fetchedAt": "2027-01-01T11:12:51.122Z",
   "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": [
     {
@@ -5416,7 +5416,7 @@
       "toolCall": true,
       "deprecationDate": "2028-01-11",
       "successor": null,
-      "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/"
+      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
     },
     {
       "id": "openai/gpt-5.6-sol-2026-07-09",
@@ -5443,7 +5443,7 @@
       "toolCall": true,
       "deprecationDate": "2028-01-11",
       "successor": null,
-      "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/"
+      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
     },
     {
       "id": "openai/gpt-5.6-terra",
@@ -9106,7 +9106,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -9882,7 +9882,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -10106,7 +10106,7 @@
       "toolCall": true,
       "deprecationDate": null,
       "successor": null,
-      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'swedencentral'%20and%20priceType%20eq%20'Consumption'"
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -10134,7 +10134,7 @@
       "toolCall": true,
       "deprecationDate": "2028-01-11",
       "successor": "azure/eu/gpt-6-sol",
-      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'"
+      "sourceUrl": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'swedencentral'%20and%20priceType%20eq%20'Consumption'"
     },
     {
       "id": "openai/gpt-5.6-terra",
@@ -130436,7 +130436,7 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-22",
       "successor": null,
       "sourceUrl": "https://docs.perplexity.ai/docs/orchestrator/models"
     },
@@ -130490,7 +130490,7 @@
       "openWeights": null,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-01-22",
       "successor": null,
       "sourceUrl": "https://docs.perplexity.ai/docs/orchestrator/models"
     },
@@ -131420,6 +131420,84 @@
       "knowledgeCutoff": null,
       "contextWindow": 1000000,
       "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.perplexity.ai/docs/orchestrator/models"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "perplexity_orchestrator"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2027-01-15",
+      "successor": "perplexity_orchestrator/perplexity/deepseek-v4.1-flash-1214",
+      "sourceUrl": "https://docs.perplexity.ai/docs/orchestrator/models"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "creator": "deepseek",
+      "slug": "deepseek-v4.1-flash-1214",
+      "name": "deepseek-v4.1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "perplexity_orchestrator"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.perplexity.ai/docs/orchestrator/models"
+    },
+    {
+      "id": "perplexity/hydra-1-flash",
+      "creator": "perplexity",
+      "slug": "hydra-1-flash",
+      "name": "hydra-1-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "perplexity_orchestrator"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 128000,
       "inputModalities": [
         "text"
       ],
@@ -211311,6 +211389,1637 @@
       "sourceUrl": "https://fal.ai/models/speridlabs/mundus-pro"
     },
     {
+      "id": "system/ai.bge-large-en",
+      "creator": "system",
+      "slug": "ai.bge-large-en",
+      "name": "ai.bge-large-en",
+      "kind": "embedding",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 512,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-fable-5",
+      "creator": "system",
+      "slug": "ai.claude-fable-5",
+      "name": "ai.claude-fable-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-fable-5-1",
+      "creator": "system",
+      "slug": "ai.claude-fable-5-1",
+      "name": "ai.claude-fable-5-1",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-haiku-4-5",
+      "creator": "system",
+      "slug": "ai.claude-haiku-4-5",
+      "name": "ai.claude-haiku-4-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 200000,
+      "maxOutput": 64000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-haiku-5-5",
+      "creator": "system",
+      "slug": "ai.claude-haiku-5-5",
+      "name": "ai.claude-haiku-5-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-opus-4-1",
+      "creator": "system",
+      "slug": "ai.claude-opus-4-1",
+      "name": "ai.claude-opus-4-1",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 200000,
+      "maxOutput": 32000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-opus-4-5",
+      "creator": "system",
+      "slug": "ai.claude-opus-4-5",
+      "name": "ai.claude-opus-4-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 200000,
+      "maxOutput": 64000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-opus-4-6",
+      "creator": "system",
+      "slug": "ai.claude-opus-4-6",
+      "name": "ai.claude-opus-4-6",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-opus-4-7",
+      "creator": "system",
+      "slug": "ai.claude-opus-4-7",
+      "name": "ai.claude-opus-4-7",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-opus-4-8",
+      "creator": "system",
+      "slug": "ai.claude-opus-4-8",
+      "name": "ai.claude-opus-4-8",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-opus-5",
+      "creator": "system",
+      "slug": "ai.claude-opus-5",
+      "name": "ai.claude-opus-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-opus-5-5",
+      "creator": "system",
+      "slug": "ai.claude-opus-5-5",
+      "name": "ai.claude-opus-5-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-sonnet-4-5",
+      "creator": "system",
+      "slug": "ai.claude-sonnet-4-5",
+      "name": "ai.claude-sonnet-4-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 200000,
+      "maxOutput": 64000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2027-03-15",
+      "successor": "databricks/databricks-claude-sonnet-5-5",
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-sonnet-4-6",
+      "creator": "system",
+      "slug": "ai.claude-sonnet-4-6",
+      "name": "ai.claude-sonnet-4-6",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 64000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-sonnet-5",
+      "creator": "system",
+      "slug": "ai.claude-sonnet-5",
+      "name": "ai.claude-sonnet-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.claude-sonnet-5-5",
+      "creator": "system",
+      "slug": "ai.claude-sonnet-5-5",
+      "name": "ai.claude-sonnet-5-5",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.deepseek-v4-1-flash-1017",
+      "creator": "system",
+      "slug": "ai.deepseek-v4-1-flash-1017",
+      "name": "ai.deepseek-v4-1-flash-1017",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2027-02-19",
+      "successor": "databricks/databricks-deepseek-v4-1-flash-1214",
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.deepseek-v4-1-flash-1017-fast",
+      "creator": "system",
+      "slug": "ai.deepseek-v4-1-flash-1017-fast",
+      "name": "ai.deepseek-v4-1-flash-1017-fast",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 384000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2027-01-22",
+      "successor": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.deepseek-v4-1-flash-1214",
+      "creator": "system",
+      "slug": "ai.deepseek-v4-1-flash-1214",
+      "name": "ai.deepseek-v4-1-flash-1214",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.deepseek-v4-1-flash-1214-fast",
+      "creator": "system",
+      "slug": "ai.deepseek-v4-1-flash-1214-fast",
+      "name": "ai.deepseek-v4-1-flash-1214-fast",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 384000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gemini-3-1-flash-lite",
+      "creator": "system",
+      "slug": "ai.gemini-3-1-flash-lite",
+      "name": "ai.gemini-3-1-flash-lite",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gemini-3-1-pro",
+      "creator": "system",
+      "slug": "ai.gemini-3-1-pro",
+      "name": "ai.gemini-3-1-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gemini-3-5-flash",
+      "creator": "system",
+      "slug": "ai.gemini-3-5-flash",
+      "name": "ai.gemini-3-5-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.gemini-3-5-flash-lite",
+      "creator": "system",
+      "slug": "ai.gemini-3-5-flash-lite",
+      "name": "ai.gemini-3-5-flash-lite",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.gemini-3-7-flash",
+      "creator": "system",
+      "slug": "ai.gemini-3-7-flash",
+      "name": "ai.gemini-3-7-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2027-01-14",
+      "successor": "databricks/system.ai.gemini-4-hydrogen",
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.gemini-3-8-flash",
+      "creator": "system",
+      "slug": "ai.gemini-3-8-flash",
+      "name": "ai.gemini-3-8-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.gemini-3-flash",
+      "creator": "system",
+      "slug": "ai.gemini-3-flash",
+      "name": "ai.gemini-3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gemma-3-12b",
+      "creator": "system",
+      "slug": "ai.gemma-3-12b",
+      "name": "ai.gemma-3-12b",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.glm-5-2",
+      "creator": "system",
+      "slug": "ai.glm-5-2",
+      "name": "ai.glm-5-2",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1000000,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": "2027-02-04",
+      "successor": "databricks/databricks-glm-5-3",
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.glm-5-3",
+      "creator": "system",
+      "slug": "ai.glm-5-3",
+      "name": "ai.glm-5-3",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.glm-5-3-flash",
+      "creator": "system",
+      "slug": "ai.glm-5-3-flash",
+      "name": "ai.glm-5-3-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.glm-5-4",
+      "creator": "system",
+      "slug": "ai.glm-5-4",
+      "name": "ai.glm-5-4",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-1",
+      "creator": "system",
+      "slug": "ai.gpt-5-1",
+      "name": "ai.gpt-5-1",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 272000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-2",
+      "creator": "system",
+      "slug": "ai.gpt-5-2",
+      "name": "ai.gpt-5-2",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 272000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-4",
+      "creator": "system",
+      "slug": "ai.gpt-5-4",
+      "name": "ai.gpt-5-4",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-4-mini",
+      "creator": "system",
+      "slug": "ai.gpt-5-4-mini",
+      "name": "ai.gpt-5-4-mini",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 272000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-4-nano",
+      "creator": "system",
+      "slug": "ai.gpt-5-4-nano",
+      "name": "ai.gpt-5-4-nano",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 272000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-6-luna",
+      "creator": "system",
+      "slug": "ai.gpt-5-6-luna",
+      "name": "ai.gpt-5-6-luna",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-6-sol",
+      "creator": "system",
+      "slug": "ai.gpt-5-6-sol",
+      "name": "ai.gpt-5-6-sol",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-5-6-terra",
+      "creator": "system",
+      "slug": "ai.gpt-5-6-terra",
+      "name": "ai.gpt-5-6-terra",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-6-1-terra",
+      "creator": "system",
+      "slug": "ai.gpt-6-1-terra",
+      "name": "ai.gpt-6-1-terra",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-6-astra",
+      "creator": "system",
+      "slug": "ai.gpt-6-astra",
+      "name": "ai.gpt-6-astra",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-oss-120b",
+      "creator": "system",
+      "slug": "ai.gpt-oss-120b",
+      "name": "ai.gpt-oss-120b",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gpt-oss-20b",
+      "creator": "system",
+      "slug": "ai.gpt-oss-20b",
+      "name": "ai.gpt-oss-20b",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.grok-4-6",
+      "creator": "system",
+      "slug": "ai.grok-4-6",
+      "name": "ai.grok-4-6",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 500000,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.grok-4-7",
+      "creator": "system",
+      "slug": "ai.grok-4-7",
+      "name": "ai.grok-4-7",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 500000,
+      "maxOutput": 500000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.gte-large-en",
+      "creator": "system",
+      "slug": "ai.gte-large-en",
+      "name": "ai.gte-large-en",
+      "kind": "embedding",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 8192,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.kimi-k3-1-pro",
+      "creator": "system",
+      "slug": "ai.kimi-k3-1-pro",
+      "name": "ai.kimi-k3-1-pro",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.kimi-k3-1-pro-fast",
+      "creator": "system",
+      "slug": "ai.kimi-k3-1-pro-fast",
+      "name": "ai.kimi-k3-1-pro-fast",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.llama-4-maverick",
+      "creator": "system",
+      "slug": "ai.llama-4-maverick",
+      "name": "ai.llama-4-maverick",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 128000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.meta-llama-3-1-8b-instruct",
+      "creator": "system",
+      "slug": "ai.meta-llama-3-1-8b-instruct",
+      "name": "ai.meta-llama-3-1-8b-instruct",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 128000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.meta-llama-3-3-70b-instruct",
+      "creator": "system",
+      "slug": "ai.meta-llama-3-3-70b-instruct",
+      "name": "ai.meta-llama-3-3-70b-instruct",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 128000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.openjev-qwen35-4b",
+      "creator": "system",
+      "slug": "ai.openjev-qwen35-4b",
+      "name": "ai.openjev-qwen35-4b",
+      "kind": "other",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+      "id": "system/ai.qwen3-embedding-0-6b",
+      "creator": "system",
+      "slug": "ai.qwen3-embedding-0-6b",
+      "name": "ai.qwen3-embedding-0-6b",
+      "kind": "embedding",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 32768,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.qwen3-next-80b-a3b-instruct",
+      "creator": "system",
+      "slug": "ai.qwen3-next-80b-a3b-instruct",
+      "name": "ai.qwen3-next-80b-a3b-instruct",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.qwen35-122b-a10b",
+      "creator": "system",
+      "slug": "ai.qwen35-122b-a10b",
+      "name": "ai.qwen35-122b-a10b",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": 25000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    },
+    {
+      "id": "system/ai.typesafeai-jev-1-14-0",
+      "creator": "system",
+      "slug": "ai.typesafeai-jev-1-14-0",
+      "name": "ai.typesafeai-jev-1-14-0",
+      "kind": "other",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": null,
+      "maxOutput": null,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": null,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.databricks-gemini-3-1-flash-image",
+      "creator": "system",
+      "slug": "ai.databricks-gemini-3-1-flash-image",
+      "name": "ai.databricks-gemini-3-1-flash-image",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.databricks-gemini-3-pro-image",
+      "creator": "system",
+      "slug": "ai.databricks-gemini-3-pro-image",
+      "name": "ai.databricks-gemini-3-pro-image",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 65536,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.databricks-gemini-4-argon",
+      "creator": "system",
+      "slug": "ai.databricks-gemini-4-argon",
+      "name": "ai.databricks-gemini-4-argon",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
+      "id": "system/ai.databricks-gemini-nano-banana-2-1",
+      "creator": "system",
+      "slug": "ai.databricks-gemini-nano-banana-2-1",
+      "name": "ai.databricks-gemini-nano-banana-2-1",
+      "kind": "chat",
+      "hostedBy": [
+        "databricks"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+    },
+    {
       "id": "moonshotai/kimi-k3p1-pro-flex",
       "creator": "moonshotai",
       "slug": "kimi-k3p1-pro-flex",
@@ -211390,6 +213099,114 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://api.fireworks.ai/v1/serverless/models?format=nested"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.2-flash",
+      "name": "kimi-k3.2-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 868928,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-2-flash.md"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.2-flash",
+      "name": "kimi-k3.2-flash",
+      "kind": "chat",
+      "hostedBy": [
+        "bedrock_converse"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 868928,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-2-flash.md"
+    },
+    {
+      "id": "xai/grok-5-beta",
+      "creator": "xai",
+      "slug": "grok-5-beta",
+      "name": "grok-5-beta",
+      "kind": "chat",
+      "hostedBy": [
+        "xai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 576000,
+      "maxOutput": 128000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://docs.x.ai/docs/models"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro-spot",
+      "creator": "moonshotai",
+      "slug": "kimi-k3.1-pro-spot",
+      "name": "kimi-k3.1-pro-spot",
+      "kind": "chat",
+      "hostedBy": [
+        "together_ai"
+      ],
+      "releaseDate": null,
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://api.together.ai/v1/models"
     }
   ],
   "prices": [
@@ -213452,10 +215269,10 @@
       "source": "litellm",
       "provider": "azure_ai",
       "upstreamId": "azure_ai/gpt-5.6-sol",
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 5,
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -213465,10 +215282,10 @@
       "source": "litellm",
       "provider": "azure_ai",
       "upstreamId": "azure_ai/gpt-5.6-sol-2026-07-09",
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 5,
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -215181,10 +216998,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/gpt-5.6",
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 5,
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -215194,10 +217011,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/gpt-5.6-sol",
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 5,
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -215207,10 +217024,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/gpt-5.6-sol-2026-07-09",
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 5,
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5,
+      "cacheWritePerM": 6.25,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -215493,10 +217310,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/us/gpt-5.6",
-      "inputPerM": 4.4,
-      "outputPerM": 22,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 5.5,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
+      "cacheReadPerM": 0.55,
+      "cacheWritePerM": 6.875,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -215506,10 +217323,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/us/gpt-5.6-sol",
-      "inputPerM": 4.4,
-      "outputPerM": 22,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 5.5,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
+      "cacheReadPerM": 0.55,
+      "cacheWritePerM": 6.875,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -215597,10 +217414,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/eu/gpt-5.6",
-      "inputPerM": 4.4,
-      "outputPerM": 22,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 5.5,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
+      "cacheReadPerM": 0.55,
+      "cacheWritePerM": 6.875,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -215610,10 +217427,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/eu/gpt-5.6-sol",
-      "inputPerM": 4.4,
-      "outputPerM": 22,
-      "cacheReadPerM": 0.44,
-      "cacheWritePerM": 5.5,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
+      "cacheReadPerM": 0.55,
+      "cacheWritePerM": 6.875,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -221903,7 +223720,7 @@
       "provider": "databricks",
       "upstreamId": "databricks/databricks-claude-opus-4",
       "inputPerM": 15.00002,
-      "outputPerM": 75.0001,
+      "outputPerM": 75.00003,
       "cacheReadPerM": 1.50003,
       "cacheWritePerM": 18.74999,
       "rawUnit": "USD per token",
@@ -221916,7 +223733,7 @@
       "provider": "databricks",
       "upstreamId": "databricks/databricks-claude-opus-4-1",
       "inputPerM": 15.00002,
-      "outputPerM": 75.0001,
+      "outputPerM": 75.00003,
       "cacheReadPerM": 1.50003,
       "cacheWritePerM": 18.74999,
       "rawUnit": "USD per token",
@@ -222201,10 +224018,10 @@
       "source": "litellm",
       "provider": "databricks",
       "upstreamId": "databricks/databricks-gemini-3-8-flash",
-      "inputPerM": 0.74998,
-      "outputPerM": 3.74997,
-      "cacheReadPerM": 0.07497,
-      "cacheWritePerM": 0.74998,
+      "inputPerM": 1.49996,
+      "outputPerM": 7.49994,
+      "cacheReadPerM": 0.14994,
+      "cacheWritePerM": 1.49996,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -222214,10 +224031,10 @@
       "source": "litellm",
       "provider": "databricks",
       "upstreamId": "databricks/databricks-gemini-3-7-flash",
-      "inputPerM": 0.74998,
-      "outputPerM": 3.74997,
-      "cacheReadPerM": 0.07497,
-      "cacheWritePerM": 0.74998,
+      "inputPerM": 1.49996,
+      "outputPerM": 7.49994,
+      "cacheReadPerM": 0.14994,
+      "cacheWritePerM": 1.49996,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -222462,7 +224279,7 @@
       "provider": "databricks",
       "upstreamId": "databricks/databricks-gpt-5-5-pro",
       "inputPerM": 29.99997,
-      "outputPerM": 180.0001,
+      "outputPerM": 180.00003,
       "cacheReadPerM": 29.99997,
       "cacheWritePerM": 29.99997,
       "rawUnit": "USD per token",
@@ -225750,9 +227567,9 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-3.6-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -225763,9 +227580,9 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-3.7-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -225776,9 +227593,9 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-3.8-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -225867,9 +227684,9 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-robotics-er-2-preview",
-      "inputPerM": 1,
-      "outputPerM": 5,
-      "cacheReadPerM": 0.1,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -226179,9 +227996,9 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-flash-latest",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -226296,9 +228113,9 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-3.6-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -226322,9 +228139,9 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-3.8-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -226413,9 +228230,9 @@
       "source": "litellm",
       "provider": "vertex_ai-language-models",
       "upstreamId": "gemini-3.6-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -226426,9 +228243,9 @@
       "source": "litellm",
       "provider": "vertex_ai-language-models",
       "upstreamId": "gemini-3.7-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -226439,9 +228256,9 @@
       "source": "litellm",
       "provider": "vertex_ai-language-models",
       "upstreamId": "gemini-3.8-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -240271,7 +242088,7 @@
       "source": "litellm",
       "provider": "vercel_ai_gateway",
       "upstreamId": "vercel_ai_gateway/typesafe-ai/jev-1.16.0",
-      "inputPerM": 0.021,
+      "inputPerM": 0.042,
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -248097,8 +249914,8 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-3.8-flash-tts",
-      "inputPerM": 0.5,
-      "outputPerM": 9,
+      "inputPerM": 1,
+      "outputPerM": 18,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -248110,8 +249927,8 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-3.8-flash-lite-tts",
-      "inputPerM": 0.5,
-      "outputPerM": 6,
+      "inputPerM": 1,
+      "outputPerM": 12,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -248136,9 +249953,9 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini-flash-latest",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -250632,8 +252449,8 @@
       "source": "litellm",
       "provider": "gemini",
       "upstreamId": "gemini/gemini-robotics-er-2-streaming-preview",
-      "inputPerM": 1,
-      "outputPerM": 5,
+      "inputPerM": 2,
+      "outputPerM": 10,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -255143,10 +256960,10 @@
       "source": "litellm",
       "provider": "azure",
       "upstreamId": "azure/us-gov/gpt-5.6-sol",
-      "inputPerM": 5.5,
-      "outputPerM": 27.5,
-      "cacheReadPerM": 0.55,
-      "cacheWritePerM": 6.875,
+      "inputPerM": 6.875,
+      "outputPerM": 41.25,
+      "cacheReadPerM": 0.6875,
+      "cacheWritePerM": 8.59375,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -258484,7 +260301,7 @@
       "source": "litellm",
       "provider": "typesafe",
       "upstreamId": "typesafe/jev-1.16.0",
-      "inputPerM": 0.021,
+      "inputPerM": 0.042,
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -258536,7 +260353,7 @@
       "source": "litellm",
       "provider": "typesafe",
       "upstreamId": "typesafe/jev-preview",
-      "inputPerM": 0.021,
+      "inputPerM": 0.042,
       "outputPerM": 0,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
@@ -260512,9 +262329,48 @@
       "source": "litellm",
       "provider": "perplexity_orchestrator",
       "upstreamId": "perplexity_orchestrator/perplexity/glm-5.3-flash",
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": 0,
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "source": "litellm",
+      "provider": "perplexity_orchestrator",
+      "upstreamId": "perplexity_orchestrator/perplexity/deepseek-v4.1-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "source": "litellm",
+      "provider": "perplexity_orchestrator",
+      "upstreamId": "perplexity_orchestrator/perplexity/deepseek-v4.1-flash-1214",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "perplexity/hydra-1-flash",
+      "source": "litellm",
+      "provider": "perplexity_orchestrator",
+      "upstreamId": "perplexity_orchestrator/perplexity/hydra-1-flash",
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.03,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -260759,8 +262615,8 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-3.8-flash-tts",
-      "inputPerM": 0.5,
-      "outputPerM": 9,
+      "inputPerM": 1,
+      "outputPerM": 18,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -260772,8 +262628,8 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-3.8-flash-lite-tts",
-      "inputPerM": 0.5,
-      "outputPerM": 6,
+      "inputPerM": 1,
+      "outputPerM": 12,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -261318,9 +263174,9 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-robotics-er-2-preview",
-      "inputPerM": 1,
-      "outputPerM": 5,
-      "cacheReadPerM": 0.1,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -261331,9 +263187,9 @@
       "source": "litellm",
       "provider": "vertex_ai-language-models",
       "upstreamId": "gemini-robotics-er-2-preview",
-      "inputPerM": 1,
-      "outputPerM": 5,
-      "cacheReadPerM": 0.1,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -263607,7 +265463,7 @@
       "provider": "databricks",
       "upstreamId": "databricks/databricks-gpt-5-4-pro",
       "inputPerM": 29.99997,
-      "outputPerM": 180.0001,
+      "outputPerM": 180.00003,
       "cacheReadPerM": 29.99997,
       "cacheWritePerM": 29.99997,
       "rawUnit": "USD per token",
@@ -279791,10 +281647,10 @@
       "source": "litellm",
       "provider": "databricks",
       "upstreamId": "databricks/databricks-kimi-k3-1-pro-fast",
-      "inputPerM": 3.99994,
+      "inputPerM": 4.00001,
       "outputPerM": 19.99998,
       "cacheReadPerM": 0.39998,
-      "cacheWritePerM": 3.99994,
+      "cacheWritePerM": 4.00001,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -280272,8 +282128,8 @@
       "source": "litellm",
       "provider": "vertex_ai",
       "upstreamId": "vertex_ai/gemini-robotics-er-2-streaming-preview",
-      "inputPerM": 1,
-      "outputPerM": 5,
+      "inputPerM": 2,
+      "outputPerM": 10,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -281000,8 +282856,8 @@
       "source": "litellm",
       "provider": "together_ai",
       "upstreamId": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.09,
+      "outputPerM": 0.36,
       "cacheReadPerM": 0.0015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
@@ -281026,10 +282882,10 @@
       "source": "litellm",
       "provider": "databricks",
       "upstreamId": "databricks/system.ai.typesafeai-jev-1-16-0",
-      "inputPerM": 0.021,
+      "inputPerM": 0.042,
       "outputPerM": 0,
-      "cacheReadPerM": 0.021,
-      "cacheWritePerM": 0.021,
+      "cacheReadPerM": 0.042,
+      "cacheWritePerM": 0.042,
       "rawUnit": "USD per token",
       "effectiveDate": null,
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
@@ -283791,6 +285647,799 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
     },
     {
+      "modelId": "system/ai.bge-large-en",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.bge-large-en",
+      "inputPerM": 0.10003,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.10003,
+      "cacheWritePerM": 0.10003,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-fable-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-fable-5",
+      "inputPerM": 9.99999,
+      "outputPerM": 50.00002,
+      "cacheReadPerM": 1.00002,
+      "cacheWritePerM": 12.49997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-fable-5-1",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-fable-5-1",
+      "inputPerM": 9.99999,
+      "outputPerM": 50.00002,
+      "cacheReadPerM": 0.24997,
+      "cacheWritePerM": 12.49997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-haiku-4-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-haiku-4-5",
+      "inputPerM": 1.00002,
+      "outputPerM": 5.00003,
+      "cacheReadPerM": 0.10003,
+      "cacheWritePerM": 1.24999,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-haiku-5-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-haiku-5-5",
+      "inputPerM": 0.10003,
+      "outputPerM": 0.50001,
+      "cacheReadPerM": 0.01001,
+      "cacheWritePerM": 0.12502,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-4-1",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-4-1",
+      "inputPerM": 15.00002,
+      "outputPerM": 75.00003,
+      "cacheReadPerM": 1.50003,
+      "cacheWritePerM": 18.74999,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-4-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-4-5",
+      "inputPerM": 5.00003,
+      "outputPerM": 25.00001,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 6.25002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-4-6",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-4-6",
+      "inputPerM": 5.00003,
+      "outputPerM": 25.00001,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 6.25002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-4-7",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-4-7",
+      "inputPerM": 5.00003,
+      "outputPerM": 25.00001,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 6.25002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-4-8",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-4-8",
+      "inputPerM": 5.00003,
+      "outputPerM": 25.00001,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 6.25002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-5",
+      "inputPerM": 5.00003,
+      "outputPerM": 25.00001,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 6.25002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-opus-5-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-opus-5-5",
+      "inputPerM": 4.00001,
+      "outputPerM": 19.99998,
+      "cacheReadPerM": 0.19999,
+      "cacheWritePerM": 5.00003,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-sonnet-4-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-sonnet-4-5",
+      "inputPerM": 2.99999,
+      "outputPerM": 15.00002,
+      "cacheReadPerM": 0.30002,
+      "cacheWritePerM": 3.74997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-sonnet-4-6",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-sonnet-4-6",
+      "inputPerM": 2.99999,
+      "outputPerM": 15.00002,
+      "cacheReadPerM": 0.30002,
+      "cacheWritePerM": 3.74997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-sonnet-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-sonnet-5",
+      "inputPerM": 1.99997,
+      "outputPerM": 9.99999,
+      "cacheReadPerM": 0.19999,
+      "cacheWritePerM": 2.49998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.claude-sonnet-5-5",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.claude-sonnet-5-5",
+      "inputPerM": 1.99997,
+      "outputPerM": 9.99999,
+      "cacheReadPerM": 0.10003,
+      "cacheWritePerM": 2.49998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.deepseek-v4-1-flash-1017",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.deepseek-v4-1-flash-1017",
+      "inputPerM": 0.30002,
+      "outputPerM": 1.20001,
+      "cacheReadPerM": 0.007,
+      "cacheWritePerM": 0.30002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.deepseek-v4-1-flash-1017-fast",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.deepseek-v4-1-flash-1017-fast",
+      "inputPerM": 0.59997,
+      "outputPerM": 2.40002,
+      "cacheReadPerM": 0.014,
+      "cacheWritePerM": 0.59997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.deepseek-v4-1-flash-1214",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.deepseek-v4-1-flash-1214",
+      "inputPerM": 0.24997,
+      "outputPerM": 1.00002,
+      "cacheReadPerM": 0.00497,
+      "cacheWritePerM": 0.24997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.deepseek-v4-1-flash-1214-fast",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.deepseek-v4-1-flash-1214-fast",
+      "inputPerM": 0.50001,
+      "outputPerM": 1.99997,
+      "cacheReadPerM": 0.01001,
+      "cacheWritePerM": 0.50001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-3-1-flash-lite",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-3-1-flash-lite",
+      "inputPerM": 0.31248,
+      "outputPerM": 1.87502,
+      "cacheReadPerM": 0.03122,
+      "cacheWritePerM": 0.31248,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-3-1-pro",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-3-1-pro",
+      "inputPerM": 2.49998,
+      "outputPerM": 15.00002,
+      "cacheReadPerM": 0.24997,
+      "cacheWritePerM": 2.49998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-3-5-flash",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-3-5-flash",
+      "inputPerM": 1.87502,
+      "outputPerM": 11.24998,
+      "cacheReadPerM": 0.18753,
+      "cacheWritePerM": 1.87502,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-3-5-flash-lite",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-3-5-flash-lite",
+      "inputPerM": 0.37499,
+      "outputPerM": 3.12501,
+      "cacheReadPerM": 0.03752,
+      "cacheWritePerM": 0.37499,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-3-7-flash",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-3-7-flash",
+      "inputPerM": 1.49996,
+      "outputPerM": 7.49994,
+      "cacheReadPerM": 0.14994,
+      "cacheWritePerM": 1.49996,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-3-8-flash",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-3-8-flash",
+      "inputPerM": 1.49996,
+      "outputPerM": 7.49994,
+      "cacheReadPerM": 0.14994,
+      "cacheWritePerM": 1.49996,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemini-3-flash",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemini-3-flash",
+      "inputPerM": 0.62503,
+      "outputPerM": 3.74997,
+      "cacheReadPerM": 0.06251,
+      "cacheWritePerM": 0.62503,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gemma-3-12b",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gemma-3-12b",
+      "inputPerM": 0.15001,
+      "outputPerM": 0.50001,
+      "cacheReadPerM": 0.15001,
+      "cacheWritePerM": 0.15001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.glm-5-2",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.glm-5-2",
+      "inputPerM": 1.4,
+      "outputPerM": 4.39999,
+      "cacheReadPerM": 0.25998,
+      "cacheWritePerM": 1.4,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.glm-5-3",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.glm-5-3",
+      "inputPerM": 1.4,
+      "outputPerM": 4.39999,
+      "cacheReadPerM": 0.25998,
+      "cacheWritePerM": 1.4,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.glm-5-3-flash",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.glm-5-3-flash",
+      "inputPerM": 0.15001,
+      "outputPerM": 0.50001,
+      "cacheReadPerM": 0.03003,
+      "cacheWritePerM": 0.15001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.glm-5-4",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.glm-5-4",
+      "inputPerM": 1.4,
+      "outputPerM": 4.39999,
+      "cacheReadPerM": 0.25998,
+      "cacheWritePerM": 1.4,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-1",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-1",
+      "inputPerM": 1.24999,
+      "outputPerM": 9.99999,
+      "cacheReadPerM": 0.12502,
+      "cacheWritePerM": 1.24999,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-2",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-2",
+      "inputPerM": 1.75,
+      "outputPerM": 14,
+      "cacheReadPerM": 0.175,
+      "cacheWritePerM": 1.75,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-4",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-4",
+      "inputPerM": 2.49998,
+      "outputPerM": 15.00002,
+      "cacheReadPerM": 0.24997,
+      "cacheWritePerM": 2.49998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-4-mini",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-4-mini",
+      "inputPerM": 0.74998,
+      "outputPerM": 4.50002,
+      "cacheReadPerM": 0.07497,
+      "cacheWritePerM": 0.74998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-4-nano",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-4-nano",
+      "inputPerM": 0.19999,
+      "outputPerM": 1.24999,
+      "cacheReadPerM": 0.02002,
+      "cacheWritePerM": 0.19999,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-6-luna",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-6-luna",
+      "inputPerM": 0.19999,
+      "outputPerM": 1.20001,
+      "cacheReadPerM": 0.02002,
+      "cacheWritePerM": 0.24997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-6-sol",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-6-sol",
+      "inputPerM": 5.00003,
+      "outputPerM": 29.99997,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 6.25002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-5-6-terra",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-5-6-terra",
+      "inputPerM": 1.99997,
+      "outputPerM": 12.00003,
+      "cacheReadPerM": 0.19999,
+      "cacheWritePerM": 2.49998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-6-1-terra",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-6-1-terra",
+      "inputPerM": 1.00002,
+      "outputPerM": 5.00003,
+      "cacheReadPerM": 0.04998,
+      "cacheWritePerM": 1.24999,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-6-astra",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-6-astra",
+      "inputPerM": 9.99999,
+      "outputPerM": 50.00002,
+      "cacheReadPerM": 1.00002,
+      "cacheWritePerM": 12.49997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-oss-120b",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-oss-120b",
+      "inputPerM": 0.15001,
+      "outputPerM": 0.59997,
+      "cacheReadPerM": 0.15001,
+      "cacheWritePerM": 0.15001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gpt-oss-20b",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gpt-oss-20b",
+      "inputPerM": 0.07,
+      "outputPerM": 0.30002,
+      "cacheReadPerM": 0.07,
+      "cacheWritePerM": 0.07,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.grok-4-6",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.grok-4-6",
+      "inputPerM": 1.99998,
+      "outputPerM": 6.00001,
+      "cacheReadPerM": 0.50002,
+      "cacheWritePerM": 1.99998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.grok-4-7",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.grok-4-7",
+      "inputPerM": 1.99998,
+      "outputPerM": 6.00001,
+      "cacheReadPerM": 0.50002,
+      "cacheWritePerM": 1.99998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.gte-large-en",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.gte-large-en",
+      "inputPerM": 0.12999,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.12999,
+      "cacheWritePerM": 0.12999,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.kimi-k3-1-pro",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.kimi-k3-1-pro",
+      "inputPerM": 1.99997,
+      "outputPerM": 9.99999,
+      "cacheReadPerM": 0.19999,
+      "cacheWritePerM": 1.99997,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.kimi-k3-1-pro-fast",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.kimi-k3-1-pro-fast",
+      "inputPerM": 4.00001,
+      "outputPerM": 19.99998,
+      "cacheReadPerM": 0.39998,
+      "cacheWritePerM": 4.00001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.llama-4-maverick",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.llama-4-maverick",
+      "inputPerM": 0.50001,
+      "outputPerM": 1.50003,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 0.50001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.meta-llama-3-1-8b-instruct",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.meta-llama-3-1-8b-instruct",
+      "inputPerM": 0.15001,
+      "outputPerM": 0.45003,
+      "cacheReadPerM": 0.15001,
+      "cacheWritePerM": 0.15001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.meta-llama-3-3-70b-instruct",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.meta-llama-3-3-70b-instruct",
+      "inputPerM": 0.50001,
+      "outputPerM": 1.50003,
+      "cacheReadPerM": 0.50001,
+      "cacheWritePerM": 0.50001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.openjev-qwen35-4b",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.openjev-qwen35-4b",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.042,
+      "cacheWritePerM": 0.042,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.qwen3-embedding-0-6b",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.qwen3-embedding-0-6b",
+      "inputPerM": 0.02002,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.02002,
+      "cacheWritePerM": 0.02002,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.qwen3-next-80b-a3b-instruct",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.qwen3-next-80b-a3b-instruct",
+      "inputPerM": 0.15001,
+      "outputPerM": 1.20001,
+      "cacheReadPerM": 0.15001,
+      "cacheWritePerM": 0.15001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.qwen35-122b-a10b",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.qwen35-122b-a10b",
+      "inputPerM": 0.22001,
+      "outputPerM": 2.20003,
+      "cacheReadPerM": 0.22001,
+      "cacheWritePerM": 0.22001,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.typesafeai-jev-1-14-0",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.typesafeai-jev-1-14-0",
+      "inputPerM": 0.042,
+      "outputPerM": 0,
+      "cacheReadPerM": 0.042,
+      "cacheWritePerM": 0.042,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.databricks-gemini-3-1-flash-image",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.databricks-gemini-3-1-flash-image",
+      "inputPerM": 0.62503,
+      "outputPerM": 3.74997,
+      "cacheReadPerM": 0.62503,
+      "cacheWritePerM": 0.62503,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.databricks-gemini-3-pro-image",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.databricks-gemini-3-pro-image",
+      "inputPerM": 2.49998,
+      "outputPerM": 15.00002,
+      "cacheReadPerM": 2.49998,
+      "cacheWritePerM": 2.49998,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.databricks-gemini-4-argon",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.databricks-gemini-4-argon",
+      "inputPerM": 5.00003,
+      "outputPerM": 25.00001,
+      "cacheReadPerM": 0.24997,
+      "cacheWritePerM": 5.00003,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "system/ai.databricks-gemini-nano-banana-2-1",
+      "source": "litellm",
+      "provider": "databricks",
+      "upstreamId": "databricks/system.ai.databricks-gemini-nano-banana-2-1",
+      "inputPerM": 1.87502,
+      "outputPerM": 9.37503,
+      "cacheReadPerM": 0.18753,
+      "cacheWritePerM": 1.87502,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
       "modelId": "moonshotai/kimi-k3p1-pro-flex",
       "source": "litellm",
       "provider": "fireworks_ai",
@@ -283810,7 +286459,7 @@
       "upstreamId": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex",
       "inputPerM": 0.15,
       "outputPerM": 0.6,
-      "cacheReadPerM": 0.003,
+      "cacheReadPerM": 0,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,
@@ -283824,6 +286473,58 @@
       "inputPerM": 0.15,
       "outputPerM": 0.6,
       "cacheReadPerM": 0.003,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "global.moonshotai.kimi-k3.2-flash",
+      "inputPerM": 0.36,
+      "outputPerM": 1.44,
+      "cacheReadPerM": 0.0072,
+      "cacheWritePerM": 0.54,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "source": "litellm",
+      "provider": "bedrock_converse",
+      "upstreamId": "us.moonshotai.kimi-k3.2-flash",
+      "inputPerM": 0.396,
+      "outputPerM": 1.584,
+      "cacheReadPerM": 0.00792,
+      "cacheWritePerM": 0.594,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "xai/grok-5-beta",
+      "source": "litellm",
+      "provider": "xai",
+      "upstreamId": "xai/grok-5-beta",
+      "inputPerM": 1,
+      "outputPerM": 3,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token",
+      "effectiveDate": null,
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.1-pro-spot",
+      "source": "litellm",
+      "provider": "together_ai",
+      "upstreamId": "together_ai/moonshotai/Kimi-K3.1-Pro-spot",
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "cacheReadPerM": 0.1,
       "cacheWritePerM": null,
       "rawUnit": "USD per token",
       "effectiveDate": null,

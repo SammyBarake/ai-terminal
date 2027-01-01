@@ -1,6 +1,6 @@
 {
   "source": "openrouter",
-  "fetchedAt": "2026-12-31T11:04:47.261Z",
+  "fetchedAt": "2027-01-01T11:12:51.122Z",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -1027,6 +1027,34 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4"
+    },
+    {
+      "id": "zhipu/glm-5.4:tee",
+      "creator": "zhipu",
+      "slug": "glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-12-02",
+      "knowledgeCutoff": null,
+      "contextWindow": 262144,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": true,
+      "reasoning": true,
+      "toolCall": true,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4:tee"
     },
     {
       "id": "amazon/ergo-1.0",
@@ -5311,10 +5339,12 @@
       ],
       "releaseDate": "2026-08-19",
       "knowledgeCutoff": null,
-      "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "contextWindow": 262144,
+      "maxOutput": 131072,
       "inputModalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -7981,7 +8011,7 @@
       "releaseDate": "2026-04-27",
       "knowledgeCutoff": null,
       "contextWindow": 262144,
-      "maxOutput": 32768,
+      "maxOutput": 81920,
       "inputModalities": [
         "text",
         "image",
@@ -8795,7 +8825,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-04-01",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/openai/gpt-5.4-nano"
     },
@@ -8823,7 +8853,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-04-01",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/openai/gpt-5.4-nano:batch"
     },
@@ -9199,7 +9229,7 @@
       "releaseDate": "2026-02-25",
       "knowledgeCutoff": null,
       "contextWindow": 262144,
-      "maxOutput": 81920,
+      "maxOutput": 65536,
       "inputModalities": [
         "text",
         "image",
@@ -9353,7 +9383,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-04-01",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/openai/gpt-5.3-codex"
     },
@@ -10509,7 +10539,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-04-01",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/openai/gpt-5.1"
     },
@@ -10537,7 +10567,7 @@
       "openWeights": false,
       "reasoning": true,
       "toolCall": true,
-      "deprecationDate": null,
+      "deprecationDate": "2027-04-01",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/openai/gpt-5.1:batch"
     },
@@ -10662,7 +10692,7 @@
       "releaseDate": "2025-10-29",
       "knowledgeCutoff": null,
       "contextWindow": 131072,
-      "maxOutput": 65536,
+      "maxOutput": 117964,
       "inputModalities": [
         "text"
       ],
@@ -11345,60 +11375,6 @@
       "deprecationDate": "2027-01-08",
       "successor": null,
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-4.1"
-    },
-    {
-      "id": "mistral/codestral-2508",
-      "creator": "mistral",
-      "slug": "codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "kind": "chat",
-      "hostedBy": [
-        "openrouter"
-      ],
-      "releaseDate": "2025-08-01",
-      "knowledgeCutoff": "2025-03-31",
-      "contextWindow": 256000,
-      "maxOutput": 204800,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": false,
-      "reasoning": false,
-      "toolCall": true,
-      "deprecationDate": "2026-12-31",
-      "successor": null,
-      "sourceUrl": "https://openrouter.ai/mistralai/codestral-2508"
-    },
-    {
-      "id": "mistral/codestral-2508:batch",
-      "creator": "mistral",
-      "slug": "codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "kind": "chat",
-      "hostedBy": [
-        "openrouter"
-      ],
-      "releaseDate": "2025-08-01",
-      "knowledgeCutoff": "2025-03-31",
-      "contextWindow": 256000,
-      "maxOutput": 204800,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": false,
-      "reasoning": false,
-      "toolCall": true,
-      "deprecationDate": "2026-12-31",
-      "successor": null,
-      "sourceUrl": "https://openrouter.ai/mistralai/codestral-2508:batch"
     },
     {
       "id": "alibaba/qwen3-coder-30b-a3b-instruct",
@@ -12518,32 +12494,6 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/perplexity/sonar"
-    },
-    {
-      "id": "microsoft/phi-4",
-      "creator": "microsoft",
-      "slug": "phi-4",
-      "name": "Microsoft: Phi 4",
-      "kind": "chat",
-      "hostedBy": [
-        "openrouter"
-      ],
-      "releaseDate": "2025-01-10",
-      "knowledgeCutoff": "2024-06-30",
-      "contextWindow": 16384,
-      "maxOutput": 14745,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "openWeights": true,
-      "reasoning": false,
-      "toolCall": false,
-      "deprecationDate": "2026-12-31",
-      "successor": null,
-      "sourceUrl": "https://openrouter.ai/microsoft/phi-4"
     },
     {
       "id": "deepseek/deepseek-chat",
@@ -14003,6 +13953,19 @@
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4"
     },
     {
+      "modelId": "zhipu/glm-5.4:tee",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "z-ai/glm-5.4:tee",
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.25998,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4:tee"
+    },
+    {
       "modelId": "amazon/ergo-1.0",
       "source": "openrouter",
       "provider": "openrouter",
@@ -14020,8 +13983,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "amazon/ergo-1.0:batch",
-      "inputPerM": 0.468,
-      "outputPerM": 1.403,
+      "inputPerM": 0.409,
+      "outputPerM": 1.226,
       "cacheReadPerM": 0.015,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -15684,9 +15647,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "deepseek/deepseek-v4.1-flash",
-      "inputPerM": 0.05,
-      "outputPerM": 0.24,
-      "cacheReadPerM": 0.024,
+      "inputPerM": 0.13,
+      "outputPerM": 0.59,
+      "cacheReadPerM": 0.002,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15801,10 +15764,10 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemini-3.8-flash",
-      "inputPerM": 0.825,
-      "outputPerM": 4.125,
-      "cacheReadPerM": 0.0825,
-      "cacheWritePerM": 0.041667,
+      "inputPerM": 1.65,
+      "outputPerM": 8.25,
+      "cacheReadPerM": 0.165,
+      "cacheWritePerM": 0.083333,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3.8-flash"
@@ -15814,10 +15777,10 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemini-3.8-flash:batch",
-      "inputPerM": 0.375,
-      "outputPerM": 1.875,
-      "cacheReadPerM": 0.0375,
-      "cacheWritePerM": 0.041667,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": 0.083333,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3.8-flash:batch"
@@ -16009,9 +15972,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "~z-ai/glm-latest:tee",
-      "inputPerM": 1.8,
-      "outputPerM": 5.75,
-      "cacheReadPerM": 0.45,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.25998,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -16126,10 +16089,10 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemini-3.7-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
-      "cacheWritePerM": 0.041667,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
+      "cacheWritePerM": 0.083333,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3.7-flash"
@@ -16139,10 +16102,10 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemini-3.7-flash:batch",
-      "inputPerM": 0.375,
-      "outputPerM": 1.875,
-      "cacheReadPerM": 0.0375,
-      "cacheWritePerM": 0.041667,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": 0.083333,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3.7-flash:batch"
@@ -16399,10 +16362,10 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemini-3.6-flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
-      "cacheWritePerM": 0.041667,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
+      "cacheWritePerM": 0.083333,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3.6-flash"
@@ -16412,10 +16375,10 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemini-3.6-flash:batch",
-      "inputPerM": 0.375,
-      "outputPerM": 1.875,
-      "cacheReadPerM": 0.0375,
-      "cacheWritePerM": 0.041667,
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "cacheReadPerM": 0.075,
+      "cacheWritePerM": 0.083333,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/google/gemini-3.6-flash:batch"
@@ -17257,9 +17220,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "qwen/qwen3.6-27b",
-      "inputPerM": 0.45,
+      "inputPerM": 0.32,
       "outputPerM": 3.2,
-      "cacheReadPerM": 0.1,
+      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17829,8 +17792,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "qwen/qwen3.5-27b",
-      "inputPerM": 0.26,
-      "outputPerM": 2.6,
+      "inputPerM": 0.195,
+      "outputPerM": 1.56,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -18518,9 +18481,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "openai/gpt-oss-safeguard-20b",
-      "inputPerM": 0.17,
-      "outputPerM": 0.36,
-      "cacheReadPerM": 0.09,
+      "inputPerM": 0.07,
+      "outputPerM": 0.2,
+      "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -18850,32 +18813,6 @@
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-4.1"
-    },
-    {
-      "modelId": "mistral/codestral-2508",
-      "source": "openrouter",
-      "provider": "openrouter",
-      "upstreamId": "mistralai/codestral-2508",
-      "inputPerM": 0.3,
-      "outputPerM": 0.9,
-      "cacheReadPerM": 0.03,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://openrouter.ai/mistralai/codestral-2508"
-    },
-    {
-      "modelId": "mistral/codestral-2508:batch",
-      "source": "openrouter",
-      "provider": "openrouter",
-      "upstreamId": "mistralai/codestral-2508:batch",
-      "inputPerM": 0.15,
-      "outputPerM": 0.45,
-      "cacheReadPerM": 0.015,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://openrouter.ai/mistralai/codestral-2508:batch"
     },
     {
       "modelId": "alibaba/qwen3-coder-30b-a3b-instruct",
@@ -19422,19 +19359,6 @@
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/perplexity/sonar"
-    },
-    {
-      "modelId": "microsoft/phi-4",
-      "source": "openrouter",
-      "provider": "openrouter",
-      "upstreamId": "microsoft/phi-4",
-      "inputPerM": 0.07,
-      "outputPerM": 0.14,
-      "cacheReadPerM": null,
-      "cacheWritePerM": null,
-      "rawUnit": "USD per token (string)",
-      "effectiveDate": null,
-      "sourceUrl": "https://openrouter.ai/microsoft/phi-4"
     },
     {
       "modelId": "deepseek/deepseek-chat",

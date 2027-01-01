@@ -43,5 +43,14 @@
     "detectedAt": "2026-12-29T11:07:47.531Z",
     "before": "0a629f027e3ba1c121a18dc2e2dd4cea2596313e83137d47f0e79a8e9a04a4f2",
     "after": "4ff12c2a27a4cbadb2d8437cf530025b68020dffa2ed858a53e8fb754684f3c0"
+  },
+  {
+    "id": "chatgpt-pricing",
+    "vendor": "OpenAI",
+    "url": "https://chatgpt.com/pricing",
+    "mode": "text-hash",
+    "detectedAt": "2027-01-01T11:12:51.840Z",
+    "before": "c2b7bef204376ac498470fef321a4910716d2b73dffd777d7aa897535fb953ab",
+    "after": "3e8930076d12241ef6c9f1d370ea78b63dbfd1efb218b639180a607414bbe7ea"
   }
 ]

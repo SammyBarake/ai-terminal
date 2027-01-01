@@ -1,6 +1,6 @@
 {
   "source": "epoch-benchmarks",
-  "fetchedAt": "2026-12-31T11:04:47.514Z",
+  "fetchedAt": "2027-01-01T11:12:51.256Z",
   "benchmarks": {
     "gpqa_diamond": 364,
     "math_level_5": 108,
@@ -188,7 +188,7 @@
       "extra": {
         "stderr": 0.014031275124671328,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -207,7 +207,7 @@
       "extra": {
         "stderr": 0.016340763812477812,
         "trainingComputeFlop": 8.44e+23,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -6933,7 +6933,7 @@
       "extra": {
         "stderr": 0.02107317439394748,
         "trainingComputeFlop": 401915904000000000000,
-        "country": "United States of America,China",
+        "country": "China,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -9840,7 +9840,7 @@
       "extra": {
         "stderr": 0,
         "trainingComputeFlop": 8.44e+23,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -9859,7 +9859,7 @@
       "extra": {
         "stderr": 0,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -19568,7 +19568,7 @@
       "extra": {
         "stderr": 0.024761793289496806,
         "trainingComputeFlop": 8.44e+23,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -19625,7 +19625,7 @@
       "extra": {
         "stderr": 0.02274515950332741,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -22323,7 +22323,7 @@
       "extra": {
         "stderr": 0.07884502378168105,
         "trainingComputeFlop": 8.44e+23,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -22399,7 +22399,7 @@
       "extra": {
         "stderr": 0.07846686801046543,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -24318,7 +24318,7 @@
       "extra": {
         "stderr": 0.009523809523809523,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -25230,7 +25230,7 @@
       "extra": {
         "stderr": 0.01444273494157504,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -25249,7 +25249,7 @@
       "extra": {
         "stderr": 0.011203415395160376,
         "trainingComputeFlop": 8.44e+23,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -31861,7 +31861,7 @@
       "extra": {
         "stderr": 0.048523658709390974,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -31880,7 +31880,7 @@
       "extra": {
         "stderr": 0.04292346959909278,
         "trainingComputeFlop": 8.44e+23,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": null,
         "externalSourceLink": null
       }
@@ -75808,7 +75808,7 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 4.34e+24,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": "https://artificialanalysis.ai/evaluations/omniscience",
         "externalSourceLink": null
       }
@@ -75941,7 +75941,7 @@
       "extra": {
         "stderr": null,
         "trainingComputeFlop": 8.44e+23,
-        "country": "United States of America,France",
+        "country": "France,United States of America",
         "externalSource": "https://artificialanalysis.ai/evaluations/omniscience",
         "externalSourceLink": null
       }
