@@ -1,13 +1,13 @@
 {
-  "consecutiveFailures": 4,
-  "lastModified": "Wed, 30 Dec 2026 20:14:05 GMT",
-  "hash": "894eecaa31cc41afc95e1cfd4d45526feb7ed856b435c67561183950f677c02b",
-  "bytes": 21057,
-  "fetchedAt": "2026-12-31T22:29:47.074Z",
-  "lastChangedAt": "2026-12-30T23:23:21.070Z",
+  "consecutiveFailures": 0,
+  "lastModified": "Fri, 01 Jan 2027 01:20:18 GMT",
+  "hash": "3b4fb88a6b585561362dc1e15f216ce29992c454384f3d4a4989af87332bacbc",
+  "bytes": 22346,
+  "fetchedAt": "2027-01-01T03:08:29.573Z",
+  "lastChangedAt": "2027-01-01T03:08:29.573Z",
   "lastStatus": 200,
   "finalUrl": "https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+DeepMind&points=50",
-  "staleSince": "2026-12-30T23:23:21.070Z",
-  "lastError": "The operation was aborted due to timeout",
+  "staleSince": null,
+  "lastError": null,
   "lastSummary": "20 items"
 }
