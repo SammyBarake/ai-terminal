@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2027-01-01T19:31:35.470Z",
+  "generatedAt": "2027-01-02T01:06:48.114Z",
   "count": 4000,
   "items": [
+    {
+      "id": "3ebfc56604a835d9",
+      "title": "b13895",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "publishedAt": "2027-01-01T21:57:01.000Z",
+      "summary": "chat : pass add_generation_prompt to Jinja when false ( #36520 ) chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex tests : remove Co-authored-by: Alde Rojas hello@alde.dev Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89904142 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iO…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2027-01-02T01:06:39.221Z"
+    },
+    {
+      "id": "717884e0f4498ac1",
+      "title": "[Grok: Grok in X] Some Grok replies on X are delayed or missing",
+      "link": "https://status.x.ai/grok-in-x/ps_b5963b32325aa6ec",
+      "publishedAt": "2027-01-01T21:44:23.000Z",
+      "summary": "Status: ACTIVE Severity: info Updates: Fri, 01 Jan 2027 21:44:23 GMT Investigating We are investigating an issue causing some Grok replies on X to be delayed or not posted.",
+      "publisher": "xAI status",
+      "feedId": "status-xai",
+      "category": "status",
+      "licence": "Operational feed; display with link",
+      "fetchedAt": "2027-01-02T01:06:37.510Z"
+    },
+    {
+      "id": "904105a0f4763bee",
+      "title": "b13894",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+      "publishedAt": "2027-01-01T21:34:51.000Z",
+      "summary": "CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ ( #36172 ) CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 add in-bounds comment in ggml_cuda_load_mxfp4_block use __ldg for the five aligned 32-bit weight loads Assisted-by: Gemini 4 Neon cuda : r…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2027-01-02T01:06:39.221Z"
+    },
     {
       "id": "3599f08e93907618",
       "title": "b13893",
@@ -97,6 +133,18 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2027-01-01T19:31:15.449Z"
+    },
+    {
+      "id": "207d4a5cbd2eb2e2",
+      "title": "Agents Don’t Hallucinate",
+      "link": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "publishedAt": "2027-01-01T15:22:21.000Z",
+      "summary": "I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful. Comments",
+      "publisher": "Lobsters: ai tag",
+      "feedId": "lobsters-ai",
+      "category": "news",
+      "licence": "Community site; headline + link",
+      "fetchedAt": "2027-01-02T01:06:40.276Z"
     },
     {
       "id": "48c2024e7b09e898",
@@ -47953,54 +48001,6 @@
       "category": "news",
       "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
       "fetchedAt": "2026-12-17T21:26:33.718Z"
-    },
-    {
-      "id": "d6cb80bfbbaf89fc",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "publishedAt": "2026-12-17T18:00:08.000Z",
-      "summary": "Claude can also now live translate a conversation with another person.",
-      "publisher": "TechCrunch AI",
-      "feedId": "techcrunch-ai",
-      "category": "news",
-      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
-      "fetchedAt": "2026-12-17T21:26:33.718Z"
-    },
-    {
-      "id": "1edb32f405180994",
-      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
-      "link": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-      "publishedAt": "2026-12-17T18:00:00.000Z",
-      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
-      "publisher": "NVIDIA Technical Blog",
-      "feedId": "nvidia-technical-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-17T21:26:31.937Z"
-    },
-    {
-      "id": "523bb50fab0f4085",
-      "title": "The path to an AI-native SDLC: where and how to start",
-      "link": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-      "publishedAt": "2026-12-17T17:57:25.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-18T06:18:23.073Z"
-    },
-    {
-      "id": "874be989f8535b35",
-      "title": "Talk instead of type with Claude in more apps and languages",
-      "link": "https://claude.com/resources/articles/talk-instead-of-type",
-      "publishedAt": "2026-12-17T17:56:52.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-18T06:18:23.073Z"
     }
   ]
 }
