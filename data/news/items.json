@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2027-01-02T01:06:48.114Z",
+  "generatedAt": "2027-01-02T08:10:43.193Z",
   "count": 4000,
   "items": [
+    {
+      "id": "e85631f0184eaa44",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're…",
+      "publisher": "Simon Willison's Weblog",
+      "feedId": "simon-willison",
+      "category": "news",
+      "licence": "Author blog; headline + link",
+      "fetchedAt": "2027-01-02T08:10:23.859Z"
+    },
+    {
+      "id": "787e82145f83d3ef",
+      "title": "b13897",
+      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13897",
+      "publishedAt": "2027-01-01T22:43:51.000Z",
+      "summary": "gguf-py : check all four tensor dimensions in the PTQ1_0 CLI round tr…",
+      "publisher": "llama.cpp releases",
+      "feedId": "gh-llama-cpp",
+      "category": "releases",
+      "licence": "GitHub Atom feed; project licence MIT",
+      "fetchedAt": "2027-01-02T08:10:22.518Z"
+    },
     {
       "id": "3ebfc56604a835d9",
       "title": "b13895",
@@ -47972,30 +47996,6 @@
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "publishedAt": "2026-12-17T18:09:35.000Z",
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "publisher": "TechCrunch AI",
-      "feedId": "techcrunch-ai",
-      "category": "news",
-      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
-      "fetchedAt": "2026-12-17T21:26:33.718Z"
-    },
-    {
-      "id": "3ef2684b3612922b",
-      "title": "How T-Mobile uses Claude to reimagine the customer experience",
-      "link": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-      "publishedAt": "2026-12-17T18:07:37.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-18T06:18:23.073Z"
-    },
-    {
-      "id": "9b1bafde0d25ac0a",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "publishedAt": "2026-12-17T18:00:31.000Z",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
       "publisher": "TechCrunch AI",
       "feedId": "techcrunch-ai",
       "category": "news",
