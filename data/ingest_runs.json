@@ -1373,5 +1373,24 @@
     },
     "statusPages": 5,
     "merge": null
+  },
+  {
+    "at": "2027-01-02T10:29:29.254Z",
+    "cadence": "daily",
+    "ok": 12,
+    "unchanged": 4,
+    "failed": [
+      "import-ai"
+    ],
+    "news": {
+      "total": 4000,
+      "added": 52
+    },
+    "statusPages": null,
+    "merge": {
+      "models": 6343,
+      "prices": 18318,
+      "priceChanges": 314
+    }
   }
 ]

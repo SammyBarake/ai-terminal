@@ -1,8 +1,34 @@
 {
   "source": "openrouter",
-  "fetchedAt": "2027-01-01T11:12:51.122Z",
+  "fetchedAt": "2027-01-02T10:29:16.198Z",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
   "models": [
+    {
+      "id": "river/river-1-base",
+      "creator": "river",
+      "slug": "river-1-base",
+      "name": "River: River-1 Base",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2027-01-01",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": true,
+      "reasoning": false,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/river/river-1-base"
+    },
     {
       "id": "moonshotai/kimi-k3.2-flash",
       "creator": "moonshotai",
@@ -818,7 +844,7 @@
       "releaseDate": "2026-12-08",
       "knowledgeCutoff": null,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 524288,
       "inputModalities": [
         "text",
         "image",
@@ -3798,6 +3824,32 @@
       "deprecationDate": null,
       "successor": null,
       "sourceUrl": "https://openrouter.ai/aion-labs/aion-3.5"
+    },
+    {
+      "id": "upstage/solar-mini4",
+      "creator": "upstage",
+      "slug": "solar-mini4",
+      "name": "Upstage: Solar Mini 4",
+      "kind": "chat",
+      "hostedBy": [
+        "openrouter"
+      ],
+      "releaseDate": "2026-09-23",
+      "knowledgeCutoff": null,
+      "contextWindow": 524288,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": false,
+      "reasoning": true,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://openrouter.ai/upstage/solar-mini4"
     },
     {
       "id": "cohere/command-a-plus",
@@ -8371,7 +8423,7 @@
       "releaseDate": "2026-04-07",
       "knowledgeCutoff": null,
       "contextWindow": 204800,
-      "maxOutput": 65535,
+      "maxOutput": 131072,
       "inputModalities": [
         "text"
       ],
@@ -12929,7 +12981,7 @@
       "releaseDate": "2024-07-23",
       "knowledgeCutoff": "2023-12-31",
       "contextWindow": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "inputModalities": [
         "text"
       ],
@@ -13472,6 +13524,19 @@
   ],
   "prices": [
     {
+      "modelId": "river/river-1-base",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "river/river-1-base",
+      "inputPerM": 0.5,
+      "outputPerM": 2.5,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/river/river-1-base"
+    },
+    {
       "modelId": "moonshotai/kimi-k3.2-flash",
       "source": "openrouter",
       "provider": "openrouter",
@@ -13684,9 +13749,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "mistralai/mistral-5-flash",
-      "inputPerM": 0.084,
-      "outputPerM": 0.24,
-      "cacheReadPerM": 0.01,
+      "inputPerM": 0.168,
+      "outputPerM": 0.48,
+      "cacheReadPerM": 0.02,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -13697,9 +13762,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "mistralai/mistral-5-nano",
-      "inputPerM": 0.042,
-      "outputPerM": 0.12,
-      "cacheReadPerM": 0.005,
+      "inputPerM": 0.084,
+      "outputPerM": 0.24,
+      "cacheReadPerM": 0.01,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -15251,6 +15316,19 @@
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
       "sourceUrl": "https://openrouter.ai/aion-labs/aion-3.5"
+    },
+    {
+      "modelId": "upstage/solar-mini4",
+      "source": "openrouter",
+      "provider": "openrouter",
+      "upstreamId": "upstage/solar-mini4",
+      "inputPerM": 0.05,
+      "outputPerM": 0.2,
+      "cacheReadPerM": 0.005,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://openrouter.ai/upstage/solar-mini4"
     },
     {
       "modelId": "cohere/command-a-plus",
@@ -17066,7 +17144,7 @@
       "upstreamId": "mistralai/mistral-medium-3-5",
       "inputPerM": 1.5,
       "outputPerM": 7.5,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.15,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17079,7 +17157,7 @@
       "upstreamId": "mistralai/mistral-medium-3-5:batch",
       "inputPerM": 0.75,
       "outputPerM": 3.75,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.075,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17389,9 +17467,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "z-ai/glm-5.1",
-      "inputPerM": 1.95,
-      "outputPerM": 6.2,
-      "cacheReadPerM": 0.312,
+      "inputPerM": 1.19,
+      "outputPerM": 3.74,
+      "cacheReadPerM": 0.6,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17415,9 +17493,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemma-4-26b-a4b-it",
-      "inputPerM": 0.0455,
-      "outputPerM": 0.221,
-      "cacheReadPerM": 0.02275,
+      "inputPerM": 0.032878,
+      "outputPerM": 0.120553,
+      "cacheReadPerM": 0.009225,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -17454,9 +17532,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "google/gemma-4-31b-it",
-      "inputPerM": 0.059,
-      "outputPerM": 0.098,
-      "cacheReadPerM": 0.029,
+      "inputPerM": 0.083,
+      "outputPerM": 0.14,
+      "cacheReadPerM": 0.042,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -18327,7 +18405,7 @@
       "upstreamId": "mistralai/mistral-large-2512",
       "inputPerM": 0.5,
       "outputPerM": 1.5,
-      "cacheReadPerM": null,
+      "cacheReadPerM": 0.05,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
@@ -18819,8 +18897,8 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "qwen/qwen3-coder-30b-a3b-instruct",
-      "inputPerM": 0.07,
-      "outputPerM": 0.28,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "cacheReadPerM": null,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
@@ -19573,9 +19651,9 @@
       "source": "openrouter",
       "provider": "openrouter",
       "upstreamId": "meta-llama/llama-3.1-8b-instruct",
-      "inputPerM": 0.02,
-      "outputPerM": 0.04,
-      "cacheReadPerM": null,
+      "inputPerM": 0.05,
+      "outputPerM": 0.08,
+      "cacheReadPerM": 0.025,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,

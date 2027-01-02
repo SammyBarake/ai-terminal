@@ -1,13 +1,13 @@
 {
-  "consecutiveFailures": 0,
+  "consecutiveFailures": 1,
   "etag": "W/\"689e9-ttb/+7c0SdLDDNkfoouGlzcJ5hc\"",
   "hash": "1a37d25e6d3db11b9e593485e398d99de1346ae87b5e5b50646b125ea274c718",
   "bytes": 428521,
-  "fetchedAt": "2027-01-01T11:12:52.064Z",
+  "fetchedAt": "2027-01-02T10:29:17.511Z",
   "lastChangedAt": "2027-01-01T11:12:52.064Z",
   "lastStatus": 200,
   "finalUrl": "https://importai.substack.com/feed",
-  "staleSince": null,
-  "lastError": null,
+  "staleSince": "2027-01-01T11:12:52.064Z",
+  "lastError": "HTTP 403 for https://importai.substack.com/feed",
   "lastSummary": "20 items"
 }

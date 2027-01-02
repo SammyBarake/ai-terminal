@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:10:43.193Z",
+  "generatedAt": "2027-01-02T10:29:28.893Z",
   "count": 4000,
   "items": [
     {
@@ -8367,6 +8367,54 @@
       "fetchedAt": "2027-01-01T11:12:51.997Z"
     },
     {
+      "id": "24cff245d04c2435",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "link": "https://huggingface.co/papers/2612.49973",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge r…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "fa3c9fcf9974c73a",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "link": "https://huggingface.co/papers/2612.51060",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this stu…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "17c27665a2ea011b",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "link": "https://huggingface.co/papers/2612.51119",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the froze…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "3b0f7068cab9d586",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "link": "https://huggingface.co/papers/2612.50249",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their express…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
       "id": "0f05e8d15c583da6",
       "title": "b13839",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839",
@@ -12877,6 +12925,78 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2027-01-01T11:12:51.997Z"
+    },
+    {
+      "id": "e73542faaac49346",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "link": "https://huggingface.co/papers/2612.49288",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a te…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "4fe6cf10599197a4",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "link": "https://huggingface.co/papers/2612.48018",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "a9f21d80593d6749",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "link": "https://huggingface.co/papers/2612.48539",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to appr…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "fc2550ad67efd0f2",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "link": "https://huggingface.co/papers/2612.49350",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible pa…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "317430ffeb25aa40",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "link": "https://huggingface.co/papers/2612.49429",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
+      "id": "04c5b867014e01a0",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "link": "https://huggingface.co/papers/2612.47860",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size per…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
     },
     {
       "id": "308e6a101fa86d59",
@@ -23787,6 +23907,18 @@
       "fetchedAt": "2026-12-31T11:04:48.280Z"
     },
     {
+      "id": "60b28980cc3bf49d",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "link": "https://huggingface.co/papers/2612.41929",
+      "publishedAt": "2026-12-24T19:00:00.000Z",
+      "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
       "id": "8ac6bd2797727722",
       "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
       "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
@@ -33939,6 +34071,18 @@
       "fetchedAt": "2026-12-31T11:04:48.280Z"
     },
     {
+      "id": "0f287e8225066439",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "link": "https://huggingface.co/papers/2612.39189",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabi…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
+    },
+    {
       "id": "50cebffa056c42a6",
       "title": "b13630",
       "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
@@ -35689,6 +35833,18 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2027-01-01T11:12:51.997Z"
+    },
+    {
+      "id": "72d2e51c65a40163",
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "link": "https://huggingface.co/papers/2612.36489",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are widespread and harmful, and present an end-to-end, policy-free p…",
+      "publisher": "Hugging Face Daily Papers",
+      "feedId": "hf-daily-papers",
+      "category": "research",
+      "licence": "Undocumented public JSON; paper metadata only",
+      "fetchedAt": "2027-01-02T10:29:17.359Z"
     },
     {
       "id": "7ff3e174f61d4572",
@@ -47845,162 +48001,6 @@
       "category": "research",
       "licence": "Undocumented public JSON; paper metadata only",
       "fetchedAt": "2026-12-23T10:12:30.633Z"
-    },
-    {
-      "id": "529fbecdc44e4c7e",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "link": "https://huggingface.co/papers/2612.30987",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interfa…",
-      "publisher": "Hugging Face Daily Papers",
-      "feedId": "hf-daily-papers",
-      "category": "research",
-      "licence": "Undocumented public JSON; paper metadata only",
-      "fetchedAt": "2026-12-24T10:29:01.447Z"
-    },
-    {
-      "id": "f159dcc380127333",
-      "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
-      "link": "https://huggingface.co/papers/2612.30876",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions about the same scene, revealing an inconsistency between their predictions and the geometry of the r…",
-      "publisher": "Hugging Face Daily Papers",
-      "feedId": "hf-daily-papers",
-      "category": "research",
-      "licence": "Undocumented public JSON; paper metadata only",
-      "fetchedAt": "2026-12-25T10:40:49.686Z"
-    },
-    {
-      "id": "d035056a64e9eaa4",
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "link": "https://huggingface.co/papers/2612.31360",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning.…",
-      "publisher": "Hugging Face Daily Papers",
-      "feedId": "hf-daily-papers",
-      "category": "research",
-      "licence": "Undocumented public JSON; paper metadata only",
-      "fetchedAt": "2026-12-31T11:04:48.280Z"
-    },
-    {
-      "id": "33ffee6595bb6ed5",
-      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-      "link": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-      "publishedAt": "2026-12-17T18:59:39.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-18T13:12:23.027Z"
-    },
-    {
-      "id": "bb21658bace36089",
-      "title": "b13433",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
-      "publishedAt": "2026-12-17T18:53:03.000Z",
-      "summary": "models: add Aion Instruct support ( #34205 ) Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct architecture coverage tests. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f tests : add aion…",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-17T21:26:32.712Z"
-    },
-    {
-      "id": "0f5e3fc18b4af569",
-      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-      "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-      "publishedAt": "2026-12-17T18:39:41.000Z",
-      "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthropic is challenging AI critics on a key question here: Can LLMs initiate, guide,…",
-      "publisher": "The Decoder",
-      "feedId": "the-decoder",
-      "category": "news",
-      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
-      "fetchedAt": "2026-12-17T21:26:34.065Z"
-    },
-    {
-      "id": "7fa11200c2fdc207",
-      "title": "How to evaluate new models: four best practices from six teams",
-      "link": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-      "publishedAt": "2026-12-17T18:38:58.000Z",
-      "summary": null,
-      "publisher": "Claude Blog",
-      "feedId": "claude-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-18T13:12:23.027Z"
-    },
-    {
-      "id": "a31b787a90f67077",
-      "title": "v2.1.352",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "publishedAt": "2026-12-17T18:35:15.000Z",
-      "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can…",
-      "publisher": "Claude Code releases",
-      "feedId": "gh-claude-code",
-      "category": "releases",
-      "licence": "GitHub Atom feed",
-      "fetchedAt": "2026-12-17T21:26:33.152Z"
-    },
-    {
-      "id": "108a021f09595b19",
-      "title": "b13432",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
-      "publishedAt": "2026-12-17T18:34:30.000Z",
-      "summary": "cuda, ggml : fix compiler warnings ( #34896 ) cuda : fix unused variable warnings fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the BF16 path norm.cu: mark mul4 as maybe_unused, matching mulc/addc Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (…",
-      "publisher": "llama.cpp releases",
-      "feedId": "gh-llama-cpp",
-      "category": "releases",
-      "licence": "GitHub Atom feed; project licence MIT",
-      "fetchedAt": "2026-12-17T17:19:45.837Z"
-    },
-    {
-      "id": "7999ec4bb4eae63b",
-      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-      "publishedAt": "2026-12-17T18:31:34.000Z",
-      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-      "publisher": "AWS Machine Learning Blog",
-      "feedId": "aws-ml-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-17T21:26:31.987Z"
-    },
-    {
-      "id": "ddf032b338baaa07",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "publishedAt": "2026-12-17T18:29:37.000Z",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "publisher": "TechCrunch AI",
-      "feedId": "techcrunch-ai",
-      "category": "news",
-      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
-      "fetchedAt": "2026-12-17T21:26:33.718Z"
-    },
-    {
-      "id": "74a91fad0e634dfe",
-      "title": "How operations teams use AWS Quick to achieve operational excellence",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
-      "publishedAt": "2026-12-17T18:12:48.000Z",
-      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
-      "publisher": "AWS Machine Learning Blog",
-      "feedId": "aws-ml-blog",
-      "category": "news",
-      "licence": "Publisher copyright; headline + link display only",
-      "fetchedAt": "2026-12-17T21:26:31.987Z"
-    },
-    {
-      "id": "4a06ec3b091f081f",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "publishedAt": "2026-12-17T18:09:35.000Z",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "publisher": "TechCrunch AI",
-      "feedId": "techcrunch-ai",
-      "category": "news",
-      "licence": "Publisher terms: personal, non-commercial display with attribution and link-back; no republishing of article bodies",
-      "fetchedAt": "2026-12-17T21:26:33.718Z"
     }
   ]
 }

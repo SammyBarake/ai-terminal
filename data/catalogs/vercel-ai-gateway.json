@@ -1,6 +1,6 @@
 {
   "source": "vercel-ai-gateway",
-  "fetchedAt": "2027-01-01T11:12:51.122Z",
+  "fetchedAt": "2027-01-02T10:29:16.198Z",
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
   "models": [
     {
@@ -12881,6 +12881,32 @@
       "sourceUrl": "https://vercel.com/ai-gateway/models/beam-contributor"
     },
     {
+      "id": "river/river-1-base",
+      "creator": "river",
+      "slug": "river-1-base",
+      "name": "River-1-Base",
+      "kind": "chat",
+      "hostedBy": [
+        "vercel-ai-gateway"
+      ],
+      "releaseDate": "2026-12-31",
+      "knowledgeCutoff": null,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "openWeights": null,
+      "reasoning": null,
+      "toolCall": false,
+      "deprecationDate": null,
+      "successor": null,
+      "sourceUrl": "https://vercel.com/ai-gateway/models/river-1-base"
+    },
+    {
       "id": "sakana/fugu-max",
       "creator": "sakana",
       "slug": "fugu-max",
@@ -20414,6 +20440,19 @@
       "inputPerM": 0,
       "outputPerM": 0,
       "cacheReadPerM": null,
+      "cacheWritePerM": null,
+      "rawUnit": "USD per token (string)",
+      "effectiveDate": null,
+      "sourceUrl": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "modelId": "river/river-1-base",
+      "source": "vercel-ai-gateway",
+      "provider": "vercel-ai-gateway",
+      "upstreamId": "river/river-1-base",
+      "inputPerM": 0.5,
+      "outputPerM": 2.5,
+      "cacheReadPerM": 0.05,
       "cacheWritePerM": null,
       "rawUnit": "USD per token (string)",
       "effectiveDate": null,
